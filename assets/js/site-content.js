@@ -32,6 +32,7 @@ window.TOPTEN = {
     whatsapp: "8801000000000",                        // ⚠ REPLACE-CONTACT-WHATSAPP — placeholder number, digits-only intl format
     whatsappDisplay: { en: "+880 1XX-XXXXXXX", bn: "+৮৮০ ১XX-XXXXXXX" }, // ⚠ REPLACE
     email: "hello@topten.example",
+    strapiUrl: "http://localhost:1337",  // Strapi backend (docs/backend-strapi-plan.md) — set to your hosted HTTPS URL in production; empty = disabled
     leadEndpoint: "",  // ⚠ ACTIVATE LEADS: complete the one-time authorization (open the exec URL in your browser → Review Permissions → Advanced → Allow), then paste this URL:
                        // https://script.google.com/macros/s/AKfycbw08_YG_iRzEWJKbT-cma1MQ7vjplt6Fr0hvFjz0s84Uv0iPCbjAQOHyoakc7b7vJJ3/exec
                        // Full instructions: google-apps-script/README.md. Empty = WhatsApp/email compose fallback.                    // ⚠ REPLACE-CONTACT-EMAIL — .example is a reserved placeholder domain

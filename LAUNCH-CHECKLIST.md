@@ -53,6 +53,13 @@ Everything that must be completed before this site goes live. Split by who does 
 - [x] **[DONE]** Official widget code installed on all 6 pages (property `6b09bac23166623cfd6868cb`, widget `1k8f032bl`), bottom-right, back-to-top button auto-repositioned to avoid overlap.
 - [ ] **[YOU]** In your Tawk.to dashboard: set the widget name ("Live Chat & Support"), the welcome message, and your online/offline schedule. Send yourself one test chat and confirm it reaches your inbox.
 
+## 6c. Backend (Strapi — real lead storage + dynamic form content)
+
+- [x] **[DONE]** Strapi 5 project scaffolded in `backend/` (SQLite file DB, free), content types built: Lead (16 fields incl. Lead ID, status workflow, UTM), Service + Budget Option (dynamic dropdown content), server-side validation, honeypot, formula-injection guard, public create-only permissions (leads stay private), idempotent seeding of the 7 services + 4 budget options.
+- [x] **[DONE]** Data-loss proof: leads survive a server restart (append-only DB file at `backend/data/leads.db`; backup = copy that file).
+- [ ] **[YOU]** Run it locally: `cd backend && npm run develop` → open `http://localhost:1337/admin` → create your admin account (first visit) → Content Manager → **Lead Collection** = your inbox; **Service** / **Budget Option** = the dropdown content.
+- [ ] **[YOU]** For production hosting (a small VPS — GitHub Pages can't host Strapi): see the deployment section at the end of `docs/backend-strapi-plan.md`, then set `contact.strapiUrl` in `site-content.js` to the hosted HTTPS URL and push. Local demo already works with the default `http://localhost:1337`.
+
 ## 7. Pre-launch verification
 
 - [ ] **[DONE]** `node qa/verify.mjs all` passes (content shape, bilingual coverage, assets, links, i18n coverage, header drift).

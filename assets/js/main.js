@@ -102,6 +102,8 @@
 
     buildServiceOptions();
     customBudgetToggle();
+    fetchDynamicOptions();
+    document.addEventListener("langchange", function () { renderDynamicOptions(); });
 
     var $form = $(form);
     var submitting = false;
@@ -232,6 +234,96 @@
       }, 20000);
     }
 
+    /* primary: Strapi backend — JSON POST, HTTP 201 confirms the lead is stored */
+    var dynamicCache = null;
+
+    async function fetchDynamicOptions() {
+      var base = (T().contact.strapiUrl || "").trim();
+      if (!base) return;
+      try {
+        var q = new URLSearchParams({ sort: "order:asc", "filters[active][$eq]": "true", "pagination[pageSize]": "50" });
+        var res = await fetch(base + "/api/services?" + q.toString());
+        if (!res.ok) return;
+        var services = ((await res.json()).data || []).map(function (s) {
+          return { en: s.titleEn || s.title, bn: s.titleBn || s.titleEn || s.title };
+        });
+        var res2 = await fetch(base + "/api/budget-options?" + q.toString());
+        var budgets = res2.ok ? ((await res2.json()).data || []).map(function (b) {
+          return { label: b.label || b.value, value: b.value || b.label };
+        }) : (dynamicCache && dynamicCache.budgets) || null;
+        if (services.length) { dynamicCache = { services: services, budgets: budgets }; renderDynamicOptions(); }
+      } catch (e) { /* backend down — built-in lists remain */ }
+    }
+
+    function renderDynamicOptions() {
+      if (!dynamicCache) return;
+      var lang = window.TOPTENLang.get();
+      var svc = document.getElementById("f-service");
+      var keepSvc = svc.selectedIndex || 0;
+      svc.innerHTML = '<option value="">' + esc(tr("f.servicePick")) + "</option>" +
+        dynamicCache.services.map(function (s) {
+          var label = (lang === "en" ? s.en : s.bn) || s.en;
+          return '<option value="' + esc(label) + '">' + esc(label) + "</option>";
+        }).join("");
+      if (keepSvc && keepSvc < svc.options.length) svc.selectedIndex = keepSvc;
+      var bud = document.getElementById("f-budget");
+      if (dynamicCache.budgets && dynamicCache.budgets.length) {
+        var keepBud = bud.selectedIndex || 0;
+        bud.innerHTML = '<option value="" data-i18n="f.budgetPick">এখনো ঠিক করিনি</option>' +
+          dynamicCache.budgets.map(function (b) {
+            return '<option value="' + esc(b.value) + '">' + esc(b.label) + "</option>";
+          }).join("");
+        if (keepBud && keepBud < bud.options.length) bud.selectedIndex = keepBud;
+      }
+    }
+
+    async function submitToStrapi(base, btn, btnHtml) {
+      captureAttribution();
+      var f2 = form.elements;
+      var payload = {
+        data: {
+          name: f2.name.value.trim(),
+          company: (f2.company.value || "").trim(),
+          email: f2.email.value.trim(),
+          phone: f2.phone.value.trim(),
+          service: f2.service.value,
+          budgetSelection: f2.budget.value,
+          customBudget: f2.customBudget && f2.customBudget.value ? bdDigits(f2.customBudget.value) : "",
+          projectDescription: f2.message.value.trim(),
+          pageUrl: (f2.pageUrl && f2.pageUrl.value) || location.href,
+          referrer: (f2.referrer && f2.referrer.value) || document.referrer || "",
+          utmSource: (f2.utmSource && f2.utmSource.value) || "",
+          utmMedium: (f2.utmMedium && f2.utmMedium.value) || "",
+          utmCampaign: (f2.utmCampaign && f2.utmCampaign.value) || "",
+          honeypotWebsite: (f2.website && f2.website.value.trim()) || ""
+        }
+      };
+      try {
+        var res = await fetch(base + "/api/leads/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        if (res.ok) {
+          showSuccessBackend();
+          setBusy(false, btn, btnHtml);
+          form.reset();
+          buildServiceOptions();
+          renderDynamicOptions();
+          customBudgetToggle();
+          return;
+        }
+        showError(); /* server rejected — values stay, honest error */
+        setBusy(false, btn, btnHtml);
+      } catch (netErr) {
+        /* Strapi unreachable → next link in the no-data-loss chain */
+        setBusy(false, btn, btnHtml);
+        var gas = (T().contact.leadEndpoint || "").trim();
+        if (gas) submitToBackend(gas, btn, btnHtml);
+        else composeFallback(btn, btnHtml);
+      }
+    }
+
     /* fallback while leadEndpoint is not configured: compose for WhatsApp/email */
     function composeFallback(btn, btnHtml) {
       captureAttribution();
@@ -253,6 +345,8 @@
       var btn = $form.find('button[type="submit"]');
       var btnHtml = btn.html();
       setBusy(true, btn, btnHtml);
+      var strapi = (T().contact.strapiUrl || "").trim();
+      if (strapi) { submitToStrapi(strapi, btn, btnHtml); return; }
       var endpoint = (T().contact.leadEndpoint || "").trim();
       if (endpoint) submitToBackend(endpoint, btn, btnHtml);
       else composeFallback(btn, btnHtml);

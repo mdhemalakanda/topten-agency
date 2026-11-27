@@ -73,6 +73,11 @@ It checks content shape, bilingual coverage (every `{en,bn}` complete), image ex
   or (b) falls back to composing a ready message for `wa.me`/`mailto` while the backend is not
   connected. Nothing is stored server-side in mode (b); the success message only appears in mode (a)
   after the backend confirms the row was saved.
+- **Backend (optional, for real lead storage + dynamic form content):** Strapi 5, self-hosted in
+  `backend/` — see `docs/backend-strapi-plan.md`. Run with `npm run develop` (admin panel at
+  `/admin`): view leads in an inbox with status workflow, edit Services and Budget Options that
+  the form dropdowns fetch live (`contact.strapiUrl`), with built-in fallback lists when the
+  backend is off. SQLite file database — backup by copying `backend/data/`.
 - **Case studies:** one template (`case-study.html`), project chosen by `?p=slug`. Unknown slugs fall back to the first project.
 
 ## Quality built in
