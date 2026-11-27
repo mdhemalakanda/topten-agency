@@ -1,0 +1,52 @@
+/* ═══════════════════════════════════════════════════════════════════
+   TOPTEN AGENCY — motion system
+   One coherent language: soft rise + fade, 0.7s, staggered 80ms.
+   JS (animations.js) adds .in-view via IntersectionObserver.
+   No-JS and reduced-motion users see everything instantly.
+   ═══════════════════════════════════════════════════════════════════ */
+
+html:not(.no-js) [data-reveal] {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.7s var(--ease-out),
+    transform 0.7s var(--ease-out);
+  transition-delay: var(--rd, 0ms);
+}
+html:not(.no-js) [data-reveal="fade"] { transform: none; }
+html:not(.no-js) [data-reveal="left"] { transform: translateX(-30px); }
+html:not(.no-js) [data-reveal="right"] { transform: translateX(30px); }
+html:not(.no-js) [data-reveal="zoom"] { transform: scale(0.96); }
+html:not(.no-js) [data-reveal].in-view { opacity: 1; transform: none; }
+
+/* Hero entrance (runs on load, CSS-only, no observer needed) */
+html:not(.no-js) .hero [data-hero] {
+  opacity: 0;
+  transform: translateY(22px);
+  animation: hero-rise 0.85s var(--ease-out) forwards;
+  animation-delay: var(--hd, 0ms);
+}
+@keyframes hero-rise {
+  to { opacity: 1; transform: none; }
+}
+
+/* Language switch micro-fade on swapped content */
+.lang-fading [data-i18n] { transition: opacity 0.18s ease; }
+.lang-fading [data-i18n] { opacity: 0.35; }
+
+/* Header link underline + button icon transitions live in style.css */
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  html:not(.no-js) [data-reveal],
+  html:not(.no-js) .hero [data-hero] {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+  .scroll-cue::after { animation: none; }
+  .hero-video { display: none; } /* poster (CSS background) shows instead */
+  .browser-mock img,
+  .proj-media:hover img { transition: none; transform: none !important; }
+}
