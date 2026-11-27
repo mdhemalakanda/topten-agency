@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "leads",
+  "info": {
+    "singularName": "lead",
+    "pluralName": "leads",
+    "displayName": "Lead",
+    "description": "Inquiry leads from the website contact form"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "leadId": { "type": "string", "unique": true },
+    "submittedAt": { "type": "datetime" },
+    "name": { "type": "string", "required": true, "maxLength": 80 },
+    "company": { "type": "string", "maxLength": 120 },
+    "email": { "type": "email", "required": true, "maxLength": 120 },
+    "phone": { "type": "string", "required": true, "maxLength": 24 },
+    "service": { "type": "string", "required": true, "maxLength": 80 },
+    "budgetSelection": { "type": "string", "maxLength": 40 },
+    "customBudget": { "type": "string", "maxLength": 12 },
+    "projectDescription": { "type": "text", "required": true, "maxLength": 3000 },
+    "pageUrl": { "type": "string", "maxLength": 500 },
+    "referrer": { "type": "string", "maxLength": 500 },
+    "utmSource": { "type": "string", "maxLength": 120 },
+    "utmMedium": { "type": "string", "maxLength": 120 },
+    "utmCampaign": { "type": "string", "maxLength": 120 },
+    "leadStatus": { "type": "enumeration", "enum": ["New", "Contacted", "Qualified", "Won", "Lost"], "default": "New", "required": true }
+  }
+}

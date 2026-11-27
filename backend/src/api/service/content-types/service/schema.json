@@ -1,0 +1,17 @@
+{
+  "kind": "collectionType",
+  "collectionName": "services",
+  "info": {
+    "singularName": "service",
+    "pluralName": "services",
+    "displayName": "Service",
+    "description": "Contact-form service options (bilingual)"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "titleEn": { "type": "string", "required": true, "maxLength": 120 },
+    "titleBn": { "type": "string", "required": true, "maxLength": 120 },
+    "order": { "type": "integer", "default": 0 },
+    "active": { "type": "boolean", "default": true }
+  }
+}

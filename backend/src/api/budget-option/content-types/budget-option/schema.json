@@ -1,0 +1,17 @@
+{
+  "kind": "collectionType",
+  "collectionName": "budget_options",
+  "info": {
+    "singularName": "budget-option",
+    "pluralName": "budget-options",
+    "displayName": "Budget Option",
+    "description": "Contact-form budget dropdown options"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "label": { "type": "string", "required": true, "maxLength": 40 },
+    "value": { "type": "string", "required": true, "maxLength": 40 },
+    "order": { "type": "integer", "default": 0 },
+    "active": { "type": "boolean", "default": true }
+  }
+}
