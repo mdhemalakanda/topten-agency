@@ -18,6 +18,7 @@
     lang: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h10M8 3v2M11 5c-1 4-4 7-7 9M6 8c1.5 3 4 5.5 7 7"/><path d="M13 21l4-9 4 9M14.5 17.5h5"/></svg>',
     tick: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg>',
     arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13.5 5.5 20 12l-6.5 6.5"/></svg>',
+    external: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>',
     wa: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.2-3.4-.7-2.9-1.2-4.8-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.2-.3.5-.4.7-.4h.5c.2 0 .4-.1.6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.8 1.7.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.3.6.4.1.2.1.8-.3 1.9Z"/></svg>',
     mail: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>'
   };
@@ -100,7 +101,10 @@
       '<p class="proj-summary">' + esc(L(p.summary)) + "</p>" +
       '<div class="chips">' + p.categories.map(function (c) { return '<span class="chip">' + esc(catLabel(c)) + "</span>"; }).join("") + "</div>" +
       '<div class="proj-actions"><a class="btn btn--solid" href="' + url + '">' + esc(tr("wf.viewCase")) +
-      '<span class="btn-icon" aria-hidden="true">' + ICONS.arrow + "</span></a></div></div></article>";
+      '<span class="btn-icon" aria-hidden="true">' + ICONS.arrow + "</span></a>" +
+      (p.liveUrl ? ' <a class="btn btn--ghost" href="' + esc(p.liveUrl) + '" target="_blank" rel="noopener" title="' + esc(p.liveUrl) + '">' + esc(tr("wf.viewLive")) +
+        '<span class="btn-icon" aria-hidden="true">' + ICONS.external + "</span></a>" : "") +
+      "</div></div></article>";
   }
 
   function renderFeatured(el) {
@@ -163,6 +167,12 @@
     });
     document.querySelectorAll("[data-case-cats]").forEach(function (el) {
       el.innerHTML = p.categories.map(function (c) { return '<span class="chip">' + esc(catLabel(c)) + "</span>"; }).join(" ");
+    });
+    document.querySelectorAll("[data-case-actions]").forEach(function (el) {
+      el.innerHTML = p.liveUrl
+        ? '<a class="btn btn--outline-light" href="' + esc(p.liveUrl) + '" target="_blank" rel="noopener">' + esc(tr("wf.viewLive")) +
+          '<span class="btn-icon" aria-hidden="true">' + ICONS.external + "</span></a>"
+        : "";
     });
 
     var brandName = L(T.brand.name);

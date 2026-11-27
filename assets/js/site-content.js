@@ -731,6 +731,7 @@ window.TOPTEN = {
     /* featured work labels */
     "lbl.client": "ক্লায়েন্ট", "lbl.industry": "সেক্টর", "lbl.year": "সাল",
     "lbl.services": "যা দিয়েছি", "wf.viewCase": "পূর্ণ কেস স্টাডি দেখুন",
+    "wf.viewLive": "লাইভ সাইট দেখুন",
 
     /* why us */
     "why1.t": "ব্যবসা বোঝে, শুধু কোড নয়",
@@ -893,6 +894,7 @@ window.TOPTEN = {
 
     "lbl.client": "Client", "lbl.industry": "Industry", "lbl.year": "Year",
     "lbl.services": "Delivered", "wf.viewCase": "Read the full case study",
+    "wf.viewLive": "View Live Site",
 
     "why1.t": "We understand business, not just code",
     "why1.d": "We start with your business, your customers and your goals — then build the site around that. You never need to learn technical terms.",
