@@ -24,7 +24,6 @@
 /* ── ≤768 ───────────────────────────────────────────────────── */
 @media (max-width: 768px) {
   :root { --header-h: 66px; }
-  .hero-inner { padding-top: calc(var(--header-h) + 1.2rem); }
   .form-grid { grid-template-columns: 1fr; }
   .contact-panels { grid-template-columns: 1fr; }
   .proj-card { gap: 1.3rem; }

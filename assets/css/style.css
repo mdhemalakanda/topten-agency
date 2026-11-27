@@ -294,7 +294,10 @@ html[lang="bn"] .brand-tag { letter-spacing: 0.02em; text-transform: none; }
   background:
     linear-gradient(to top, rgba(16, 22, 19, 0.94) 0%, rgba(16, 22, 19, 0.62) 42%, rgba(16, 22, 19, 0.28) 75%, rgba(16, 22, 19, 0.38) 100%);
 }
-.hero-inner { position: relative; z-index: 2; width: 100%; padding-block: 0 clamp(4.5rem, 9vw, 7.5rem); }
+.hero-inner {
+  position: relative; z-index: 2; width: 100%;
+  padding-block: calc(var(--header-h) + clamp(1.5rem, 5vh, 3.5rem)) clamp(4.5rem, 9vw, 7.5rem);
+}
 .hero-kicker {
   display: inline-flex; align-items: center; gap: 0.7em;
   font-family: var(--font-display); font-weight: 600; font-size: var(--fs-micro);
@@ -303,7 +306,7 @@ html[lang="bn"] .brand-tag { letter-spacing: 0.02em; text-transform: none; }
   background: rgba(16, 22, 19, 0.35); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
 }
 .hero .display-1 { color: var(--clr-heading-dark); max-width: 24ch; }
-html[lang="bn"] .hero .display-1 { max-width: 21ch; }
+html[lang="bn"] .hero .display-1 { max-width: 23ch; }
 .hero .lead { color: var(--clr-body-dark); max-width: 52ch; margin-top: 1.4rem; }
 html[lang="bn"] .hero .lead { max-width: 46ch; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 2.3rem; }
