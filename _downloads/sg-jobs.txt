@@ -1,9 +1,0 @@
-https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb54C_k3HqUtEw.woff2 assets/fonts/files/SpaceGrotesk-latin-ext-500.woff2
-https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb94C_k3HqUtEw.woff2 assets/fonts/files/SpaceGrotesk-latin-500.woff2
-https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4C_k3HqU.woff2 assets/fonts/files/SpaceGrotesk-vietnamese-500.woff2
-https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb54C_k3HqUtEw.woff2 assets/fonts/files/SpaceGrotesk-latin-ext-600.woff2
-https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb94C_k3HqUtEw.woff2 assets/fonts/files/SpaceGrotesk-latin-600.woff2
-https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4C_k3HqU.woff2 assets/fonts/files/SpaceGrotesk-vietnamese-600.woff2
-https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb54C_k3HqUtEw.woff2 assets/fonts/files/SpaceGrotesk-latin-ext-700.woff2
-https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb94C_k3HqUtEw.woff2 assets/fonts/files/SpaceGrotesk-latin-700.woff2
-https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4C_k3HqU.woff2 assets/fonts/files/SpaceGrotesk-undefined-700.woff2
