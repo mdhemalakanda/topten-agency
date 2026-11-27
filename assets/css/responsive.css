@@ -24,6 +24,7 @@
 /* ── ≤768 ───────────────────────────────────────────────────── */
 @media (max-width: 768px) {
   :root { --header-h: 66px; }
+  .hero-inner { padding-top: calc(var(--header-h) + 1.2rem); }
   .form-grid { grid-template-columns: 1fr; }
   .contact-panels { grid-template-columns: 1fr; }
   .proj-card { gap: 1.3rem; }
@@ -80,7 +81,7 @@
 /* ── touch targets ──────────────────────────────────────────── */
 @media (pointer: coarse) {
   .footer-links a, .drawer-nav a { padding-block: 0.55rem; }
-  .filter-bar button { min-height: 44px; }
+  .filter-bar button, .lang-switch button, .btn { min-height: 44px; }
   .acc-btn { min-height: 48px; }
 }
 

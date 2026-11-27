@@ -35,6 +35,23 @@
       : "হ্যালো টপটেন, আমার ব্যবসার জন্য একটি ওয়েবসাইট নিয়ে কথা বলতে চাই।";
   }
 
+  /* ── hero video autoplay fallback ──────────────────────────── */
+  function initHeroVideo() {
+    var v = document.querySelector(".hero-video");
+    if (!v) return;
+    function tryPlay() {
+      if (v.paused) {
+        var p = v.play();
+        if (p && p.catch) p.catch(function () { /* blocked; poster shows */ });
+      }
+    }
+    tryPlay();
+    v.addEventListener("loadeddata", tryPlay);
+    ["pointerdown", "touchstart", "scroll", "keydown"].forEach(function (ev) {
+      window.addEventListener(ev, tryPlay, { once: true, passive: true });
+    });
+  }
+
   /* ── scroll chrome ─────────────────────────────────────────── */
   function initScrollChrome() {
     var bar = document.querySelector(".progress-bar");
@@ -171,6 +188,7 @@
     window.TOPTENReveal.init();
     window.TOPTENPortfolio.init();
     fillContact();
+    initHeroVideo();
     initScrollChrome();
     initAccordion();
     initForm();

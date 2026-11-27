@@ -251,6 +251,10 @@ html[lang="bn"] .brand-tag { letter-spacing: 0.02em; text-transform: none; }
 .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
 .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+/* drawer's own close button mirrors the X state while the drawer is open */
+.drawer.is-open .drawer-head .nav-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.drawer.is-open .drawer-head .nav-toggle span:nth-child(2) { opacity: 0; }
+.drawer.is-open .drawer-head .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 /* Mobile drawer */
 .drawer {
