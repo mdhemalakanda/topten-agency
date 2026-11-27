@@ -41,9 +41,17 @@ Everything that must be completed before this site goes live. Split by who does 
 - [ ] **[YOU]** OG image — currently a hero-video frame crop (`assets/images/brand/og-image.jpg`, 1200×630). Replace with branded artwork when the final logo exists.
 - [ ] **[LATER]** After launch: submit the sitemap in Google Search Console; add analytics only if you want them (none are bundled).
 
-## 6. Backend note (explicit)
+## 6. Lead backend (Google Sheets — ৳0/month)
 
-- [ ] **[LATER]** The inquiry form is frontend-only by design: it validates and composes a WhatsApp/email message in the visitor's own app. If you want submissions stored or emailed server-side, that requires a backend or a form service — not included in this static build, and the page copy honestly says nothing is stored.
+- [x] **[DONE]** Apps Script backend written and unit-tested (`google-apps-script/Code.gs`, 31 assertions incl. Bengali text, formula-injection guard, honeypot, no-overwrite).
+- [ ] **[YOU]** Activate it (~5 min, exact steps in `google-apps-script/README.md`): create the Sheet → paste `Code.gs` → set `NOTIFY_EMAIL` → Deploy → paste the Web App URL into `contact.leadEndpoint` in `site-content.js`. A sheet (`1l8h3z76DAzE3iaf8ByBAbarz0tdArowKHkECVQzS-kg`) was already created during development.
+- [ ] **[YOU]** The deployed web app needs a **one-time authorization click**: open the Web App URL while logged in → "Authorization needed" → **Review Permissions → Advanced → Go to TopTen Lead Backend (unsafe) → Continue → Allow** (Google shows the "unverified app" warning because this is your own private script). Until this click, visitors' submissions would fail — the site is shipped in fallback mode for exactly this reason.
+- [x] **[DONE]** Frontend tested end-to-end against a faithful mock backend (success, custom budget, honeypot, duplicate clicks, error path); backend logic verified with 31 mocked-service assertions.
+
+## 6b. Live chat (Tawk.to)
+
+- [x] **[DONE]** Official widget code installed on all 6 pages (property `6b09bac23166623cfd6868cb`, widget `1k8f032bl`), bottom-right, back-to-top button auto-repositioned to avoid overlap.
+- [ ] **[YOU]** In your Tawk.to dashboard: set the widget name ("Live Chat & Support"), the welcome message, and your online/offline schedule. Send yourself one test chat and confirm it reaches your inbox.
 
 ## 7. Pre-launch verification
 

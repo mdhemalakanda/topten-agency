@@ -95,50 +95,88 @@
     });
   }
 
-  /* ── inquiry form ──────────────────────────────────────────── */
+  /* ── inquiry form: validate → Apps Script backend (or compose fallback) ── */
   function initForm() {
     var form = document.getElementById("inquiry-form");
     if (!form) return;
 
-    /* service + budget options come from content file; rebuilt on langchange */
     buildServiceOptions();
+    customBudgetToggle();
+
+    var $form = $(form);
+    var submitting = false;
 
     function fieldError(name, on) {
-      var $f = $(form).find('[name="' + name + '"]').closest(".field");
+      var $f = $form.find('[name="' + name + '"]').closest(".field");
       $f.toggleClass("has-error", on);
       $f.find("input, select, textarea").attr("aria-invalid", on ? "true" : "false");
     }
 
+    var RULES = {
+      name: function (v) { return v.trim().length >= 2 && v.length <= 80; },
+      email: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()); },
+      phone: function (v) {
+        var digits = (v.match(/\d/g) || []).length;
+        return digits >= 7 && digits <= 15 && /^[+()\d\s.\-]+$/.test(v.trim());
+      },
+      service: function (v) { return v !== ""; },
+      message: function (v) { return v.trim().length >= 10 && v.length <= 3000; },
+      customBudget: function (v) {
+        if (form.elements.budget.value !== "Custom Budget") return true;
+        var d = bdDigits(v).length;
+        return d >= 3 && d <= 12 && /^[0-9,.\s০-৯]+$/.test(v.trim());
+      }
+    };
+
     function validate() {
       var ok = true, firstBad = null;
-      var rules = {
-        name: function (v) { return v.trim().length >= 2; },
-        email: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()); },
-        phone: function (v) { return /^[+()\d\s-]{9,16}$/.test(v.trim()); },
-        service: function (v) { return v !== ""; },
-        message: function (v) { return v.trim().length >= 10; }
-      };
-      Object.keys(rules).forEach(function (name) {
-        var val = form.elements[name] ? form.elements[name].value : "";
-        var good = rules[name](val || "");
+      Object.keys(RULES).forEach(function (name) {
+        var el = form.elements[name];
+        if (!el) return;
+        var good = RULES[name](el.value || "");
         fieldError(name, !good);
-        if (!good) { ok = false; firstBad = firstBad || form.elements[name]; }
+        if (!good) { ok = false; firstBad = firstBad || el; }
       });
       if (firstBad) firstBad.focus();
       return ok;
     }
 
+    function customBudgetToggle() {
+      var wrap = document.getElementById("f-custom-wrap");
+      if (!wrap) return;
+      var isCustom = form.elements.budget.value === "Custom Budget";
+      wrap.hidden = !isCustom;
+      if (!isCustom) form.elements.customBudget.value = "";
+    }
+
+    /* marketing attribution — hidden fields, never visible in the form */
+    function captureAttribution() {
+      var q = new URLSearchParams(location.search);
+      setOrRemove("pageUrl", location.href);
+      setOrRemove("referrer", document.referrer || "");
+      setOrRemove("utmSource", q.get("utm_source") || "");
+      setOrRemove("utmMedium", q.get("utm_medium") || "");
+      setOrRemove("utmCampaign", q.get("utm_campaign") || "");
+      function setOrRemove(name, value) {
+        var el = form.elements[name];
+        if (value) {
+          if (!el) { el = document.createElement("input"); el.type = "hidden"; el.name = name; form.appendChild(el); }
+          el.value = value;
+        } else if (el) { el.remove(); }
+      }
+    }
+
     function compose() {
       var lang = window.TOPTENLang.get();
       var f = form.elements;
-      var svcLabel = f.service.value;
       var lines = [
         (lang === "en" ? "Name" : "নাম") + ": " + f.name.value.trim(),
         f.company.value.trim() ? (lang === "en" ? "Company" : "প্রতিষ্ঠান") + ": " + f.company.value.trim() : "",
         (lang === "en" ? "Email" : "ইমেইল") + ": " + f.email.value.trim(),
         (lang === "en" ? "Phone" : "ফোন") + ": " + f.phone.value.trim(),
-        (lang === "en" ? "Service" : "সার্ভিস") + ": " + svcLabel,
+        (lang === "en" ? "Service" : "সার্ভিস") + ": " + f.service.value,
         f.budget.value ? (lang === "en" ? "Budget" : "বাজেট") + ": " + f.budget.value : "",
+        f.customBudget && f.customBudget.value ? (lang === "en" ? "Custom budget" : "কাস্টম বাজেট") + ": ৳" + f.customBudget.value : "",
         "",
         (lang === "en" ? "Details" : "বিস্তারিত") + ":",
         f.message.value.trim()
@@ -146,40 +184,104 @@
       return lines.join("\n");
     }
 
-    $(form).on("submit", function (e) {
-      e.preventDefault();
-      if (!validate()) return;
+    function setBusy(on, btn, btnHtml) {
+      submitting = on;
+      btn.prop("disabled", on);
+      btn.html(on ? "<span>" + esc(tr("f.submitting")) + "</span>" : btnHtml);
+    }
+
+    function showSuccessBackend() {
+      $form.add("#form-head").hide();
+      $("#form-error").removeClass("is-visible");
+      $("#form-success-backend").addClass("is-visible").attr("tabindex", "-1").focus();
+      form.reset();
+      buildServiceOptions();
+      customBudgetToggle();
+    }
+
+    function showError() {
+      $("#form-error").addClass("is-visible").attr("tabindex", "-1").focus();
+    }
+
+    /* real submission: native form POST into the hidden iframe; the Apps
+     * Script confirmation page postMessages the result back — success is
+     * claimed ONLY after the backend confirms storage. */
+    function submitToBackend(endpoint, btn, btnHtml) {
+      var settled = false;
+      function onMessage(event) {
+        var d = event.data;
+        if (!d || d.type !== "topten-lead") return;
+        settled = true;
+        window.removeEventListener("message", onMessage);
+        setBusy(false, btn, btnHtml);
+        if (d.ok) showSuccessBackend();
+        else showError();
+      }
+      window.addEventListener("message", onMessage);
+      captureAttribution();
+      form.target = "gas-target";
+      form.action = endpoint;
+      form.method = "POST";
+      form.enctype = "application/x-www-form-urlencoded";
+      form.submit();
+      window.setTimeout(function () {
+        if (settled) return;
+        window.removeEventListener("message", onMessage);
+        setBusy(false, btn, btnHtml);
+        showError();
+      }, 20000);
+    }
+
+    /* fallback while leadEndpoint is not configured: compose for WhatsApp/email */
+    function composeFallback(btn, btnHtml) {
+      captureAttribution();
       var text = compose();
       var subject = encodeURIComponent((window.TOPTENLang.get() === "en" ? "Project inquiry — " : "প্রজেক্ট এনকোয়ারি — ") + form.elements.name.value.trim());
       $("#wa-send").attr("href", "https://wa.me/" + T().contact.whatsapp + "?text=" + encodeURIComponent(text));
       $("#mail-send").attr("href", "mailto:" + T().contact.email + "?subject=" + subject + "&body=" + encodeURIComponent(text));
-      $(form).add("#form-head").hide();
+      $form.add("#form-head").hide();
+      $("#form-error").removeClass("is-visible");
       $("#form-success").addClass("is-visible").attr("tabindex", "-1").focus();
+      setBusy(false, btn, btnHtml);
+    }
+
+    $form.on("submit", function (e) {
+      e.preventDefault();
+      if (submitting) return;                                   // duplicate-click guard
+      if (form.elements.website && form.elements.website.value.trim() !== "") return; // honeypot: bots dropped silently
+      if (!validate()) return;
+      var btn = $form.find('button[type="submit"]');
+      var btnHtml = btn.html();
+      setBusy(true, btn, btnHtml);
+      var endpoint = (T().contact.leadEndpoint || "").trim();
+      if (endpoint) submitToBackend(endpoint, btn, btnHtml);
+      else composeFallback(btn, btnHtml);
     });
 
     $(document).on("click", "[data-form-edit]", function () {
-      $("#form-success").removeClass("is-visible");
-      $(form).add("#form-head").show();
+      $("#form-success, #form-success-backend, #form-error").removeClass("is-visible");
+      $form.add("#form-head").show();
     });
 
     /* live re-validate on blur */
-    $(form).on("blur", "input, select, textarea", function () {
-      if (!this.name || !this.value) return;
-      var name = this.name;
-      var checks = {
-        name: function (v) { return v.trim().length >= 2; },
-        email: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()); },
-        phone: function (v) { return /^[+()\d\s-]{9,16}$/.test(v.trim()); },
-        message: function (v) { return v.trim().length >= 10; }
-      };
-      if (checks[name]) fieldError(name, !checks[name](this.value));
+    $form.on("blur", "input, select, textarea", function () {
+      if (!this.name || !this.value || !RULES[this.name]) return;
+      fieldError(this.name, !RULES[this.name](this.value));
     });
+
+    $form.on("change", 'select[name="budget"]', customBudgetToggle);
   }
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
+  }
+
+  /* Bengali digits (০১২৩৪৫৬৭৮৯) count as digits in the custom budget field */
+  function bdDigits(s) {
+    var map = { "০": "0", "১": "1", "২": "2", "৩": "3", "৪": "4", "৫": "5", "৬": "6", "৭": "7", "৮": "8", "৯": "9" };
+    return String(s == null ? "" : s).replace(/./g, function (ch) { return map[ch] || (/\d/.test(ch) ? ch : ""); });
   }
 
   /* service <select> options (re-run on langchange; keeps the chosen index) */
@@ -207,6 +309,7 @@
     initScrollChrome();
     initAccordion();
     initForm();
+    if (document.querySelector('script[src*="tawk.to"]')) document.body.classList.add("has-tawk");
     document.addEventListener("langchange", function () { fillContact(); buildServiceOptions(); });
   });
 })(jQuery);

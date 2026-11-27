@@ -67,7 +67,12 @@ It checks content shape, bilingual coverage (every `{en,bn}` complete), image ex
 
 - **Language:** Bangla is the default (`<html lang="bn">`, inline Bangla text). English (and Bangla overrides) come from the dictionaries; the choice persists in `localStorage` and re-applies on every page. `<title>` and meta description swap too.
 - **Rendered blocks:** services list/details, process, FAQ, project cards, work grid and case studies render from `site-content.js`. Without JavaScript, those areas show a noscript notice; all core marketing copy (hero, why-us, CTA, about, contact info) is static Bangla and fully readable.
-- **Contact form:** validates (name/email/phone/service/message), then composes a ready message — send via `wa.me` or `mailto`. **No backend: nothing is stored or transmitted by the site itself**; the visitor sends it from their own app. For server-side submissions, wire the form to your backend/Formspree-equivalent later.
+- **Contact form:** validates (name/email/phone/service/message + conditional custom budget), then either
+  (a) **submits the lead to your Google Sheet** via the Google Apps Script backend — when
+  `contact.leadEndpoint` is set (see `google-apps-script/README.md` for the free 5-minute setup),
+  or (b) falls back to composing a ready message for `wa.me`/`mailto` while the backend is not
+  connected. Nothing is stored server-side in mode (b); the success message only appears in mode (a)
+  after the backend confirms the row was saved.
 - **Case studies:** one template (`case-study.html`), project chosen by `?p=slug`. Unknown slugs fall back to the first project.
 
 ## Quality built in

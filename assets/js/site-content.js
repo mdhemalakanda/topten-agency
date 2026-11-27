@@ -31,7 +31,10 @@ window.TOPTEN = {
     // WhatsApp number in international format, digits only (e.g. "8801712345678")
     whatsapp: "8801000000000",                        // ⚠ REPLACE-CONTACT-WHATSAPP — placeholder number, digits-only intl format
     whatsappDisplay: { en: "+880 1XX-XXXXXXX", bn: "+৮৮০ ১XX-XXXXXXX" }, // ⚠ REPLACE
-    email: "hello@topten.example",                    // ⚠ REPLACE-CONTACT-EMAIL — .example is a reserved placeholder domain
+    email: "hello@topten.example",
+    leadEndpoint: "",  // ⚠ ACTIVATE LEADS: complete the one-time authorization (open the exec URL in your browser → Review Permissions → Advanced → Allow), then paste this URL:
+                       // https://script.google.com/macros/s/AKfycbw08_YG_iRzEWJKbT-cma1MQ7vjplt6Fr0hvFjz0s84Uv0iPCbjAQOHyoakc7b7vJJ3/exec
+                       // Full instructions: google-apps-script/README.md. Empty = WhatsApp/email compose fallback.                    // ⚠ REPLACE-CONTACT-EMAIL — .example is a reserved placeholder domain
     address: { en: "", bn: "" },                      // add when you want it public
     social: { facebook: "", instagram: "", linkedin: "", youtube: "" } // "" = link hidden
   },
@@ -819,8 +822,13 @@ window.TOPTEN = {
     "f.email": "ইমেইল *", "f.phone": "ফোন / WhatsApp *",
     "f.service": "কোন সার্ভিস দরকার? *", "f.servicePick": "একটি বেছে নিন",
     "f.budget": "আনুমানিক বাজেট (ঐচ্ছিক)", "f.budgetPick": "এখনো ঠিক করিনি",
-    "f.b1": "৫০ হাজার টাকার নিচে", "f.b2": "৫০ হাজার – ১ লাখ টাকা",
-    "f.b3": "১ – ২.৫ লাখ টাকা", "f.b4": "২.৫ লাখ টাকার বেশি",
+    "f.customBudget": "আপনার কাস্টম বাজেট লিখুন (টাকা)",
+    "e.custom": "কাস্টম বাজেট সংখ্যায় লিখুন (টাকা)",
+    "f.submitting": "জমা হচ্ছে...",
+    "f.okTitle": "ধন্যবাদ!",
+    "f.okMsg": "আপনার প্রজেক্টের তথ্য সফলভাবে জমা হয়েছে। আমরা শীঘ্রই আপনার সঙ্গে যোগাযোগ করব।",
+    "f.errTitle": "জমা দেওয়া যায়নি",
+    "f.errMsg": "দুঃখিত! আপনার তথ্য জমা দেওয়া যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।",
     "f.message": "প্রজেক্ট সম্পর্কে লিখুন *",
     "f.msgHint": "আপনার ব্যবসা, কী দরকার, কবে চান — যত খুঁটিনাটি পারেন লিখুন।",
     "f.submit": "মেসেজ তৈরি করুন",
@@ -973,8 +981,13 @@ window.TOPTEN = {
     "f.email": "Email *", "f.phone": "Phone / WhatsApp *",
     "f.service": "Which service do you need? *", "f.servicePick": "Choose one",
     "f.budget": "Estimated budget (optional)", "f.budgetPick": "Not decided yet",
-    "f.b1": "Under BDT 50,000", "f.b2": "BDT 50,000 – 100,000",
-    "f.b3": "BDT 100,000 – 250,000", "f.b4": "Above BDT 250,000",
+    "f.customBudget": "Enter your custom budget (BDT)",
+    "e.custom": "Please enter the custom budget as a number (BDT)",
+    "f.submitting": "Submitting...",
+    "f.okTitle": "Thank you!",
+    "f.okMsg": "Your project details have been submitted successfully. We will get back to you shortly.",
+    "f.errTitle": "Submission failed",
+    "f.errMsg": "Sorry! Your information could not be submitted. Please try again.",
     "f.message": "About your project *",
     "f.msgHint": "Your business, what you need, and when — as much detail as you can.",
     "f.submit": "Prepare my message",

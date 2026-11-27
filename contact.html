@@ -182,17 +182,26 @@
             <label for="f-budget" data-i18n="f.budget">আনুমানিক বাজেট (ঐচ্ছিক)</label>
             <select id="f-budget" name="budget">
               <option value="" data-i18n="f.budgetPick">এখনো ঠিক করিনি</option>
-              <option data-i18n="f.b1">৫০ হাজার টাকার নিচে</option>
-              <option data-i18n="f.b2">৫০ হাজার – ১ লাখ টাকা</option>
-              <option data-i18n="f.b3">১ – ২.৫ লাখ টাকা</option>
-              <option data-i18n="f.b4">২.৫ লাখ টাকার বেশি</option>
+              <option>৳৫,০০০</option>
+              <option>৳১৫,০০০</option>
+              <option>৳৩০,০০০</option>
+              <option value="Custom Budget">Custom Budget</option>
             </select>
+          </div>
+          <div class="field field--full" id="f-custom-wrap" hidden>
+            <label for="f-custom-budget" data-i18n="f.customBudget">আপনার কাস্টম বাজেট লিখুন (টাকা)</label>
+            <input id="f-custom-budget" name="customBudget" type="text" inputmode="numeric" autocomplete="off" placeholder="যেমন: ২৫,০০০" aria-describedby="err-custom">
+            <p class="error-msg" id="err-custom" data-i18n="e.custom">কাস্টম বাজেট সংখ্যায় লিখুন (টাকা)</p>
           </div>
           <div class="field field--full">
             <label for="f-message" data-i18n="f.message">প্রজেক্ট সম্পর্কে লিখুন *</label>
             <textarea id="f-message" name="message" required aria-describedby="err-message f-msg-hint"></textarea>
             <p id="f-msg-hint" style="font-size:var(--fs-micro);color:var(--clr-body)" data-i18n="f.msgHint">আপনার ব্যবসা, কী দরকার, কবে চান — যত খুঁটিনাটি পারেন লিখুন।</p>
             <p class="error-msg" id="err-message" data-i18n="e.message">প্রজেক্ট সম্পর্কে অন্তত কয়েক লাইন লিখুন</p>
+          </div>
+          <div class="hp-field" aria-hidden="true">
+            <label for="f-website-hp">Website</label>
+            <input id="f-website-hp" name="website" type="text" tabindex="-1" autocomplete="off">
           </div>
           <div class="field--full" style="display:grid;gap:0.9rem;justify-items:start">
             <button class="btn btn--solid btn--lg" type="submit">
@@ -202,6 +211,18 @@
             <p class="form-note" data-i18n="f.privacy">কোনো তথ্য সার্ভারে জমা হয় না — মেসেজটি আপনার নিজের WhatsApp/ইমেইল অ্যাপে তৈরি হয়, পাঠানোর আগে আপনি দেখে নিতে পারবেন।</p>
           </div>
         </form>
+        <div id="form-error" class="form-success" role="alert" style="background:#FBEFEC;border:1px solid var(--clr-error);border-radius:var(--radius-m);padding:1.4rem">
+          <h3 class="h3" data-i18n="f.errTitle">জমা দেওয়া যায়নি</h3>
+          <p style="margin-top:0.4rem;font-size:var(--fs-small)" data-i18n="f.errMsg">দুঃখিত! আপনার তথ্য জমা দেওয়া যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।</p>
+        </div>
+        <div id="form-success-backend" class="form-success" role="status" style="background:var(--clr-primary-soft);border:1px solid var(--clr-border);border-radius:var(--radius-m);padding:clamp(1.8rem,4vw,2.6rem)">
+          <span style="background:var(--clr-primary-soft);color:var(--clr-primary);width:52px;height:52px;border-radius:14px;display:grid;place-items:center" aria-hidden="true">
+            <svg style="width:26px;height:26px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg>
+          </span>
+          <h3 class="h3" style="margin-top:1.1rem" data-i18n="f.okTitle">ধন্যবাদ!</h3>
+          <p style="margin-top:0.4rem;font-size:var(--fs-small);max-width:56ch" data-i18n="f.okMsg">আপনার প্রজেক্টের তথ্য সফলভাবে জমা হয়েছে। আমরা শীঘ্রই আপনার সঙ্গে যোগাযোগ করব।</p>
+        </div>
+        <iframe id="gas-target" name="gas-target" style="display:none" title="form submission" tabindex="-1" aria-hidden="true"></iframe>
         <noscript><div class="noscript-note">ফর্মটি জাভাস্ক্রিপ্ট ছাড়া কাজ করে না — সরাসরি WhatsApp বা ইমেইলে যোগাযোগ করুন (উপরের প্যানেল দেখুন)।</div></noscript>
 
         <div id="form-success" class="form-success" style="background:var(--clr-surface);border:1px solid var(--clr-border);border-radius:var(--radius-m);padding:clamp(1.8rem,4vw,2.6rem)" role="status">
@@ -310,5 +331,18 @@
   <script src="assets/js/portfolio.js" defer></script>
   <script src="assets/js/animations.js" defer></script>
   <script src="assets/js/main.js" defer></script>
+  <!-- Start of Tawk.to Script -->
+  <script type="text/javascript">
+  var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+  (function(){
+  var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+  s1.async=true;
+  s1.src='https://embed.tawk.to/6b09bac23166623cfd6868cb/1k8f032bl';
+  s1.charset='UTF-8';
+  s1.setAttribute('crossorigin','*');
+  s0.parentNode.insertBefore(s1,s0);
+  })();
+  </script>
+  <!-- End of Tawk.to Script -->
 </body>
 </html>
