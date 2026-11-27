@@ -142,7 +142,18 @@
     var slug = new URLSearchParams(location.search).get("p");
     var p = T.projects.filter(function (x) { return x.slug === slug; })[0] || T.projects[0];
     var other = T.projects.filter(function (x) { return x.slug !== p.slug; })[0];
-    var mainImg = p.images.desktop[0];
+
+    /* page-hero slots (outside the main root) */
+    document.querySelectorAll("[data-case-title]").forEach(function (el) { el.textContent = L(p.title); });
+    document.querySelectorAll("[data-case-client]").forEach(function (el) { el.textContent = p.client; });
+    document.querySelectorAll("[data-case-industry]").forEach(function (el) { el.textContent = L(p.industry); });
+    document.querySelectorAll("[data-case-year]").forEach(function (el) { el.textContent = p.year; });
+    document.querySelectorAll("[data-case-services]").forEach(function (el) {
+      el.innerHTML = L(p.services).map(function (s) { return '<span class="chip">' + esc(s) + "</span>"; }).join(" ");
+    });
+    document.querySelectorAll("[data-case-cats]").forEach(function (el) {
+      el.innerHTML = p.categories.map(function (c) { return '<span class="chip">' + esc(catLabel(c)) + "</span>"; }).join(" ");
+    });
 
     document.title = window.TOPTENLang.get() === "en"
       ? p.client + " Case Study — TopTen Digital Agency"
