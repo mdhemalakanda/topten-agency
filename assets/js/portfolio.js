@@ -38,6 +38,7 @@
         "<div><h3>" + esc(L(s.title)) + "</h3><p>" + esc(L(s.tagline)) + "</p></div>" +
         '<span class="go" aria-hidden="true">' + ICONS.arrow + "</span></a>";
     }).join("");
+    refreshReveals(el);
   }
 
   function renderServiceDetails(el) {
@@ -58,6 +59,7 @@
         '<p style="margin-top:1.5rem"><a class="text-link" href="contact.html">' + esc(tr("sp.detailCta")) + " " + ICONS.arrow + "</a></p>" +
         "</div></article>";
     }).join("");
+    refreshReveals(el);
   }
 
   function renderProcess(el) {
@@ -67,6 +69,7 @@
         '<span class="marker" aria-hidden="true">' + (i + 1) + "</span>" +
         "<h3>" + esc(L(p.title)) + "</h3><p>" + esc(L(p.desc)) + "</p></li>";
     }).join("") + "</ol>";
+    refreshReveals(el);
   }
 
   function renderFaq(el) {
@@ -76,6 +79,7 @@
         '<button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-' + i + '"><span>' + esc(L(f.q)) + '</span><span class="plus" aria-hidden="true"></span></button>' +
         '<div class="acc-panel" id="faq-' + i + '" role="region"><p>' + esc(L(f.a)) + "</p></div></div>";
     }).join("");
+    refreshReveals(el);
   }
 
   function catLabel(id) {
