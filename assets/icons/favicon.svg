@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- TopTen temporary mark — replace with final logo. Central config: assets/js/site-content.js -->
+  <rect width="64" height="64" rx="14" fill="#101613"/>
+  <rect x="13" y="17" width="38" height="9" rx="2" fill="#C89E45"/>
+  <rect x="27.5" y="17" width="9" height="33" rx="2" fill="#C89E45"/>
+  <rect x="40" y="43" width="7" height="7" rx="1.5" fill="#0E5A43"/>
+</svg>
