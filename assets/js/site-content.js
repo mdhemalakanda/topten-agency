@@ -41,7 +41,11 @@ window.TOPTEN = {
     { id: "business-website", label: { en: "Business Website", bn: "বিজনেস ওয়েবসাইট" } },
     { id: "ecom",             label: { en: "E-commerce Catalogue", bn: "ই-কমার্স ক্যাটালগ" } },
     { id: "healthcare",       label: { en: "Healthcare", bn: "হেলথকেয়ার" } },
-    { id: "bilingual",        label: { en: "Bilingual (BN/EN)", bn: "দ্বিভাষিক (বাংলা/ইংরেজি)" } }
+    { id: "bilingual",        label: { en: "Bilingual (BN/EN)", bn: "দ্বিভাষিক (বাংলা/ইংরেজি)" } },
+    { id: "wordpress",        label: { en: "WordPress", bn: "ওয়ার্ডপ্রেস" } },
+    { id: "education",        label: { en: "Education", bn: "শিক্ষা" } },
+    { id: "industrial",       label: { en: "Industrial & Construction", bn: "ইন্ডাস্ট্রিয়াল ও কনস্ট্রাকশন" } },
+    { id: "corporate",        label: { en: "Corporate", bn: "কর্পোরেট" } }
   ],
 
   /* ── Services (7) ──────────────────────────────────────────── */
@@ -379,13 +383,303 @@ window.TOPTEN = {
         desktop: ["dd-home.webp", "dd-shop.webp", "dd-product.webp"],
         mobile: ["dd-shop-m.webp", "dd-product-m.webp"]
       },
-      liveUrl: "",
+      liveUrl: "https://designdecor.com.bd/",
       note: {
-        en: "Client demo project — a full walkthrough is available on request.",
-        bn: "ক্লায়েন্ট ডেমো প্রজেক্ট — অনুরোধে সম্পূর্ণ ওয়াকথ্রু দেখানো হয়।"
+        en: "Live project — visit the site.",
+        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
+      }
+    },
+    {
+      slug: "equipments-parts",
+      client: "Equipments Parts Collection",
+      title: {
+        en: "Bilingual Catalogue Site for a Heavy-Equipment Parts Distributor",
+        bn: "হেভি ইকুইপমেন্ট পার্টস ডিস্ট্রিবিউটরের জন্য দ্বিভাষিক ক্যাটালগ সাইট"
+      },
+      industry: { en: "Industrial — Heavy Equipment Spare Parts", bn: "ইন্ডাস্ট্রিয়াল — হেভি ইকুইপমেন্ট স্পেয়ার পার্টস" },
+      year: "2026",
+      categories: ["business-website", "industrial", "bilingual"],
+      services: {
+        en: ["Bilingual catalogue (EN + Bangla)", "Brand catalogues: CTP, HANDOK, ITR, JIC", "Category-based product browsing", "Request-a-quote flow", "Company & contact pages"],
+        bn: ["দ্বিভাষিক ক্যাটালগ (ইংরেজি + বাংলা)", "ব্র্যান্ড ক্যাটালগ: CTP, HANDOK, ITR, JIC", "ক্যাটাগরি-ভিত্তিক প্রোডাক্ট ব্রাউজিং", "রিকোয়েস্ট-আ-কোট ফ্লো", "কোম্পানি ও কন্টাক্ট পেজ"]
+      },
+      summary: {
+        en: "A bilingual catalogue site for a Dhaka-based distributor of heavy earth-moving equipment, mining and gas-generator spare parts — organised by the brands buyers already know, with a request-a-quote flow for trade customers.",
+        bn: "ঢাকাভিত্তিক হেভি ইকুইপমেন্ট, মাইনিং ও গ্যাস জেনারেটর স্পেয়ার পার্টস ডিস্ট্রিবিউটরের জন্য দ্বিভাষিক ক্যাটালগ সাইট — ক্রেতাদের পরিচিত ব্র্যান্ড অনুযায়ী সাজানো, ট্রেড ক্রেতাদের জন্য কোট রিকোয়েস্ট ফ্লোসহ।"
+      },
+      challenge: {
+        en: "Spare-parts buyers search by machine model and part brand. The distributor needed a catalogue that trade customers could browse quickly in English or Bangla, and a simple way to turn browsing into a quote request instead of endless phone tag.",
+        bn: "স্পেয়ার পার্টসের ক্রেতা খোঁজেন মেশিন মডেল ও পার্ট ব্র্যান্ড ধরে। ডিস্ট্রিবিউটরের দরকার ছিল এমন ক্যাটালগ — যা ট্রেড ক্রেতা ইংরেজি বা বাংলায় দ্রুত ব্রাউজ করতে পারেন, আর ব্রাউজিংকে সহজে কোট রিকোয়েস্টে রূপ দেয়।"
+      },
+      approach: {
+        en: "We organised the catalogue around the brands the industry already knows — CTP, HANDOK, ITR and JIC — kept navigation category-first, presented both languages for local and international buyers, and made Request a Quote reachable from every screen.",
+        bn: "ক্যাটালগ সাজিয়েছি ইন্ডাস্ট্রির পরিচিত ব্র্যান্ডগুলোকে কেন্দ্র করে — CTP, HANDOK, ITR ও JIC — নেভিগেশন ক্যাটাগরি-ফার্স্ট রেখেছি, দেশি ও বিদেশি ক্রেতাদের জন্য দুই ভাষা রেখেছি, আর Request a Quote প্রতিটি স্ক্রিন থেকে পৌঁছানো যায় এমন করেছি।"
+      },
+      deliverables: {
+        en: ["Bilingual catalogue website (EN + Bangla)", "Brand-wise catalogues: CTP, HANDOK, ITR, JIC, ZW, WYS, KPMC", "Category-based product browsing", "Request-a-quote enquiry flow", "Company and contact pages", "Mobile-first responsive design"],
+        bn: ["দ্বিভাষিক ক্যাটালগ ওয়েবসাইট (ইংরেজি + বাংলা)", "ব্র্যান্ড-ভিত্তিক ক্যাটালগ: CTP, HANDOK, ITR, JIC, ZW, WYS, KPMC", "ক্যাটাগরি-ভিত্তিক প্রোডাক্ট ব্রাউজিং", "রিকোয়েস্ট-আ-কোট এনকোয়ারি ফ্লো", "কোম্পানি ও কন্টাক্ট পেজ", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
+      },
+      images: {
+        cover: "ep-cover.webp",
+        desktop: ["ep-cover.webp", "ep-full.webp"],
+        mobile: ["ep-mobile.webp"]
+      },
+      liveUrl: "https://equipmentspartscollection.com/",
+      note: {
+        en: "Live project — visit the site.",
+        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
+      }
+    },
+    {
+      slug: "skincare-stylist",
+      client: "SkinCare Stylist",
+      title: {
+        en: "Editorial Skincare Publication in WordPress",
+        bn: "ওয়ার্ডপ্রেসে এডিটরিয়াল স্কিনকেয়ার পাবলিকেশন"
+      },
+      industry: { en: "Beauty & Skincare — Content", bn: "বিউটি ও স্কিনকেয়ার — কনটেন্ট" },
+      year: "2026",
+      categories: ["business-website", "wordpress"],
+      services: {
+        en: ["WordPress design & development", "Custom Elementor layouts", "Editorial serif identity", "Blog & About structure", "On-site search", "Managed hosting setup"],
+        bn: ["ওয়ার্ডপ্রেস ডিজাইন ও ডেভেলপমেন্ট", "কাস্টম Elementor লেআউট", "এডিটরিয়াল সেরিফ আইডেন্টিটি", "ব্লগ ও অ্যাবাউট স্ট্রাকচার", "সাইট-সার্চ", "ম্যানেজড হোস্টিং সেটআপ"]
+      },
+      summary: {
+        en: "An editorial skincare publication with a fashion-magazine feel — a giant serif wordmark, calm typography and a deliberately small page set, built in WordPress with Elementor so the owner can keep publishing without touching code.",
+        bn: "ফ্যাশন-ম্যাগাজিন ফিলের এডিটরিয়াল স্কিনকেয়ার পাবলিকেশন — বিশাল সেরিফ ওয়ার্ডমার্ক, শান্ত টাইপোগ্রাফি আর ইচ্ছাকৃতভাবে ছোট পেজ সেট; ওয়ার্ডপ্রেস + Elementor-এ তৈরি, যাতে মালিক কোড ছুঁয়েই না লিখতে পারেন।"
+      },
+      challenge: {
+        en: "The client wanted a skincare publication that reads like a fashion magazine rather than a typical blog — big type, calm whitespace, and a structure a non-technical owner can keep writing in.",
+        bn: "ক্লায়েন্ট চেয়েছিলেন এমন স্কিনকেয়ার পাবলিকেশন যা সাধারণ ব্লগের বদলে ফ্যাশন ম্যাগাজিনের মতো পড়া যায় — বড় টাইপ, শান্ত হোয়াইটস্পেস, আর নন-টেকনিক্যাল মালিকও যেখানে লিখে যেতে পারেন এমন স্ট্রাকচার।"
+      },
+      approach: {
+        en: "We built the site in WordPress with Elementor so publishing needs no code, chose an editorial serif identity, and kept the page set deliberately small: blog, about, search — everything else is the writing.",
+        bn: "ওয়ার্ডপ্রেস + Elementor-এ বানিয়েছি যাতে পাবলিশিংয়ে কোড লাগে না, বেছে নিয়েছি এডিটরিয়াল সেরিফ আইডেন্টিটি, আর পেজ সেট ইচ্ছা করেই ছোট রেখেছি: ব্লগ, অ্যাবাউট, সার্চ — বাকিটা সবই লেখা।"
+      },
+      deliverables: {
+        en: ["WordPress website (GoDaddy managed hosting)", "Custom Elementor layouts", "Editorial typography identity", "Blog and About structure", "On-site search"],
+        bn: ["ওয়ার্ডপ্রেস ওয়েবসাইট (GoDaddy ম্যানেজড হোস্টিং)", "কাস্টম Elementor লেআউট", "এডিটরিয়াল টাইপোগ্রাফি আইডেন্টিটি", "ব্লগ ও অ্যাবাউট স্ট্রাকচার", "সাইট-সার্চ"]
+      },
+      images: {
+        cover: "sc-cover.webp",
+        desktop: ["sc-cover.webp", "sc-full.webp"],
+        mobile: ["sc-mobile.webp"]
+      },
+      liveUrl: "https://skincarestylist.com/",
+      note: {
+        en: "Live project — currently in coming-soon mode; captured from the logged-in view.",
+        bn: "লাইভ প্রজেক্ট — সর্বজনীন লঞ্চের আগে কামিং-সুন মোডে আছে; লগইন করা ভিউ থেকে ক্যাপচার করা।"
+      }
+    },
+    {
+      slug: "vaygains",
+      client: "VAYGA (VayGains)",
+      title: {
+        en: "Corporate Site for a Commercial Insurance Brokerage",
+        bn: "কমার্শিয়াল ইনস্যুরেন্স ব্রোকারেজের জন্য কর্পোরেট সাইট"
+      },
+      industry: { en: "Insurance — B2B Services", bn: "ইনস্যুরেন্স — বি২বি সার্ভিস" },
+      year: "2026",
+      categories: ["business-website", "corporate", "wordpress"],
+      services: {
+        en: ["WordPress corporate website", "Industries & approach pages", "Consultation request flow", "Dark cinematic art direction"],
+        bn: ["ওয়ার্ডপ্রেস কর্পোরেট ওয়েবসাইট", "ইন্ডাস্ট্রিজ ও অ্যাপ্রোচ পেজ", "কনসালটেশন রিকোয়েস্ট ফ্লো", "ডার্ক সিনেমাটিক আর্ট ডিরেকশন"]
+      },
+      summary: {
+        en: "A corporate presence for a commercial insurance brokerage and risk-management consultancy — dark, cinematic art direction with a clear consultation path for business clients.",
+        bn: "কমার্শিয়াল ইনস্যুরেন্স ব্রোকারেজ ও রিস্ক-ম্যানেজমেন্ট কনসালটিংয়ের জন্য কর্পোরেট উপস্থিতি — ডার্ক, সিনেমাটিক আর্ট ডিরেকশন আর ব্যবসায়িক ক্লায়েন্টের জন্য স্পষ্ট কনসালটেশন পথ।"
+      },
+      challenge: {
+        en: "Insurance brokerage sells trust and expertise. The site had to read senior and calm from the first scroll, explain the industries served, and route serious enquiries into a consultation request.",
+        bn: "ইনস্যুরেন্স ব্রোকারেজ বিক্রি করে আস্থা ও দক্ষতা। সাইটকে প্রথম স্ক্রলেই সিনিয়র ও শান্ত মনে হতে হবে, যে সেক্টরগুলোতে সার্ভিস দেয় তা ব্যাখ্যা করতে হবে, আর সিরিয়াস এনকোয়ারিকে কনসালটেশন রিকোয়েস্টে পৌঁছে দিতে হবে।"
+      },
+      approach: {
+        en: "We kept the design deliberately restrained — a dark, photographic hero, short confident copy, and a page structure that moves a visitor from industries to the firm's approach to a consultation request.",
+        bn: "ডিজাইন ইচ্ছা করেই সংযত রাখা হয়েছে — ডার্ক, ফটোগ্রাফিক হিরো, ছোট আত্মবিশ্বাসী কপি, আর এমন পেজ স্ট্রাকচার যা ভিজিটরকে ইন্ডাস্ট্রিজ থেকে ফার্মের অ্যাপ্রোচ হয়ে কনসালটেশন রিকোয়েস্টে পৌঁছে দেয়।"
+      },
+      deliverables: {
+        en: ["WordPress corporate website", "Home, About, Industries, Approach pages", "Consultation request flow", "Responsive design"],
+        bn: ["ওয়ার্ডপ্রেস কর্পোরেট ওয়েবসাইট", "হোম, অ্যাবাউট, ইন্ডাস্ট্রিজ, অ্যাপ্রোচ পেজ", "কনসালটেশন রিকোয়েস্ট ফ্লো", "রেসপনসিভ ডিজাইন"]
+      },
+      images: {
+        cover: "vy-cover.webp",
+        desktop: ["vy-cover.webp", "vy-full.webp"],
+        mobile: ["vy-mobile.webp"]
+      },
+      liveUrl: "https://vaygains.com",
+      note: {
+        en: "Live project — visit the site.",
+        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
+      }
+    },
+    {
+      slug: "perbelo",
+      client: "Perbelo (পারবেলো)",
+      title: {
+        en: "K-Beauty Online Shop in Bangla",
+        bn: "বাংলায় কে-বিউটি অনলাইন শপ"
+      },
+      industry: { en: "Beauty & Skincare — E-commerce", bn: "বিউটি ও স্কিনকেয়ার — ই-কমার্স" },
+      year: "2026",
+      categories: ["ecom", "bilingual"],
+      services: {
+        en: ["Online shop (WordPress + WooCommerce)", "Category navigation: eyes, face, body, lips, skin type, baby care", "Product search", "Cart and sign-in flow", "Brand showcases (Missha, COSRX)", "Bangla-first storefront"],
+        bn: ["অনলাইন শপ (ওয়ার্ডপ্রেস + WooCommerce)", "ক্যাটাগরি নেভিগেশন: চোখ, ফেস, বডি, লিপস, স্কিন টাইপ, বেবি কেয়ার", "প্রোডাক্ট সার্চ", "কার্ট ও সাইন-ইন ফ্লো", "ব্র্যান্ড শোকেস (Missha, COSRX)", "বাংলা-ফার্স্ট স্টোরফ্রন্ট"]
+      },
+      summary: {
+        en: "A Bangla-language skincare shop stocking Korean brands like Missha and COSRX — search, categories by skin concern, a working cart and sign-in, so a first-time buyer can find and order in minutes.",
+        bn: "মিশা ও কোসরেক্সের মতো কোরিয়ান ব্র্যান্ডসহ বাংলা-ভাষার স্কিনকেয়ার শপ — সার্চ, স্কিন কনসার্ন ধরে ক্যাটাগরি, কার্ট ও সাইন-ইন, যাতে নতুন ক্রেতাও মিনিটেই খুঁজে অর্ডার করতে পারেন।"
+      },
+      challenge: {
+        en: "K-beauty shoppers search by skin concern and product type, in Bangla. The shop needed category-first navigation, fast search and a familiar cart flow — on a storefront that reads naturally in Bangla.",
+        bn: "কে-বিউটি ক্রেতা খোঁজেন স্কিন কনসার্ন ও প্রোডাক্ট টাইপ ধরে, বাংলায়। শপে দরকার ছিল ক্যাটাগরি-ফার্স্ট নেভিগেশন, দ্রুত সার্চ আর পরিচিত কার্ট ফ্লো — এমন স্টোরফ্রন্টে যা বাংলায় স্বাভাবিকভাবে পড়া যায়।"
+      },
+      approach: {
+        en: "We structured the catalogue the way skincare shoppers think — eyes, face, body, lips, skin type, baby care — put search in the header, and kept the purchase path (cart → sign-in → order) short.",
+        bn: "ক্যাটালগ সাজিয়েছি স্কিনকেয়ার ক্রেতার ভাবনার মতোই — চোখ, ফেস, বডি, লিপস, স্কিন টাইপ, বেবি কেয়ার — হেডারে সার্চ, আর কেনার পথ (কার্ট → সাইন-ইন → অর্ডার) ছোট রেখেছি।"
+      },
+      deliverables: {
+        en: ["Bangla storefront (WordPress + WooCommerce)", "Category & skin-type navigation", "Product search", "Cart and customer accounts", "Brand landing showcases"],
+        bn: ["বাংলা স্টোরফ্রন্ট (ওয়ার্ডপ্রেস + WooCommerce)", "ক্যাটাগরি ও স্কিন-টাইপ নেভিগেশন", "প্রোডাক্ট সার্চ", "কার্ট ও কাস্টমার অ্যাকাউন্ট", "ব্র্যান্ড ল্যান্ডিং শোকেস"]
+      },
+      images: {
+        cover: "pb-cover.webp",
+        desktop: ["pb-cover.webp", "pb-full.webp"],
+        mobile: ["pb-mobile.webp"]
+      },
+      liveUrl: "https://perbelo.com/",
+      note: {
+        en: "Live project — visit the site.",
+        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
+      }
+    },
+    {
+      slug: "sheba-supplier",
+      client: "সেবা সাপ্লায়ার বিডি (Sheba Supplier BD)",
+      title: {
+        en: "Bangla-First Site for a Dhaka Construction Supplier",
+        bn: "ঢাকার নির্মাণ সামগ্রী সরবরাহকারীর জন্য বাংলা-ফার্স্ট সাইট"
+      },
+      industry: { en: "Construction Materials & Engineering Services", bn: "নির্মাণ সামগ্রী ও প্রকৌশল সেবা" },
+      year: "2026",
+      categories: ["business-website", "industrial", "bilingual"],
+      services: {
+        en: ["Bangla-first business website", "Service pages: RAJUK/NHA support, electrical, sanitary-plumbing, CCTV", "Quote request + WhatsApp contact", "English version toggle", "Fast static build"],
+        bn: ["বাংলা-ফার্স্ট বিজনেস ওয়েবসাইট", "সার্ভিস পেজ: RAJUK/NHA সহায়তা, ইলেকট্রিক্যাল, স্যানিটারি-প্লাম্বিং, CCTV", "কোট রিকোয়েস্ট + WhatsApp যোগাযোগ", "ইংরেজি ভার্সন টগল", "দ্রুত স্ট্যাটিক বিল্ড"]
+      },
+      summary: {
+        en: "A Bangla-first site for a Dhaka construction-materials supplier and engineering service — steel and materials supply, RAJUK/NHA application support and installation services, with quote requests one WhatsApp tap away.",
+        bn: "ঢাকার নির্মাণ সামগ্রী সরবরাহকারী ও প্রকৌশল সেবা প্রতিষ্ঠানের বাংলা-ফার্স্ট সাইট — স্টিল ও সামগ্রী সরবরাহ, RAJUK/NHA আবেদন সহায়তা আর ইনস্টলেশন সেবা; কোট রিকোয়েস্ট এক WhatsApp ট্যাপ দূরে।"
+      },
+      challenge: {
+        en: "Construction clients in Dhaka call suppliers they trust. Sheba Supplier needed its full service range — supply, RAJUK/NHA support, installations — explained clearly in Bangla, with a quote path faster than a phone call.",
+        bn: "ঢাকার নির্মাণ ক্লায়েন্ট ফোন করেন যে সাপ্লায়ারকে বিশ্বাস করেন, তাকেই। সেবা সাপ্লায়ারের দরকার ছিল পুরো সার্ভিস রেঞ্জ — সরবরাহ, RAJUK/NHA সহায়তা, ইনস্টলেশন — বাংলায় স্পষ্টভাবে ব্যাখ্যা করা, আর ফোনকলের চেয়ে দ্রুত কোট-পথ।"
+      },
+      approach: {
+        en: "We wrote the whole site Bangla-first with an English toggle, structured services the way clients ask for them, and put quote requests on WhatsApp — the channel contractors actually use.",
+        bn: "পুরো সাইট লিখেছি বাংলা-ফার্স্ট, সাথে ইংরেজি টগল; সার্ভিসগুলো সাজিয়েছি ক্লায়েন্ট যেভাবে চান সেভাবেই, আর কোট রিকোয়েস্ট রেখেছি WhatsApp-এ — ঠিকাদাররা যে চ্যানেলটাই ব্যবহার করেন।"
+      },
+      deliverables: {
+        en: ["Bangla-first website with English toggle", "Service pages (supply, RAJUK/NHA, electrical, sanitary-plumbing, CCTV)", "Quote request via call or WhatsApp", "Static hosting — fast on mobile networks"],
+        bn: ["বাংলা-ফার্স্ট ওয়েবসাইট, ইংরেজি টগলসহ", "সার্ভিস পেজ (সরবরাহ, RAJUK/NHA, ইলেকট্রিক্যাল, স্যানিটারি-প্লাম্বিং, CCTV)", "কল বা WhatsApp-এ কোট রিকোয়েস্ট", "স্ট্যাটিক হোস্টিং — মোবাইল নেটওয়ার্কেও দ্রুত"]
+      },
+      images: {
+        cover: "sb-cover.webp",
+        desktop: ["sb-cover.webp", "sb-full.webp"],
+        mobile: ["sb-mobile.webp"]
+      },
+      liveUrl: "https://mdhemalakanda.github.io/sheba-supplier-bd/",
+      note: {
+        en: "Live project — visit the site.",
+        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
+      }
+    },
+    {
+      slug: "skylark-education",
+      client: "Skylark Education",
+      title: {
+        en: "English-Learning Platform for SSC & HSC Students",
+        bn: "এসএসসি ও এইচএসসি শিক্ষার্থীদের ইংরেজি শেখার প্ল্যাটফর্ম"
+      },
+      industry: { en: "Education — English Learning", bn: "শিক্ষা — ইংরেজি শেখা" },
+      year: "2026",
+      categories: ["education", "business-website"],
+      services: {
+        en: ["Education platform design", "Section library: grammar, literature, academic, writing", "Board questions & admission resources", "On-site search", "Login / registration flow"],
+        bn: ["এডুকেশন প্ল্যাটফর্ম ডিজাইন", "সেকশন লাইব্রেরি: গ্রামার, লিটারেচার, অ্যাকাডেমিক, রাইটিং", "বোর্ড প্রশ্ন ও ভর্তি রিসোর্স", "সাইট-সার্চ", "লগইন / রেজিস্ট্রেশন ফ্লো"]
+      },
+      summary: {
+        en: "A free, syllabus-aligned English-learning platform for SSC and HSC students — organised into grammar, literature, academic and writing sections with board questions and admission resources.",
+        bn: "এসএসসি ও এইচএসসি শিক্ষার্থীদের জন্য ফ্রি, সিলেবাস-সংযুক্ত ইংরেজি শেখার প্ল্যাটফর্ম — গ্রামার, লিটারেচার, অ্যাকাডেমিক ও রাইটিং সেকশনে সাজানো, সাথে বোর্ড প্রশ্ন ও ভর্তি রিসোর্স।"
+      },
+      challenge: {
+        en: "Students preparing for SSC and HSC need structured English resources they can actually find — by topic and by exam — not a pile of unorganised posts.",
+        bn: "এসএসসি-এইচএসসির প্রস্তুতি নেওয়া শিক্ষার্থীদের দরকার গোছানো ইংরেজি রিসোর্স — টপিক ও পরীক্ষা ধরে খুঁজে পাওয়া যায় এমন — এলোমেলো পোস্টের স্তূপ নয়।"
+      },
+      approach: {
+        en: "We organised the platform around the syllabus: grammar, literature, academic and writing as first-class sections, board questions and admission as their own paths, plus search and accounts for returning students.",
+        bn: "প্ল্যাটফর্ম সাজিয়েছি সিলেবাস ধরে: গ্রামার, লিটারেচার, অ্যাকাডেমিক ও রাইটিং আলাদা সেকশন, বোর্ড প্রশ্ন ও ভর্তির জন্য নিজস্ব পথ, সাথে সার্চ আর পুরনো শিক্ষার্থীদের জন্য অ্যাকাউন্ট।"
+      },
+      deliverables: {
+        en: ["Education platform (static build)", "Grammar, Literature, Academic, Writing sections", "Board questions & admission resources", "Search and login/registration", "Mobile-first responsive design"],
+        bn: ["এডুকেশন প্ল্যাটফর্ম (স্ট্যাটিক বিল্ড)", "গ্রামার, লিটারেচার, অ্যাকাডেমিক, রাইটিং সেকশন", "বোর্ড প্রশ্ন ও ভর্তি রিসোর্স", "সার্চ ও লগইন/রেজিস্ট্রেশন", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
+      },
+      images: {
+        cover: "sk-cover.webp",
+        desktop: ["sk-cover.webp", "sk-full.webp"],
+        mobile: ["sk-mobile.webp"]
+      },
+      liveUrl: "https://mdhemalakanda.github.io/skylark-education/",
+      note: {
+        en: "Live project — visit the site.",
+        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
+      }
+    },
+    {
+      slug: "zikrabd",
+      client: "ZikraBD",
+      title: {
+        en: "Bangla Online Shop with Nationwide COD Delivery",
+        bn: "সারা দেশে ক্যাশ অন ডেলিভারিসহ বাংলা অনলাইন শপ"
+      },
+      industry: { en: "E-commerce — Mother & Baby, Lifestyle", bn: "ই-কমার্স — মাদার ও বেবি, লাইফস্টাইল" },
+      year: "2026",
+      categories: ["ecom", "bilingual"],
+      services: {
+        en: ["Bangla online shop", "Category catalogue with product counts", "Product search", "Track-order flow", "Cart + customer sign-up", "Hot deals section", "WhatsApp contact"],
+        bn: ["বাংলা অনলাইন শপ", "প্রোডাক্ট কাউন্টসহ ক্যাটাগরি ক্যাটালগ", "প্রোডাক্ট সার্চ", "ট্র্যাক-অর্ডার ফ্লো", "কার্ট + কাস্টমার সাইন-আপ", "হট ডিলস সেকশন", "WhatsApp যোগাযোগ"]
+      },
+      summary: {
+        en: "A Bangla online shop for mother & baby, jewellery, personal care and more — cash on delivery nationwide, with order tracking, hot deals and WhatsApp contact built into the shopping flow.",
+        bn: "মাদার ও বেবি, জুয়েলারি, পার্সোনাল কেয়ারসহ বাংলা অনলাইন শপ — সারা দেশে ক্যাশ অন ডেলিভারি, শপিং ফ্লোতেই অর্ডার ট্র্যাকিং, হট ডিলস আর WhatsApp যোগাযোগ।"
+      },
+      challenge: {
+        en: "Bangladeshi shoppers buy on trust: they want to see the category range, pay cash on delivery, and reach a real person fast. ZikraBD needed a storefront that answers all three in Bangla.",
+        bn: "বাংলাদেশি ক্রেতা কেনেন আস্থায়: ক্যাটাগরি রেঞ্জ দেখতে চান, ক্যাশ অন ডেলিভারিতে পরিশোধ করতে চান, আর দ্রুত একজন মানুষের সাথে কথা বলতে চান। জিকরাবিডির দরকার ছিল বাংলায় এই তিনটিরই উত্তর দেওয়া স্টোরফ্রন্ট।"
+      },
+      approach: {
+        en: "We built the shop around the catalogue — categories with live product counts, search in the header, track-order and sign-up up top — and kept cash-on-delivery plus a WhatsApp number visible everywhere.",
+        bn: "শপ সাজিয়েছি ক্যাটালগকে কেন্দ্র করে — লাইভ প্রোডাক্ট কাউন্টসহ ক্যাটাগরি, হেডারে সার্চ, উপরে ট্র্যাক-অর্ডার ও সাইন-আপ — আর ক্যাশ অন ডেলিভারি ও WhatsApp নম্বর সর্বত্র দৃশ্যমান রেখেছি।"
+      },
+      deliverables: {
+        en: ["Bangla e-commerce storefront", "10 shop categories with product counts", "Product search", "Track-order flow", "Cart + customer sign-up", "Hot deals section", "WhatsApp-first contact"],
+        bn: ["বাংলা ই-কমার্স স্টোরফ্রন্ট", "১০টি শপ ক্যাটাগরি, প্রোডাক্ট কাউন্টসহ", "প্রোডাক্ট সার্চ", "ট্র্যাক-অর্ডার ফ্লো", "কার্ট + কাস্টমার সাইন-আপ", "হট ডিলস সেকশন", "WhatsApp-ফার্স্ট যোগাযোগ"]
+      },
+      images: {
+        cover: "zk-cover.webp",
+        desktop: ["zk-cover.webp", "zk-full.webp"],
+        mobile: ["zk-mobile.webp"]
+      },
+      liveUrl: "https://zikrabd.surge.sh/index.html",
+      note: {
+        en: "Live project — visit the site.",
+        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
       }
     }
   ],
+
+  /* Homepage featured order (project slugs; first = strongest). Up to 4 shown. */
+  featuredOrder: ["design-decor", "dhaka-piles-care", "equipments-parts", "skylark-education"],
 
   /* ── i18n dictionaries (UI + marketing copy) ─────────────────
      These are THE editable strings for every page. HTML carries the

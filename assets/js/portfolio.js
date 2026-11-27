@@ -105,7 +105,13 @@
 
   function renderFeatured(el) {
     var T = window.TOPTEN;
-    el.innerHTML = T.projects.slice(0, 2).map(function (p, i) { return projectCard(p, i, i % 2 === 1); }).join("");
+    var order = T.featuredOrder || [];
+    var list = order.length
+      ? order.map(function (slug) {
+          return T.projects.filter(function (p) { return p.slug === slug; })[0];
+        }).filter(Boolean)
+      : T.projects;
+    el.innerHTML = list.slice(0, 4).map(function (p, i) { return projectCard(p, i, i % 2 === 1); }).join("");
     window.TOPTENReveal && refreshReveals(el);
   }
 

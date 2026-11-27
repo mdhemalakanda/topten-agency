@@ -20,6 +20,7 @@ Alternatives considered and rejected (documented for honesty): Wikimedia Commons
 | Files | Provenance |
 |---|---|
 | `assets/images/portfolio/pc-*.webp` | QA captures of **Dhaka Piles Care Center** — a real bilingual clinic website built by this agency (`../piles-care/qa/shots/`). Presented as genuine agency work; no invented results attached. |
+| `assets/images/portfolio/{ep,sc,vy,pb,sb,sk,zk}-*.webp` | Desktop + mobile captures of the agencys own live projects, fetched from their public URLs on 2026-11-27 (skincarestylist.com captured from the logged-in view at the owners request — the site is in coming-soon mode; login credentials were used only in the browser session and are not stored anywhere in this project). |
 | `assets/images/portfolio/dd-*.webp` | QA captures of **Design & Decor** — a real product-catalogue site built by this agency (`../design-decore/screenshots/`). Same policy. |
 
 Client logos, brand assets and photos belonging to those clients were **not** reused — only screenshots of the sites themselves.
