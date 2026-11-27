@@ -3,3 +3,8 @@ _downloads/
 .DS_Store
 **/.DS_Store
 .playwright-mcp/
+backend/node_modules/
+backend/data/
+backend/.env
+backend/dist/
+backend/exports/
