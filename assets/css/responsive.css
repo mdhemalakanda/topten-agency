@@ -1,0 +1,88 @@
+/* ═══════════════════════════════════════════════════════════════════
+   TOPTEN AGENCY — responsive layer
+   Breakpoints: 1024 (nav→drawer) · 768 · 560 · 430 · 360. Desktop-first.
+   ═══════════════════════════════════════════════════════════════════ */
+
+@media (min-width: 1500px) {
+  :root { --container: 82rem; }
+}
+
+/* ── ≤1024 : navigation collapses to drawer ─────────────────── */
+@media (max-width: 1024px) {
+  .main-nav { display: none; }
+  .nav-toggle { display: flex; }
+  .header-cta { display: none; }
+  .service-detail { grid-template-columns: 1fr; gap: 1.5rem; }
+  .service-detail .sticky { position: static; }
+  .why-row { grid-template-columns: 1fr; gap: 1.1rem; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .showcase-stage .mobile { position: static; transform: none; margin: 2.2rem auto 0; }
+  .showcase-stage .desktop { width: 100%; }
+  .hero { min-height: 88vh; }
+}
+
+/* ── ≤768 ───────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  :root { --header-h: 66px; }
+  .form-grid { grid-template-columns: 1fr; }
+  .contact-panels { grid-template-columns: 1fr; }
+  .proj-card { gap: 1.3rem; }
+  .proj-card--flip .proj-media { order: 0; }
+  .trust-strip .container { flex-direction: column; align-items: flex-start; gap: 0.9rem; }
+  .footer-grid { grid-template-columns: 1fr; gap: 2.2rem; }
+  .case-meta { grid-template-columns: 1fr 1fr; }
+  .hero .lead { font-size: 1rem; }
+}
+
+/* ── ≤560 ───────────────────────────────────────────────────── */
+@media (max-width: 560px) {
+  .service-row { grid-template-columns: 2.6rem 1fr; gap: 1rem; }
+  .service-row .go { display: none; }
+  .steps::before { left: 21px; }
+  .step { padding-left: 62px; }
+  .step .marker { width: 44px; height: 44px; font-size: 0.95rem; }
+  .scroll-cue { display: none; }
+  .filter-bar button { padding: 0.5em 1.05em; font-size: 0.85rem; }
+  .display-1 { font-size: clamp(2.05rem, 8.6vw, 2.6rem); }
+  .display-2 { font-size: clamp(1.6rem, 7vw, 2rem); }
+  .case-mobile-pair .phone-mock { width: min(200px, 52vw); }
+  .hero-meta { gap: 0.45rem 1.4rem; }
+}
+
+/* ── ≤430 ───────────────────────────────────────────────────── */
+@media (max-width: 430px) {
+  .container { padding-inline: 1.15rem; }
+  .section { padding-block: 3.4rem; }
+  .btn { padding: 0.85em 1.5em; font-size: 0.92rem; }
+  .btn--lg { padding: 1em 1.7em; font-size: 0.98rem; }
+  .hero { min-height: 84vh; }
+  .hero-actions { gap: 0.6rem; }
+  .browser-mock .url { font-size: 0.62rem; }
+  .trust-items { gap: 0.45rem 1.1rem; }
+  .chips { gap: 0.35rem; }
+  .acc-btn { font-size: 1rem; }
+  .footer-bottom { flex-direction: column; }
+  .includes { grid-template-columns: 1fr; }
+  .service-row { padding: 1.3rem 0.2rem; }
+  .contact-panel { padding: 1.4rem; }
+}
+
+/* ── ≤360 : smallest common Android width ───────────────────── */
+@media (max-width: 360px) {
+  html { font-size: 15px; }
+  .hero-actions .btn,
+  .proj-card .proj-actions .btn,
+  .cta-band .hero-actions .btn { width: 100%; justify-content: center; }
+  .placeholder-slot { padding: 1.8rem 1.2rem; }
+  .case-meta { grid-template-columns: 1fr; }
+}
+
+/* ── touch targets ──────────────────────────────────────────── */
+@media (pointer: coarse) {
+  .footer-links a, .drawer-nav a { padding-block: 0.55rem; }
+  .filter-bar button { min-height: 44px; }
+  .acc-btn { min-height: 48px; }
+}
+
+/* ── horizontal-overflow safety net (root causes fixed in layout) ── */
+body { overflow-x: clip; }
