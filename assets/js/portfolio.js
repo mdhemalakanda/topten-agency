@@ -114,7 +114,7 @@
     var present = T.categories.filter(function (c) {
       return T.projects.some(function (p) { return p.categories.indexOf(c.id) !== -1; });
     });
-    var bar = '<div class="filter-bar" role="group" aria-label="filter">' +
+    var bar = '<div class="filter-bar" role="group" aria-label="' + esc(tr("wp.filterGroup")) + '">' +
       '<button type="button" class="is-active" data-filter="*">' + esc(tr("wp.filterAll")) + ' <span class="count">(' + T.projects.length + ")</span></button>" +
       present.map(function (c) {
         var n = T.projects.filter(function (p) { return p.categories.indexOf(c.id) !== -1; }).length;
@@ -159,9 +159,10 @@
       el.innerHTML = p.categories.map(function (c) { return '<span class="chip">' + esc(catLabel(c)) + "</span>"; }).join(" ");
     });
 
+    var brandName = L(T.brand.name);
     document.title = window.TOPTENLang.get() === "en"
-      ? p.client + " Case Study — TopTen Digital Agency"
-      : p.client + " — কেস স্টাডি | টপটেন ডিজিটাল এজেন্সি";
+      ? p.client + " Case Study — " + brandName
+      : p.client + " — কেস স্টাডি | " + brandName;
 
     root.innerHTML =
       '<div class="case-body">' +
@@ -193,7 +194,10 @@
       '<div class="case-note" data-reveal><strong>' + esc(tr("cp.note")) + ":</strong> " + esc(L(p.note)) +
       (p.liveUrl ? ' <a class="text-link" href="' + esc(p.liveUrl) + '" target="_blank" rel="noopener">' + esc(p.liveUrl) + "</a>" : "") + "</div>" +
 
-      '<div class="related-wrap"><h3 class="h3">' + esc(tr("cp.related")) + '</h3><div style="margin-top:1.6rem">' + projectCard(other, 1, false) + "</div>" +
+      '<div class="related-wrap">' +
+      (other
+        ? '<h3 class="h3">' + esc(tr("cp.related")) + '</h3><div style="margin-top:1.6rem">' + projectCard(other, 1, false) + "</div>"
+        : "") +
       '<p style="margin-top:1.8rem"><a class="text-link" href="work.html">' + esc(tr("cp.back")) + " " + ICONS.arrow + "</a></p></div>";
 
     window.TOPTENReveal && refreshReveals(root);

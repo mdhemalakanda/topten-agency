@@ -29,9 +29,9 @@ window.TOPTEN = {
   /* ── Contact  ⚠ REPLACE ALL before launch ──────────────────── */
   contact: {
     // WhatsApp number in international format, digits only (e.g. "8801712345678")
-    whatsapp: "8801000000000",                        // ⚠ REPLACE — placeholder number
+    whatsapp: "8801000000000",                        // ⚠ REPLACE-CONTACT-WHATSAPP — placeholder number, digits-only intl format
     whatsappDisplay: { en: "+880 1XX-XXXXXXX", bn: "+৮৮০ ১XX-XXXXXXX" }, // ⚠ REPLACE
-    email: "hello@topten.example",                    // ⚠ REPLACE — .example is a reserved placeholder domain
+    email: "hello@topten.example",                    // ⚠ REPLACE-CONTACT-EMAIL — .example is a reserved placeholder domain
     address: { en: "", bn: "" },                      // add when you want it public
     social: { facebook: "", instagram: "", linkedin: "", youtube: "" } // "" = link hidden
   },
@@ -545,6 +545,10 @@ window.TOPTEN = {
     "foot.email": "ইমেইল", "foot.whatsapp": "WhatsApp",
     "foot.rights": "সর্বস্বত্ব সংরক্ষিত।",
     "foot.langs": "সাইটটি বাংলা ও ইংরেজি দুই ভাষায়",
+    "misc.lang": "ভাষা",
+    "aria.mainNav": "প্রধান নেভিগেশন",
+    "aria.mobileNav": "মোবাইল নেভিগেশন",
+    "wp.filterGroup": "প্রজেক্ট ফিল্টার",
 
     /* per-page <title> + meta description */
     "doc.title.home": "টপটেন — বাংলাদেশি ব্যবসার জন্য প্রফেশনাল ওয়েবসাইট | ডিজিটাল এজেন্সি",
@@ -693,6 +697,10 @@ window.TOPTEN = {
     "foot.email": "Email", "foot.whatsapp": "WhatsApp",
     "foot.rights": "All rights reserved.",
     "foot.langs": "This site is available in Bangla and English",
+    "misc.lang": "Language",
+    "aria.mainNav": "Main navigation",
+    "aria.mobileNav": "Mobile navigation",
+    "wp.filterGroup": "Filter projects",
 
     "doc.title.home": "TopTen — Professional Websites for Bangladeshi Businesses | Digital Agency",
     "doc.desc.home": "TopTen digital agency — professional website design & development for Bangladeshi businesses. Business websites, e-commerce catalogues, WordPress, redesigns. Bangla & English.",

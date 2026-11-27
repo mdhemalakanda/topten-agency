@@ -30,14 +30,14 @@
       lastFocus = document.activeElement;
       drawer.classList.add("is-open");
       drawer.removeAttribute("hidden");
-      toggle.setAttribute("aria-expanded", "true");
+      document.querySelectorAll(".nav-toggle").forEach(function (b) { b.setAttribute("aria-expanded", "true"); });
       document.body.style.overflow = "hidden";
       var first = drawer.querySelector("a, button");
       if (first) first.focus();
     }
     function close() {
       drawer.classList.remove("is-open");
-      toggle.setAttribute("aria-expanded", "false");
+      document.querySelectorAll(".nav-toggle").forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
       document.body.style.overflow = "";
       if (lastFocus) lastFocus.focus();
     }
@@ -69,7 +69,19 @@
     });
   }
 
+  /* nav landmark labels follow the current language */
+  function initAria() {
+    function apply() {
+      var t = function (k) { return window.TOPTEN.i18n[window.TOPTENLang.get()][k] || ""; };
+      var main = t("aria.mainNav"), mobile = t("aria.mobileNav");
+      document.querySelectorAll(".main-nav").forEach(function (n) { n.setAttribute("aria-label", main); });
+      document.querySelectorAll(".drawer-nav").forEach(function (n) { n.setAttribute("aria-label", mobile); });
+    }
+    apply();
+    document.addEventListener("langchange", apply);
+  }
+
   window.TOPTENNav = {
-    init: function () { initSticky(); initDrawer(); initActivePage(); initLangButtons(); }
+    init: function () { initSticky(); initDrawer(); initActivePage(); initLangButtons(); initAria(); }
   };
 })(jQuery);

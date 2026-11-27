@@ -42,6 +42,10 @@
     document.querySelectorAll(".lang-switch button").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang));
     });
+    var langLabel = dict["misc.lang"];
+    if (langLabel) document.querySelectorAll(".lang-switch").forEach(function (g) {
+      g.setAttribute("aria-label", langLabel);
+    });
 
     current = lang;
     try { localStorage.setItem(KEY, lang); } catch (e) { /* private mode */ }

@@ -72,6 +72,23 @@ function checkCss() {
       if (!fs.existsSync(path.resolve(path.dirname(p), u))) fail(f + ' url target missing: ' + u);
     }
   }
+  // font-face sanity: Manrope weight W must load the -W file; Space Grotesk must cover basic Latin
+  const fontsCss = fs.readFileSync(path.join(root, 'assets/fonts/fonts.css'), 'utf8');
+  const sgLatin = {};
+  for (const m of fontsCss.matchAll(/@font-face\s*{([^}]+)}/g)) {
+    const block = m[1];
+    const family = (block.match(/font-family:\s*"([^"]+)"/) || [])[1];
+    const weight = (block.match(/font-weight:\s*(\d+)/) || [])[1];
+    const src = (block.match(/url\(([^)]+)\)/) || [])[1] || '';
+    if (family === 'Manrope' && weight && !src.includes('-' + weight + '.woff2'))
+      fail('fonts.css: Manrope ' + weight + ' face loads wrong file: ' + src.trim());
+    if (family === 'Space Grotesk' && weight) {
+      sgLatin[weight] = sgLatin[weight] || /U\+0000-00FF/.test(block);
+    }
+  }
+  if (!fontsCss.includes('U+0000-00FF')) fail('fonts.css: no basic-Latin unicode-range anywhere');
+  for (const [w, hasLatin] of Object.entries(sgLatin))
+    if (!hasLatin) fail('fonts.css: Space Grotesk ' + w + ' has no face covering basic Latin (U+0000-00FF)');
   if (!failures) ok('css integrity');
 }
 
@@ -107,6 +124,16 @@ function checkSite() {
       if (!/alt="[^"]+"/.test(m[0])) fail(f + ': <img> without alt: ' + m[0].slice(0, 80));
   }
   if (new Set(headers.values()).size > 1) fail('header markup drift across pages');
+  // lightbox script must actually be loaded on the case-study page
+  const cs = htmls.includes('case-study.html') ? fs.readFileSync(path.join(root, 'case-study.html'), 'utf8') : '';
+  if (cs && !cs.includes('jquery.magnific-popup.min.js')) fail('case-study.html: magnific-popup JS not loaded (lightbox dead)');
+  // placeholder marker contract: contact placeholders must be findable via REPLACE-
+  const sc = fs.readFileSync(path.join(root, 'assets/js/site-content.js'), 'utf8');
+  if (!/REPLACE-CONTACT/.test(sc)) fail('site-content.js: contact placeholders missing REPLACE-CONTACT markers');
+  if (/8801000000000/.test(sc) && !/REPLACE-CONTACT-WHATSAPP/.test(sc)) fail('site-content.js: whatsapp placeholder not marked REPLACE-CONTACT-WHATSAPP');
+  // sitemap must not list ?p= query URLs (canonical is the bare template URL)
+  const sm = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
+  if (sm.includes('?p=')) fail('sitemap.xml: lists ?p= URLs that the canonical collapses');
   if (!failures) ok('site integrity (' + htmls.length + ' pages, ' + keysets.en.size + ' i18n keys)');
 }
 

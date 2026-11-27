@@ -26,19 +26,28 @@
       var addr = window.TOPTENLang.L(c.address);
       if (!addr) { el.closest("li") && el.closest("li").remove(); } else el.textContent = addr;
     });
+    document.querySelectorAll('meta[property="og:site_name"]').forEach(function (m) {
+      m.setAttribute("content", window.TOPTENLang.L(T().brand.name));
+    });
   }
   function L(obj) { return window.TOPTENLang.L(obj); }
   function defaultWaText() {
     var lang = window.TOPTENLang.get();
+    var brand = window.TOPTENLang.L(T().brand.name);
     return lang === "en"
-      ? "Hello TopTen, I want to discuss a website for my business."
-      : "হ্যালো টপটেন, আমার ব্যবসার জন্য একটি ওয়েবসাইট নিয়ে কথা বলতে চাই।";
+      ? "Hello " + brand + ", I want to discuss a website for my business."
+      : "হ্যালো " + brand + ", আমার ব্যবসার জন্য একটি ওয়েবসাইট নিয়ে কথা বলতে চাই।";
   }
 
   /* ── hero video autoplay fallback ──────────────────────────── */
   function initHeroVideo() {
     var v = document.querySelector(".hero-video");
     if (!v) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      v.removeAttribute("autoplay");
+      v.pause();
+      return; /* poster shows; nothing downloads or decodes */
+    }
     function tryPlay() {
       if (v.paused) {
         var p = v.play();
@@ -91,14 +100,8 @@
     var form = document.getElementById("inquiry-form");
     if (!form) return;
 
-    /* service + budget options come from content file */
-    var $svc = $(form).find('select[name="service"]');
-    if ($svc.length) {
-      $svc.html('<option value="">' + esc(tr("f.servicePick")) + "</option>" +
-        T().services.map(function (s) {
-          return '<option value="' + esc(window.TOPTENLang.L(s.title)) + '">' + esc(window.TOPTENLang.L(s.title)) + "</option>";
-        }).join(""));
-    }
+    /* service + budget options come from content file; rebuilt on langchange */
+    buildServiceOptions();
 
     function fieldError(name, on) {
       var $f = $(form).find('[name="' + name + '"]').closest(".field");
@@ -179,6 +182,18 @@
     });
   }
 
+  /* service <select> options (re-run on langchange; keeps the chosen index) */
+  function buildServiceOptions() {
+    var sel = document.getElementById("f-service");
+    if (!sel) return;
+    var keep = sel.selectedIndex || 0;
+    sel.innerHTML = '<option value="">' + esc(tr("f.servicePick")) + "</option>" +
+      T().services.map(function (s) {
+        return '<option value="' + esc(window.TOPTENLang.L(s.title)) + '">' + esc(window.TOPTENLang.L(s.title)) + "</option>";
+      }).join("");
+    if (keep) sel.selectedIndex = keep;
+  }
+
   /* ── boot ──────────────────────────────────────────────────── */
   document.documentElement.classList.remove("no-js");
 
@@ -192,6 +207,6 @@
     initScrollChrome();
     initAccordion();
     initForm();
-    document.addEventListener("langchange", fillContact);
+    document.addEventListener("langchange", function () { fillContact(); buildServiceOptions(); });
   });
 })(jQuery);
