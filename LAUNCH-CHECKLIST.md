@@ -1,0 +1,52 @@
+# Launch Checklist
+
+Everything that must be completed before this site goes live. Split by who does it:
+**[DONE]** = implemented and verified in the build · **[YOU]** = requires your information/assets · **[LATER]** = optional, decided at launch.
+
+## 1. Identity & brand
+
+- [ ] **[YOU]** Official agency name — currently the working name "টপটেন / TopTen" (from the workspace folder). Edit `brand.name` in `assets/js/site-content.js`.
+- [ ] **[YOU]** Final logo — currently an original temporary "T" mark (`assets/icons/favicon.svg` + the inline SVG in the header/footer/drawer of every page). Replace all three inline SVGs or swap in an `<img>` logo, and generate PNG favicon sizes (32/180) from the final mark.
+- [ ] **[YOU]** Tagline review — `brand.tagline` ("ডিজিটাল এজেন্সি / Digital Agency") is a safe default; confirm you like it.
+
+## 2. Contact & presence — all placeholders, all `⚠ REPLACE` in `assets/js/site-content.js`
+
+- [ ] **[YOU]** WhatsApp number — currently `8801000000000` (display: `+880 1XX-XXXXXXX`). Digits-only international format for `contact.whatsapp`; human-readable form for `contact.whatsappDisplay` (both languages).
+- [ ] **[YOU]** Email — currently `hello@topten.example` (`.example` is a reserved placeholder domain, deliberately undeliverable).
+- [ ] **[YOU]** Public address — `contact.address` is empty; the footer row auto-hides while empty. Add it only when you want it public.
+- [ ] **[YOU]** Social links — all four (`facebook/instagram/linkedin/youtube`) empty; icons auto-hide while empty. Only fill the ones you actually maintain.
+- [ ] **[YOU]** Confirm the reply-time promise ("সাধারণত এক কর্মদিবসের মধ্যে উত্তর দিই" / "usually reply within one working day") matches your real practice — it is a service commitment, editable in `i18n` key `ct.reply`.
+
+## 3. Content approvals
+
+- [ ] **[YOU]** Proofread all Bangla copy (`i18n.bn` + the inline HTML fallbacks) — written to read naturally for business owners, but it should carry your voice.
+- [ ] **[YOU]** Proofread English copy (`i18n.en`).
+- [ ] **[DONE]** Portfolio = only the two real builds (Dhaka Piles Care Center, Design & Decor) — no invented projects, results, or clients anywhere.
+- [ ] **[YOU]** If either client objects to being showcased, remove that project from `projects` (the work grid, home showcase, case study, and sitemap entry all derive from that array).
+- [ ] **[YOU]** Services list — 7 services are offered based on the workspace evidence; remove/edit any you don't actually deliver.
+- [ ] **[LATER]** Pricing — intentionally not shown (no invented figures). If you want transparent pricing later, add a services-page section; write real figures only.
+
+## 4. Assets & licensing
+
+- [ ] **[DONE]** Hero video: Mixkit ID 231 under the Mixkit Stock Video Free License (free, commercial use, no attribution) — documented in `ASSET-SOURCES.md`.
+- [ ] **[LATER]** If you prefer Bangladeshi footage (your office, your team, Dhaka b-roll), replace `assets/video/hero-*.mp4` + poster and update `ASSET-SOURCES.md`. Any commissioned footage must come with written usage rights.
+- [ ] **[DONE]** Fonts: Hind Siliguri, Manrope, Space Grotesk — all SIL OFL, self-hosted.
+- [ ] **[DONE]** Portfolio images: screenshots of the agency's own builds (provenance in `ASSET-SOURCES.md`).
+
+## 5. Technical / SEO
+
+- [ ] **[YOU]** Domain — replace **every** `REPLACE-DOMAIN` occurrence: canonical + OG URLs in all 6 HTML heads, `sitemap.xml`, `robots.txt`. `grep -rn "REPLACE-DOMAIN" .` finds them all.
+- [ ] **[DONE]** sitemap.xml + robots.txt exist (with the placeholder domain).
+- [ ] **[DONE]** Per-page titles/descriptions in both languages, Open Graph + Twitter cards, JSON-LD Organization (name + placeholder URL only — nothing fabricated).
+- [ ] **[YOU]** OG image — currently a hero-video frame crop (`assets/images/brand/og-image.jpg`, 1200×630). Replace with branded artwork when the final logo exists.
+- [ ] **[LATER]** After launch: submit the sitemap in Google Search Console; add analytics only if you want them (none are bundled).
+
+## 6. Backend note (explicit)
+
+- [ ] **[LATER]** The inquiry form is frontend-only by design: it validates and composes a WhatsApp/email message in the visitor's own app. If you want submissions stored or emailed server-side, that requires a backend or a form service — not included in this static build, and the page copy honestly says nothing is stored.
+
+## 7. Pre-launch verification
+
+- [ ] **[DONE]** `node qa/verify.mjs all` passes (content shape, bilingual coverage, assets, links, i18n coverage, header drift).
+- [ ] **[DONE]** Browser QA evidence in `screenshots/` + the verification report: zero console errors, zero failed requests, both languages, mobile sweep at 360px, reduced-motion, form paths, filters, drawer.
+- [ ] **[YOU]** Final content approval — read every page once in both languages on a real phone before going live.
