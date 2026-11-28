@@ -1,0 +1,13 @@
+{
+  "kind": "collectionType",
+  "collectionName": "faqs",
+  "info": { "singularName": "faq", "pluralName": "faqs", "displayName": "FAQ" },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "order": { "type": "integer", "default": 0 },
+    "questionEn": { "type": "text", "required": true },
+    "questionBn": { "type": "text", "required": true },
+    "answerEn": { "type": "text", "required": true },
+    "answerBn": { "type": "text", "required": true }
+  }
+}

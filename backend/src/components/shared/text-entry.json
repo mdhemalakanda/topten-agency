@@ -1,0 +1,21 @@
+{
+  "info": {
+    "displayName": "Text Entry",
+    "icon": "pencil",
+    "description": "One editable text string (key → Bangla + English)"
+  },
+  "attributes": {
+    "key": {
+      "type": "string",
+      "required": true,
+      "maxLength": 120
+    },
+    "textEn": {
+      "type": "text"
+    },
+    "textBn": {
+      "type": "text"
+    }
+  },
+  "collectionName": "components_text_entries"
+}

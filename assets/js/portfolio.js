@@ -263,5 +263,5 @@
     });
   }
 
-  window.TOPTENPortfolio = { init: init, ICONS: ICONS, renderCaseStudy: renderCaseStudy };
+  window.TOPTENPortfolio = { init: init, ICONS: ICONS, renderCaseStudy: renderCaseStudy, renderAll: renderAll };
 })(jQuery);

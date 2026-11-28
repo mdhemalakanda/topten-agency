@@ -1,0 +1,9 @@
+{
+  "kind": "singleType",
+  "collectionName": "site_texts",
+  "info": { "singularName": "site-text", "pluralName": "site-texts", "displayName": "Site Text", "description": "Every editable text string on the website (Bangla + English)" },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "entries": { "type": "component", "repeatable": true, "component": "shared.text-entry" }
+  }
+}

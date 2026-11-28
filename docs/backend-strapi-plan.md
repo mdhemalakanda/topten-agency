@@ -87,3 +87,29 @@ persisted on disk (backup = copy `backend/data/`), `strapi start` behind nginx w
 `url`, CORS origins and the site's `contact.strapiUrl` to the public HTTPS endpoint. Include
 backup + restore commands. (GitHub Pages cannot host Strapi — the static site stays there and
 only the API URL changes.)
+
+## 8. Full-CMS extension (implemented 2026-11-28)
+
+Beyond leads, the whole site's content is now editable in the Strapi admin:
+
+| Content | Type | Drives |
+|---|---|---|
+| **Site Text** (single type) | repeatable Text Entries `{key, textBn, textEn}` — every string on the site | all headings, hero, sections, buttons, footer, form labels (via the `data-i18n` key system) |
+| **Service** (collection) | full bilingual fields: title, tagline, problem, outcome, includes lists, icon, order | home services list, services page, contact dropdown |
+| **Project** (collection) | full case-study schema: slug, client, year, live URL, industry/summary/challenge/approach/note (BN+EN), categories + services + deliverables + images (JSON) | home featured work, work grid + filters, case-study pages |
+| **FAQ** (collection) | question + answer (BN+EN), order | FAQ accordion (home + services) |
+| **Process Step** (collection) | order, title + description (BN+EN) | process timeline (home + services) |
+| **Budget Option** (collection) | label, value, order, active | contact form budget dropdown |
+| **Lead** (collection) | as before — public create only, status workflow in admin | lead inbox |
+
+Seeding: `qa/generate-seed.mjs` regenerates `backend/src/seed-data.js` from
+`assets/js/site-content.js` (single source of truth). Bootstrap seeds all content
+only when a collection is empty (or migrates the legacy minimal services) — admin
+edits are never overwritten by restarts. Once live, edit content in the ADMIN,
+not in the seed file.
+
+Frontend: `assets/js/backend.js` pulls everything from Strapi at page load and
+overlays it on the built-in content — if the backend is unreachable the site
+ships its built-in content unchanged (never blank). Lead submissions POST JSON
+to `/api/leads/submit` (HTTP 201 confirms storage) with the Apps Script +
+compose chain still behind it.

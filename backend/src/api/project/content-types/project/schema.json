@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "projects",
+  "info": { "singularName": "project", "pluralName": "projects", "displayName": "Project", "description": "Portfolio project with full case-study content" },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "slug": { "type": "string", "required": true, "unique": true, "maxLength": 60 },
+    "client": { "type": "string", "required": true, "maxLength": 120 },
+    "order": { "type": "integer", "default": 0 },
+    "year": { "type": "string", "maxLength": 8 },
+    "liveUrl": { "type": "string", "maxLength": 500 },
+    "titleEn": { "type": "text", "required": true },
+    "titleBn": { "type": "text", "required": true },
+    "industryEn": { "type": "string", "maxLength": 120 },
+    "industryBn": { "type": "string", "maxLength": 120 },
+    "summaryEn": { "type": "text" },
+    "summaryBn": { "type": "text" },
+    "challengeEn": { "type": "text" },
+    "challengeBn": { "type": "text" },
+    "approachEn": { "type": "text" },
+    "approachBn": { "type": "text" },
+    "noteEn": { "type": "text" },
+    "noteBn": { "type": "text" },
+    "categories": { "type": "json" },
+    "servicesEn": { "type": "json" },
+    "servicesBn": { "type": "json" },
+    "deliverablesEn": { "type": "json" },
+    "deliverablesBn": { "type": "json" },
+    "images": { "type": "json" }
+  }
+}

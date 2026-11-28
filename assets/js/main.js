@@ -403,6 +403,11 @@
     initScrollChrome();
     initAccordion();
     initForm();
+    if ((T().contact.strapiUrl || "").trim()) {
+      window.TOPTENBackend && window.TOPTENBackend.apply((T().contact.strapiUrl || "").trim())
+        .then(function (res) { if (res && res.changed) window.TOPTENPortfolio.renderAll(); })
+        .catch(function () { /* backend down — built-in content stays */ });
+    }
     if (document.querySelector('script[src*="tawk.to"]')) document.body.classList.add("has-tawk");
     document.addEventListener("langchange", function () { fillContact(); buildServiceOptions(); });
   });

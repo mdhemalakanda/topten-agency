@@ -1,0 +1,13 @@
+{
+  "kind": "collectionType",
+  "collectionName": "process_steps",
+  "info": { "singularName": "process-step", "pluralName": "process-steps", "displayName": "Process Step" },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "order": { "type": "integer", "default": 0 },
+    "titleEn": { "type": "string", "required": true, "maxLength": 120 },
+    "titleBn": { "type": "string", "required": true, "maxLength": 120 },
+    "descEn": { "type": "text", "required": true },
+    "descBn": { "type": "text", "required": true }
+  }
+}
