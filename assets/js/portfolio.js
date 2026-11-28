@@ -29,6 +29,14 @@
     });
   };
 
+  /* bare filenames resolve into the portfolio folder; absolute or /uploads
+   * paths (Strapi media) are used as-is */
+  var mediaSrc = function (pathOrUrl) {
+    if (!pathOrUrl) return "";
+    if (/^(https?:)?\/\//i.test(pathOrUrl) || pathOrUrl.charAt(0) === "/") return pathOrUrl;
+    return "assets/images/portfolio/" + pathOrUrl;
+  };
+
   /* ── renderers ─────────────────────────────────────────────── */
 
   function renderServiceList(el) {
@@ -95,7 +103,7 @@
       '<div class="proj-media" data-reveal="zoom">' +
       '<div class="browser-mock"><div class="mock-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>' +
       '<span class="url">' + esc(p.liveUrl || p.slug + ".demo") + "</span></div>" +
-      '<div class="mock-body"><img src="assets/images/portfolio/' + p.images.cover + '" alt="' + esc(L(p.title)) + " — " + esc(p.client) + '" width="1600" height="1000" loading="lazy"></div></div></div>' +
+      '<div class="mock-body"><img src="' + mediaSrc(p.images.cover) + '" alt="' + esc(L(p.title)) + " — " + esc(p.client) + '" width="1600" height="1000" loading="lazy"></div></div></div>' +
       "<div><div class='proj-meta'><span class='year'>" + esc(p.year) + "</span><span>" + esc(p.client) + "</span><span>" + esc(L(p.industry)) + "</span></div>" +
       "<h3>" + esc(L(p.title)) + "</h3>" +
       '<p class="proj-summary">' + esc(L(p.summary)) + "</p>" +
@@ -194,8 +202,8 @@
       p.images.desktop.map(function (img, i) {
         return '<figure data-reveal="zoom"><div class="browser-mock"><div class="mock-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>' +
           '<span class="url">' + esc(p.liveUrl || p.slug + ".demo") + "</span></div>" +
-          '<div class="mock-body"><a href="assets/images/portfolio/' + img + '" data-lightbox="case" title="' + esc(tr("cp.viewFull")) + '">' +
-          '<img src="assets/images/portfolio/' + img + '" alt="' + esc(L(p.title)) + " — " + esc(tr("cp.shotsT")) + " " + (i + 1) + '" width="1600" loading="lazy"></a></div></div>' +
+          '<div class="mock-body"><a href="' + mediaSrc(img) + '" data-lightbox="case" title="' + esc(tr("cp.viewFull")) + '">' +
+          '<img src="' + mediaSrc(img) + '" alt="' + esc(L(p.title)) + " — " + esc(tr("cp.shotsT")) + " " + (i + 1) + '" width="1600" loading="lazy"></a></div></div>' +
           (i === 0 ? '<figcaption style="margin-top:0.9rem;font-size:var(--fs-small);color:var(--clr-body)">' + esc(tr("sh.show.caption")) + "</figcaption>" : "") +
           "</figure>";
       }).join("") + "</div>" +
@@ -203,8 +211,8 @@
       '<h2 class="display-2" style="font-size:var(--fs-h3);margin-top:clamp(3rem,7vw,5rem)">' + esc(tr("cp.mobileT")) + "</h2>" +
       '<div class="case-mobile-pair" style="margin-top:1.8rem">' +
       p.images.mobile.map(function (img) {
-        return '<div class="phone-mock" data-reveal="zoom"><a href="assets/images/portfolio/' + img + '" data-lightbox="case-mobile" title="' + esc(tr("cp.viewFull")) + '">' +
-          '<img src="assets/images/portfolio/' + img + '" alt="' + esc(p.client) + " — " + esc(tr("cp.mobileT")) + '" width="720" loading="lazy"></a></div>';
+        return '<div class="phone-mock" data-reveal="zoom"><a href="' + mediaSrc(img) + '" data-lightbox="case-mobile" title="' + esc(tr("cp.viewFull")) + '">' +
+          '<img src="' + mediaSrc(img) + '" alt="' + esc(p.client) + " — " + esc(tr("cp.mobileT")) + '" width="720" loading="lazy"></a></div>';
       }).join("") + "</div>" +
 
       '<div class="case-note" data-reveal><strong>' + esc(tr("cp.note")) + ":</strong> " + esc(L(p.note)) +

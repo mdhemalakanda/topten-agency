@@ -26,6 +26,8 @@
     "servicesBn": { "type": "json" },
     "deliverablesEn": { "type": "json" },
     "deliverablesBn": { "type": "json" },
-    "images": { "type": "json" }
+    "images": { "type": "json" },
+    "coverImage": { "type": "media", "multiple": false },
+    "galleryImages": { "type": "media", "multiple": true }
   }
 }

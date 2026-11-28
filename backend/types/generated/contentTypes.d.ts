@@ -639,6 +639,46 @@ export interface ApiLeadLead extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiPostPost extends Struct.CollectionTypeSchema {
+  collectionName: 'posts';
+  info: {
+    description: 'Blog / news posts (API-ready; the site can render a blog section from these)';
+    displayName: 'Post';
+    pluralName: 'posts';
+    singularName: 'post';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    content: Schema.Attribute.RichText;
+    coverImage: Schema.Attribute.Media;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    excerpt: Schema.Attribute.Text &
+      Schema.Attribute.SetMinMaxLength<{
+        maxLength: 400;
+      }>;
+    language: Schema.Attribute.Enumeration<['bn', 'en', 'both']> &
+      Schema.Attribute.DefaultTo<'both'>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<'oneToMany', 'api::post.post'> &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    publishedDate: Schema.Attribute.Date;
+    slug: Schema.Attribute.UID<'title'>;
+    title: Schema.Attribute.String &
+      Schema.Attribute.Required &
+      Schema.Attribute.SetMinMaxLength<{
+        maxLength: 200;
+      }>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiProcessStepProcessStep extends Struct.CollectionTypeSchema {
   collectionName: 'process_steps';
   info: {
@@ -701,11 +741,13 @@ export interface ApiProjectProject extends Struct.CollectionTypeSchema {
       Schema.Attribute.SetMinMaxLength<{
         maxLength: 120;
       }>;
+    coverImage: Schema.Attribute.Media;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     deliverablesBn: Schema.Attribute.JSON;
     deliverablesEn: Schema.Attribute.JSON;
+    galleryImages: Schema.Attribute.Media<undefined, true>;
     images: Schema.Attribute.JSON;
     industryBn: Schema.Attribute.String &
       Schema.Attribute.SetMinMaxLength<{
@@ -1358,6 +1400,7 @@ declare module '@strapi/strapi' {
       'api::budget-option.budget-option': ApiBudgetOptionBudgetOption;
       'api::faq.faq': ApiFaqFaq;
       'api::lead.lead': ApiLeadLead;
+      'api::post.post': ApiPostPost;
       'api::process-step.process-step': ApiProcessStepProcessStep;
       'api::project.project': ApiProjectProject;
       'api::service.service': ApiServiceService;

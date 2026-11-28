@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "posts",
+  "info": {
+    "singularName": "post",
+    "pluralName": "posts",
+    "displayName": "Post",
+    "description": "Blog / news posts (API-ready; the site can render a blog section from these)"
+  },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "title": { "type": "string", "required": true, "maxLength": 200 },
+    "slug": { "type": "uid", "targetField": "title" },
+    "excerpt": { "type": "text", "maxLength": 400 },
+    "content": { "type": "richtext" },
+    "coverImage": { "type": "media", "multiple": false },
+    "publishedDate": { "type": "date" },
+    "language": { "type": "enumeration", "enum": ["bn", "en", "both"], "default": "both" }
+  }
+}

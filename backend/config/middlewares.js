@@ -4,7 +4,7 @@ module.exports = [
   {
     name: 'strapi::cors',
     config: {
-      origin: ['http://localhost:8419', 'https://mdhemalakanda.github.io'],
+      origin: ['http://localhost:8419', 'http://localhost:8000', 'http://127.0.0.1:8419', 'http://127.0.0.1:8000', 'https://mdhemalakanda.github.io'],
       headers: ['Content-Type', 'Authorization']
     }
   },

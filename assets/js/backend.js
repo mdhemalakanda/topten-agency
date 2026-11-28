@@ -116,6 +116,8 @@
         if (list.length) {
           window.TOPTEN.projects = list.map(function (p) {
             var images = parseJson(p.images, {});
+            var uploadedCover = p.coverImage && p.coverImage.url ? base + p.coverImage.url : "";
+            var uploadedGallery = (p.galleryImages || []).map(function (g) { return g.url ? base + g.url : ""; }).filter(Boolean);
             return {
               slug: p.slug,
               client: p.client || "",
@@ -131,9 +133,9 @@
               services: { en: parseJson(p.servicesEn, []), bn: parseJson(p.servicesBn, []) },
               deliverables: { en: parseJson(p.deliverablesEn, []), bn: parseJson(p.deliverablesBn, []) },
               images: {
-                cover: images.cover || "",
-                desktop: images.desktop || [],
-                mobile: images.mobile || []
+                cover: uploadedCover || images.cover || "",
+                desktop: uploadedGallery.length ? uploadedGallery : (images.desktop || []),
+                mobile: uploadedGallery.length && images.mobile ? images.mobile : (images.mobile || [])
               }
             };
           });
