@@ -29,6 +29,15 @@ html:not(.no-js) .hero [data-hero] {
 @keyframes hero-rise {
   to { opacity: 1; transform: none; }
 }
+/* Hero headline lines slide up inside a clip mask on load */
+html:not(.no-js) .hero h1.display-1 {
+  animation: hero-mask 1s var(--ease-out) forwards;
+  animation-delay: 120ms;
+}
+@keyframes hero-mask {
+  from { clip-path: inset(100% 0 0 0); transform: translateY(24px); opacity: 0; }
+  to { clip-path: inset(0 0 0 0); transform: translateY(0); opacity: 1; }
+}
 
 /* Language switch micro-fade on swapped content */
 .lang-fading [data-i18n] { transition: opacity 0.18s ease; }
@@ -39,12 +48,15 @@ html:not(.no-js) .hero [data-hero] {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   html:not(.no-js) [data-reveal],
-  html:not(.no-js) .hero [data-hero] {
+  html:not(.no-js) .hero [data-hero],
+  html:not(.no-js) .hero h1.display-1 {
     opacity: 1 !important;
     transform: none !important;
+    clip-path: none !important;
     animation: none !important;
     transition: none !important;
   }
+  .marquee-track { animation: none !important; }
   .scroll-cue::after { animation: none; }
   .hero-video { display: none; } /* poster (CSS background) shows instead */
   .browser-mock img,

@@ -95,6 +95,16 @@
     });
   }
 
+  /* ── homepage service rows: tap to expand/collapse (hover expands via CSS) ── */
+  function initServiceRows() {
+    $(document).on("click", ".svc-row-btn", function () {
+      var $btn = $(this);
+      var open = $btn.attr("aria-expanded") === "true";
+      $btn.attr("aria-expanded", String(!open));
+      $btn.closest(".svc-row").toggleClass("is-open", !open);
+    });
+  }
+
   /* ── inquiry form: validate → Apps Script backend (or compose fallback) ── */
   function initForm() {
     var form = document.getElementById("inquiry-form");
@@ -402,6 +412,7 @@
     initHeroVideo();
     initScrollChrome();
     initAccordion();
+    initServiceRows();
     initForm();
     if ((T().contact.strapiUrl || "").trim()) {
       window.TOPTENBackend && window.TOPTENBackend.apply((T().contact.strapiUrl || "").trim())

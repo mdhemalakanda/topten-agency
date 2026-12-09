@@ -31,7 +31,7 @@ assets/
   js/portfolio.js        Renderers: services, process, FAQ, project cards, work grid, case study
   js/animations.js       IntersectionObserver reveals
   js/main.js             Boot, contact fill, scroll progress, back-to-top, accordion, inquiry form
-  fonts/fonts.css        Self-hosted Hind Siliguri / Manrope / Space Grotesk (all OFL)
+  fonts/fonts.css        Self-hosted Bricolage Grotesque / Anek Bangla / Inter / Noto Sans Bengali (all OFL)
   images/portfolio/      WebP screenshots of the two real builds
   video/                 Hero video loops + poster (Mixkit license, see ASSET-SOURCES.md)
   vendor/                jQuery 3.7.1 + Magnific Popup 1.1.0 (local copies, no CDN)

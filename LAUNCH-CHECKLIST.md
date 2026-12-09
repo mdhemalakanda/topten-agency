@@ -30,7 +30,7 @@ Everything that must be completed before this site goes live. Split by who does 
 
 - [ ] **[DONE]** Hero video: Mixkit ID 231 under the Mixkit Stock Video Free License (free, commercial use, no attribution) — documented in `ASSET-SOURCES.md`.
 - [ ] **[LATER]** If you prefer Bangladeshi footage (your office, your team, Dhaka b-roll), replace `assets/video/hero-*.mp4` + poster and update `ASSET-SOURCES.md`. Any commissioned footage must come with written usage rights.
-- [ ] **[DONE]** Fonts: Hind Siliguri, Manrope, Space Grotesk — all SIL OFL, self-hosted.
+- [ ] **[DONE]** Fonts: Bricolage Grotesque, Anek Bangla, Inter, Noto Sans Bengali — all SIL OFL, self-hosted (Phase 2 "Ink, paper & flame" redesign, 2026-12-09).
 - [ ] **[DONE]** Portfolio images: screenshots of the agency's own builds (provenance in `ASSET-SOURCES.md`).
 
 ## 5. Technical / SEO

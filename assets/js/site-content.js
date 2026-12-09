@@ -52,6 +52,15 @@ window.TOPTEN = {
     { id: "corporate",        label: { en: "Corporate", bn: "কর্পোরেট" } }
   ],
 
+
+  /* ── Tech stack (homepage "আমরা যা দিয়ে বানাই") ─────────────── */
+  techStack: [
+    { id: "web",    label: { en: "Website", bn: "ওয়েবসাইট" },       items: ["HTML/CSS/JS", "WordPress", "WooCommerce"] },
+    { id: "ecom",   label: { en: "E-commerce", bn: "ই-কমার্স" },    items: ["Shopify", "Strapi"] },
+    { id: "apps",   label: { en: "Apps & Tools", bn: "অ্যাপস ও টুলস" }, items: ["Shopify apps", "EspoCRM", "Google Apps Script"] },
+    { id: "design", label: { en: "Design", bn: "ডিজাইন" },          items: ["Figma"] }
+  ],
+
   /* ── Services (7) ──────────────────────────────────────────── */
   services: [
     {
@@ -313,6 +322,7 @@ window.TOPTEN = {
   projects: [
     {
       slug: "dhaka-piles-care",
+      coverType: "screenshot",
       client: "Dhaka Piles Care Center",
       title: {
         en: "Bilingual Clinic Website for a Dhaka Healthcare Center",
@@ -354,6 +364,7 @@ window.TOPTEN = {
     },
     {
       slug: "design-decor",
+      coverType: "screenshot",
       client: "Design & Decor",
       title: {
         en: "Website for a Design-Build Firm — Interiors, Exteriors & Product Catalogue",
@@ -395,6 +406,7 @@ window.TOPTEN = {
     },
     {
       slug: "equipments-parts",
+      coverType: "screenshot",
       client: "Equipments Parts Collection",
       title: {
         en: "Bilingual Catalogue Site for a Heavy-Equipment Parts Distributor",
@@ -436,6 +448,7 @@ window.TOPTEN = {
     },
     {
       slug: "skincare-stylist",
+      coverType: "screenshot",
       client: "SkinCare Stylist",
       title: {
         en: "Editorial Skincare Publication in WordPress",
@@ -477,6 +490,7 @@ window.TOPTEN = {
     },
     {
       slug: "vaygains",
+      coverType: "screenshot",
       client: "VAYGA (VayGains)",
       title: {
         en: "Corporate Site for a Commercial Insurance Brokerage",
@@ -518,6 +532,7 @@ window.TOPTEN = {
     },
     {
       slug: "perbelo",
+      coverType: "screenshot",
       client: "Perbelo (পারবেলো)",
       title: {
         en: "K-Beauty Online Shop in Bangla",
@@ -559,6 +574,7 @@ window.TOPTEN = {
     },
     {
       slug: "sheba-supplier",
+      coverType: "screenshot",
       client: "সেবা সাপ্লায়ার বিডি (Sheba Supplier BD)",
       title: {
         en: "Bangla-First Site for a Dhaka Construction Supplier",
@@ -600,6 +616,7 @@ window.TOPTEN = {
     },
     {
       slug: "skylark-education",
+      coverType: "screenshot",
       client: "Skylark Education",
       title: {
         en: "English-Learning Platform for SSC & HSC Students",
@@ -641,6 +658,7 @@ window.TOPTEN = {
     },
     {
       slug: "zikrabd",
+      coverType: "screenshot",
       client: "ZikraBD",
       title: {
         en: "Bangla Online Shop with Nationwide COD Delivery",
@@ -682,6 +700,7 @@ window.TOPTEN = {
     },
     {
       slug: "glassy-international",
+      coverType: "photo",
       client: "Glassy International Ltd",
       title: {
         en: "WordPress Catalogue & Enquiry Site for an Apparel Buying House",
@@ -723,6 +742,7 @@ window.TOPTEN = {
     },
     {
       slug: "signora-shop",
+      coverType: "typographic",
       client: "Signora Shop (সিগনোরা)",
       title: {
         en: "Premium Bengali Cosmetics E-commerce Frontend",
@@ -764,6 +784,7 @@ window.TOPTEN = {
     },
     {
       slug: "khanafa-restaurant",
+      coverType: "typographic",
       client: "Khanafa",
       title: {
         en: "Fast-Food Restaurant Website — Mirpur-1, Dhaka",
@@ -805,6 +826,7 @@ window.TOPTEN = {
     },
     {
       slug: "whitemind-education",
+      coverType: "typographic",
       client: "Whitemind Education — Md. A. Latif",
       title: {
         en: "A Level Mathematics Site — CAIE 9709 Pure Mathematics 3",
@@ -846,6 +868,7 @@ window.TOPTEN = {
     },
     {
       slug: "hddl-website",
+      coverType: "typographic",
       client: "Hyperion Design & Development Ltd. (HDDL)",
       title: {
         en: "Premium Apartments Website for a Dhaka Developer",
@@ -887,6 +910,7 @@ window.TOPTEN = {
     },
     {
       slug: "boi-bazar-uttara",
+      coverType: "typographic",
       client: "Boi Bazar Uttara (উত্তরা বিডি বই বাজার)",
       title: {
         en: "New & Used Books Marketplace — Uttara",
@@ -928,6 +952,7 @@ window.TOPTEN = {
     },
     {
       slug: "ehat-bazar-bd",
+      coverType: "typographic",
       client: "eHat Bazar BD",
       title: {
         en: "Online E-commerce Platform — Baby Care, Home & Fashion",
@@ -969,6 +994,7 @@ window.TOPTEN = {
     },
     {
       slug: "akta-live-insights",
+      coverType: "typographic",
       client: "Akta Live Insights",
       title: {
         en: "Shopify App Site — Live Product Activity Insights",
@@ -1011,8 +1037,8 @@ window.TOPTEN = {
 
   ],
 
-  /* Homepage featured order (project slugs; first = strongest). Up to 4 shown. */
-  featuredOrder: ["design-decor", "dhaka-piles-care", "equipments-parts", "skylark-education"],
+  /* Homepage featured order (project slugs; first = strongest). 6 shown: 2 large + 4 small. */
+  featuredOrder: ["design-decor", "dhaka-piles-care", "perbelo", "glassy-international", "equipments-parts", "skylark-education"],
 
   /* ── i18n dictionaries (UI + marketing copy) ─────────────────
      These are THE editable strings for every page. HTML carries the
@@ -1028,6 +1054,20 @@ window.TOPTEN = {
   T.i18n.bn = {
     /* nav + shared */
     "nav.home": "হোম", "nav.services": "সার্ভিসসমূহ", "nav.work": "আমাদের কাজ",
+    "nav.process": "প্রক্রিয়া", "nav.wa": "WhatsApp-এ কথা বলুন",
+    "hero.trustProjects": "টি প্রজেক্ট সম্পন্ন", "hero.trustServices": "টি সার্ভিস",
+    "hero.trustBilingual": "দ্বিভাষিক (বাংলা ↔ ইংরেজি)",
+    "marquee.sr": "আমাদের সার্ভিসসমূহ",
+    "sh.stack.eyebrow": "টেক স্ট্যাক", "sh.stack.title": "আমরা যা দিয়ে বানাই",
+    "sh.stack.lead": "পরিচিত, পরীক্ষিত প্রযুক্তি — আপনার ব্যবসার জন্য যেটা ঠিক, সেটাই বেছে নিই।",
+    "stack.web": "ওয়েবসাইট", "stack.ecom": "ই-কমার্স", "stack.apps": "অ্যাপস ও টুলস", "stack.design": "ডিজাইন",
+    "wf.viewCaseShort": "কেস স্টাডি দেখুন", "sh.work.cta": "সব কাজ দেখুন",
+    "svc.viewDetail": "বিস্তারিত দেখুন", "svc.collapse": "কম দেখান",
+    "wp.searchPh": "প্রজেক্ট খুঁজুন — যেমন: ক্লিনিক, ক্যাটালগ…",
+    "wp.searchLabel": "প্রজেক্ট খুঁজুন", "wp.showMore": "আরও দেখুন", "wp.showLess": "কম দেখান",
+    "wp.noResults": "কোনো প্রজেক্ট পাওয়া যায়নি — অন্য শব্দে খুঁজে দেখুন।",
+    "cp.prev": "আগের প্রজেক্ট", "cp.next": "পরের প্রজেক্ট", "cp.stack": "যা দিয়ে বানানো",
+    "cp.coverTypo": "ডিজাইন করা কভার", "cp.coverPhoto": "প্রোডাক্ট ছবি", "cp.coverShot": "সাইটের স্ক্রিনশট",
     "nav.about": "আমাদের সম্পর্কে", "nav.contact": "যোগাযোগ",
     "nav.cta": "প্রজেক্ট নিয়ে কথা বলুন",
     "nav.menu": "মেনু", "nav.close": "বন্ধ করুন",
@@ -1038,7 +1078,7 @@ window.TOPTEN = {
     "hero.kicker": "বাংলাদেশি ব্যবসার জন্য ডিজিটাল পার্টনার",
     "hero.title": "আপনার ব্যবসার জন্য এমন ওয়েবসাইট — যা কাস্টমারের <em>আস্থা</em> অর্জন করে",
     "hero.lead": "আমরা ব্যবসায়ীদের জন্য প্রফেশনাল ওয়েবসাইট ডিজাইন ও তৈরি করি। সাধারণ ভাষায় কথা বলি, পরিষ্কার প্রক্রিয়ায় কাজ করি, আর তৈরি করি এমন সাইট — যা দেখে কাস্টমার আপনাকে সিরিয়াসলি নেয়।",
-    "hero.cta1": "প্রজেক্ট নিয়ে কথা বলুন", "hero.cta2": "আমাদের কাজ দেখুন",
+    "hero.cta1": "WhatsApp-এ কথা বলুন", "hero.cta2": "আমাদের কাজ দেখুন",
     "hero.m1": "ব্যবসা-ভিত্তিক পদ্ধতি", "hero.m2": "বাংলা ও ইংরেজি দুই ভাষায়",
     "hero.m3": "লঞ্চের পরেও সাপোর্ট", "hero.scroll": "স্ক্রল করুন",
 
@@ -1200,6 +1240,20 @@ window.TOPTEN = {
 
   T.i18n.en = {
     "nav.home": "Home", "nav.services": "Services", "nav.work": "Our Work",
+    "nav.process": "Process", "nav.wa": "Chat on WhatsApp",
+    "hero.trustProjects": "completed projects", "hero.trustServices": "services",
+    "hero.trustBilingual": "Bilingual (Bangla ↔ English)",
+    "marquee.sr": "Our services",
+    "sh.stack.eyebrow": "Tech Stack", "sh.stack.title": "What we build with",
+    "sh.stack.lead": "Familiar, proven technology — we pick what fits your business.",
+    "stack.web": "Website", "stack.ecom": "E-commerce", "stack.apps": "Apps & Tools", "stack.design": "Design",
+    "wf.viewCaseShort": "Read the case study", "sh.work.cta": "See all work",
+    "svc.viewDetail": "See details", "svc.collapse": "Show less",
+    "wp.searchPh": "Search projects — e.g. clinic, catalogue…",
+    "wp.searchLabel": "Search projects", "wp.showMore": "Show more", "wp.showLess": "Show less",
+    "wp.noResults": "No projects found — try a different search.",
+    "cp.prev": "Previous project", "cp.next": "Next project", "cp.stack": "Built with",
+    "cp.coverTypo": "Designed cover", "cp.coverPhoto": "Product photos", "cp.coverShot": "Site screenshot",
     "nav.about": "About Us", "nav.contact": "Contact",
     "nav.cta": "Discuss Your Project",
     "nav.menu": "Menu", "nav.close": "Close",
@@ -1209,7 +1263,7 @@ window.TOPTEN = {
     "hero.kicker": "Digital partner for Bangladeshi businesses",
     "hero.title": "A website that earns your customers' <em>trust</em>",
     "hero.lead": "We design and build professional websites for business owners. We speak in plain language, work in clear steps, and build sites that make customers take your business seriously.",
-    "hero.cta1": "Discuss Your Project", "hero.cta2": "Explore Our Work",
+    "hero.cta1": "Chat on WhatsApp", "hero.cta2": "Explore Our Work",
     "hero.m1": "Business-first approach", "hero.m2": "Bangla & English",
     "hero.m3": "Support after launch", "hero.scroll": "Scroll",
 

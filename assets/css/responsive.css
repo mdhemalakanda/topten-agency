@@ -16,9 +16,11 @@
   .service-detail .sticky { position: static; }
   .why-row { grid-template-columns: 1fr; gap: 1.1rem; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
-  .showcase-stage .mobile { position: static; transform: none; margin: 2.2rem auto 0; }
-  .showcase-stage .desktop { width: 100%; }
   .hero { min-height: 88vh; }
+  .work-grid { grid-template-columns: repeat(2, 1fr); }
+  .stack-grid { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: repeat(3, 1fr); row-gap: 2.6rem; }
+  .steps::before { display: none; }
 }
 
 /* ── ≤768 ───────────────────────────────────────────────────── */
@@ -26,8 +28,10 @@
   :root { --header-h: 66px; }
   .form-grid { grid-template-columns: 1fr; }
   .contact-panels { grid-template-columns: 1fr; }
-  .proj-card { gap: 1.3rem; }
-  .proj-card--flip .proj-media { order: 0; }
+  .why-grid { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: repeat(2, 1fr); }
+  .svc-row-panel-in .includes, .svc-row-outcome, .svc-row-panel-in > p:last-child { margin-left: 0; padding-left: 0.6rem; }
+  .svc-row-panel-in .includes { padding-left: 0.6rem; }
   .trust-strip .container { flex-direction: column; align-items: flex-start; gap: 0.9rem; }
   .footer-grid { grid-template-columns: 1fr; gap: 2.2rem; }
   .case-meta { grid-template-columns: 1fr 1fr; }
@@ -36,11 +40,11 @@
 
 /* ── ≤560 ───────────────────────────────────────────────────── */
 @media (max-width: 560px) {
-  .service-row { grid-template-columns: 2.6rem 1fr; gap: 1rem; }
-  .service-row .go { display: none; }
-  .steps::before { left: 21px; }
-  .step { padding-left: 62px; }
+  .svc-row-btn { grid-template-columns: 2.6rem 1fr auto; gap: 1rem; }
+  .svc-row-plus { width: 40px; height: 40px; }
+  .steps { grid-template-columns: 1fr; }
   .step .marker { width: 44px; height: 44px; font-size: 0.95rem; }
+  .step { padding-top: 64px; }
   .scroll-cue { display: none; }
   .filter-bar button { padding: 0.5em 1.05em; font-size: 0.85rem; }
   .display-1 { font-size: clamp(2.05rem, 8.6vw, 2.6rem); }
@@ -58,12 +62,10 @@
   .hero { min-height: 84vh; }
   .hero-actions { gap: 0.6rem; }
   .browser-mock .url { font-size: 0.62rem; }
-  .trust-items { gap: 0.45rem 1.1rem; }
   .chips { gap: 0.35rem; }
   .acc-btn { font-size: 1rem; }
   .footer-bottom { flex-direction: column; }
   .includes { grid-template-columns: 1fr; }
-  .service-row { padding: 1.3rem 0.2rem; }
   .contact-panel { padding: 1.4rem; }
 }
 
@@ -71,10 +73,20 @@
 @media (max-width: 360px) {
   html { font-size: 15px; }
   .hero-actions .btn,
-  .proj-card .proj-actions .btn,
   .cta-band .hero-actions .btn { width: 100%; justify-content: center; }
-  .placeholder-slot { padding: 1.8rem 1.2rem; }
   .case-meta { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .feat-grid { grid-template-columns: 1fr; }
+  .work-grid { grid-template-columns: 1fr; }
+  .case-nav { grid-template-columns: 1fr; text-align: start; }
+  .case-nav--next { text-align: start; }
+  .case-nav-all { justify-self: start; }
+  .marquee-item { font-size: 0.95rem; padding-inline: 1rem; }
+}
+@media (max-width: 560px) {
+  .stack-grid { grid-template-columns: 1fr; }
 }
 
 /* ── touch targets ──────────────────────────────────────────── */

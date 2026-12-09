@@ -21,6 +21,8 @@ Alternatives considered and rejected (documented for honesty): Wikimedia Commons
 |---|---|
 | `assets/images/portfolio/pc-*.webp` | QA captures of **Dhaka Piles Care Center** — a real bilingual clinic website built by this agency (`../piles-care/qa/shots/`). Presented as genuine agency work; no invented results attached. |
 | `assets/images/portfolio/{ep,sc,vy,pb,sb,sk,zk}-*.webp` | Desktop + mobile captures of the agency’s own live projects, fetched from their public URLs on 2026-11-27 (skincarestylist.com captured from the logged-in view at the owner’s request — the site is in coming-soon mode; login credentials were used only in the browser session and are not stored anywhere in this project). |
+| `assets/images/portfolio/{sg,kh,wm,hd,bb,eb,ak}-*.webp` | Designed typographic covers (not screenshots) for the 7 projects without captures — Signora Shop, Khanafa Restaurant, Whitemind Education, HDDL Website, Boi Bazar Uttara, eHat Bazar BD, Akta Live Insights. Generated 2026-12-09. The site labels them "ডিজাইন করা কভার" (designed cover), never as screenshots. |
+| `assets/images/portfolio/gi-*.webp` | Product photos from Glassy International (garments catalogue), not website screenshots. Labelled "প্রোডাক্ট ছবি" on the site. |
 | `assets/images/portfolio/dd-*.webp` | QA captures of **Design & Decor** — a real product-catalogue site built by this agency (`../design-decore/screenshots/`). Same policy. |
 
 Client logos, brand assets and photos belonging to those clients were **not** reused — only screenshots of the sites themselves.
@@ -29,9 +31,12 @@ Client logos, brand assets and photos belonging to those clients were **not** re
 
 | Family | Role | Source |
 |---|---|---|
-| Hind Siliguri | Bangla (headings + body) | Google Fonts (`fonts.google.com/specimen/Hind+Siliguri`) |
-| Manrope | Latin body text | Google Fonts (`fonts.google.com/specimen/Manrope`) |
-| Space Grotesk | Latin display/headings | Google Fonts (`fonts.google.com/specimen/Space+Grotesk`) |
+| Bricolage Grotesque | English display/headings | Google Fonts (`fonts.google.com/specimen/Bricolage+Grotesque`) |
+| Anek Bangla | Bangla display/headings | Google Fonts (`fonts.google.com/specimen/Anek+Bangla`) |
+| Inter | English body text | Google Fonts (`fonts.google.com/specimen/Inter`) |
+| Noto Sans Bengali | Bangla body text | Google Fonts (`fonts.google.com/specimen/Noto+Sans+Bengali`) |
+
+Phase 2 redesign (2026-12-09, "Ink, paper & flame"): the previous families (Hind Siliguri, Manrope, Space Grotesk) were replaced by the four above. Their old woff2 files remain in `assets/fonts/files/` unused; `assets/fonts/fonts.css` no longer references them. Download script kept at `tools/fetch-fonts.py`. Design tokens are now ink `#14130F`, paper `#F6F1E7`, flame `#FF4D00`, lime `#D7FF3E` (dark sections only), WhatsApp green `#25D366`.
 
 ## Original assets (no external source)
 
