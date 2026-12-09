@@ -321,48 +321,6 @@ window.TOPTEN = {
   /* ── Projects (2 real builds — honesty policy: spec §2) ────── */
   projects: [
     {
-      slug: "dhaka-piles-care",
-      coverType: "screenshot",
-      client: "Dhaka Piles Care Center",
-      title: {
-        en: "Bilingual Clinic Website for a Dhaka Healthcare Center",
-        bn: "ঢাকার একটি হেলথকেয়ার সেন্টারের জন্য দ্বিভাষিক ক্লিনিক ওয়েবসাইট"
-      },
-      industry: { en: "Healthcare — Specialized Clinic", bn: "হেলথকেয়ার — স্পেশালাইজড ক্লিনিক" },
-      year: "2026",
-      categories: ["business-website", "healthcare", "bilingual"],
-      services: {
-        en: ["Bilingual website (Bangla-first)", "Appointment enquiry flow", "Treatment & doctor pages", "Health education blog", "Gallery", "SEO setup"],
-        bn: ["দ্বিভাষিক ওয়েবসাইট (বাংলা-ফার্স্ট)", "অ্যাপয়েন্টমেন্ট এনকোয়ারি ফ্লো", "চিকিৎসা ও ডাক্তার পেজ", "স্বাস্থ্য শিক্ষামূলক ব্লগ", "গ্যালারি", "SEO সেটআপ"]
-      },
-      summary: {
-        en: "A Bangla-first clinic website with a full English version — patients find treatments and doctors in their own language and request appointments through a simple enquiry flow.",
-        bn: "বাংলা-ফার্স্ট ক্লিনিক ওয়েবসাইট, সাথে পূর্ণ ইংরেজি ভার্সন — রোগীরা নিজের ভাষায় চিকিৎসা ও ডাক্তার খুঁজে পান এবং সহজ এনকোয়ারি ফ্লোতে অ্যাপয়েন্টমেন্ট চাইতে পারেন।"
-      },
-      challenge: {
-        en: "The clinic's online presence gave patients almost nothing to work with: treatment information scattered and hard to read, no way to request an appointment online, and no trustworthy content for families researching a sensitive health topic. The clinic needed patients to arrive already informed and confident.",
-        bn: "ক্লিনিকের অনলাইন উপস্থিতি রোগীদের প্রায় কিছুই দিত না: চিকিৎসার তথ্য ছড়িয়ে ছিটিয়ে ও পড়তে কঠিন, অনলাইনে অ্যাপয়েন্টমেন্ট চাওয়ার কোনো রাস্তা নেই, আর সংবেদনশীল স্বাস্থ্যবিষয়ে পরিবারের যাচাইয়ের জন্য কোনো বিশ্বাসযোগ্য কনটেন্ট নেই। চাইছিলেন এমন রোগী, যারা তথ্য জেনে ও আত্মবিশ্বাস নিয়ে আসবেন।"
-      },
-      approach: {
-        en: "We built the site Bangla-first with a one-click English switch, organized treatments and doctors into clear pages, and placed a persistent appointment rail on every screen. Content follows a verified-facts-only policy — nothing published without the clinic's own information. A health education blog answers the questions patients actually search for, and performance was tuned so pages load fast on everyday Bangladeshi mobile connections.",
-        bn: "আমরা সাইটটি বানিয়েছি বাংলা-ফার্স্ট, এক ক্লিকে ইংরেজি সুইচসহ। চিকিৎসা ও ডাক্তারদের সাজিয়ে স্পষ্ট পেজে, প্রতিটি স্ক্রিনে অ্যাপয়েন্টমেন্ট রেল রেখেছি। কনটেন্টে শুধুই যাচাইকৃত তথ্য — ক্লিনিকের নিজস্ব তথ্য ছাড়া কিছুই প্রকাশ নয়। স্বাস্থ্য শিক্ষামূলক ব্লগ রোগীদের সত্যিকারের প্রশ্নগুলোর উত্তর দেয়, আর পারফরম্যান্স টিউন করা হয়েছে যেন দৈনন্দিন বাংলাদেশি মোবাইল ইন্টারনেটেও পেজ দ্রুত লোড হয়।"
-      },
-      deliverables: {
-        en: ["14-page bilingual website (Bangla default + English)", "Dedicated pages for each treatment and doctor", "Appointment enquiry flow composing a ready message", "Health education blog with 12+ articles", "Treatment photo gallery", "Mobile-first responsive design", "SEO setup with Bangla + English metadata", "Performance-optimized pages for 3G/4G conditions"],
-        bn: ["১৪ পেজের দ্বিভাষিক ওয়েবসাইট (বাংলা ডিফল্ট + ইংরেজি)", "প্রতিটি চিকিৎসা ও ডাক্তারের জন্য আলাদা পেজ", "রেডি মেসেজ তৈরি করে দেওয়া অ্যাপয়েন্টমেন্ট এনকোয়ারি ফ্লো", "১২+ আর্টিকেলের স্বাস্থ্য শিক্ষামূলক ব্লগ", "চিকিৎসার ছবির গ্যালারি", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন", "বাংলা + ইংরেজি মেটাডেটাসহ SEO সেটআপ", "৩G/৪G অবস্থার জন্য অপটিমাইজড পেজ"]
-      },
-      images: {
-        cover: "pc-cover.webp",
-        desktop: ["pc-hero.webp", "pc-gallery.webp", "pc-doctors.webp"],
-        mobile: ["pc-mobile.webp"]
-      },
-      liveUrl: "",
-      note: {
-        en: "Client demo project — a full walkthrough is available on request.",
-        bn: "ক্লায়েন্ট ডেমো প্রজেক্ট — অনুরোধে সম্পূর্ণ ওয়াকথ্রু দেখানো হয়।"
-      }
-    },
-    {
       slug: "design-decor",
       coverType: "screenshot",
       client: "Design & Decor",
@@ -1033,12 +991,54 @@ window.TOPTEN = {
         en: "Live app — Published/Live on Shopify (store BRo2017); visit the site.",
         bn: "লাইভ অ্যাপ — Shopify-এ Published/Live (স্টোর BRo2017); সাইটটি ভিজিট করুন।"
       }
+    },
+    {
+      slug: "dhaka-piles-care",
+      coverType: "screenshot",
+      client: "Dhaka Piles Care Center",
+      title: {
+        en: "Bilingual Clinic Website for a Dhaka Healthcare Center",
+        bn: "ঢাকার একটি হেলথকেয়ার সেন্টারের জন্য দ্বিভাষিক ক্লিনিক ওয়েবসাইট"
+      },
+      industry: { en: "Healthcare — Specialized Clinic", bn: "হেলথকেয়ার — স্পেশালাইজড ক্লিনিক" },
+      year: "2026",
+      categories: ["business-website", "healthcare", "bilingual"],
+      services: {
+        en: ["Bilingual website (Bangla-first)", "Appointment enquiry flow", "Treatment & doctor pages", "Health education blog", "Gallery", "SEO setup"],
+        bn: ["দ্বিভাষিক ওয়েবসাইট (বাংলা-ফার্স্ট)", "অ্যাপয়েন্টমেন্ট এনকোয়ারি ফ্লো", "চিকিৎসা ও ডাক্তার পেজ", "স্বাস্থ্য শিক্ষামূলক ব্লগ", "গ্যালারি", "SEO সেটআপ"]
+      },
+      summary: {
+        en: "A Bangla-first clinic website with a full English version — patients find treatments and doctors in their own language and request appointments through a simple enquiry flow.",
+        bn: "বাংলা-ফার্স্ট ক্লিনিক ওয়েবসাইট, সাথে পূর্ণ ইংরেজি ভার্সন — রোগীরা নিজের ভাষায় চিকিৎসা ও ডাক্তার খুঁজে পান এবং সহজ এনকোয়ারি ফ্লোতে অ্যাপয়েন্টমেন্ট চাইতে পারেন।"
+      },
+      challenge: {
+        en: "The clinic's online presence gave patients almost nothing to work with: treatment information scattered and hard to read, no way to request an appointment online, and no trustworthy content for families researching a sensitive health topic. The clinic needed patients to arrive already informed and confident.",
+        bn: "ক্লিনিকের অনলাইন উপস্থিতি রোগীদের প্রায় কিছুই দিত না: চিকিৎসার তথ্য ছড়িয়ে ছিটিয়ে ও পড়তে কঠিন, অনলাইনে অ্যাপয়েন্টমেন্ট চাওয়ার কোনো রাস্তা নেই, আর সংবেদনশীল স্বাস্থ্যবিষয়ে পরিবারের যাচাইয়ের জন্য কোনো বিশ্বাসযোগ্য কনটেন্ট নেই। চাইছিলেন এমন রোগী, যারা তথ্য জেনে ও আত্মবিশ্বাস নিয়ে আসবেন।"
+      },
+      approach: {
+        en: "We built the site Bangla-first with a one-click English switch, organized treatments and doctors into clear pages, and placed a persistent appointment rail on every screen. Content follows a verified-facts-only policy — nothing published without the clinic's own information. A health education blog answers the questions patients actually search for, and performance was tuned so pages load fast on everyday Bangladeshi mobile connections.",
+        bn: "আমরা সাইটটি বানিয়েছি বাংলা-ফার্স্ট, এক ক্লিকে ইংরেজি সুইচসহ। চিকিৎসা ও ডাক্তারদের সাজিয়ে স্পষ্ট পেজে, প্রতিটি স্ক্রিনে অ্যাপয়েন্টমেন্ট রেল রেখেছি। কনটেন্টে শুধুই যাচাইকৃত তথ্য — ক্লিনিকের নিজস্ব তথ্য ছাড়া কিছুই প্রকাশ নয়। স্বাস্থ্য শিক্ষামূলক ব্লগ রোগীদের সত্যিকারের প্রশ্নগুলোর উত্তর দেয়, আর পারফরম্যান্স টিউন করা হয়েছে যেন দৈনন্দিন বাংলাদেশি মোবাইল ইন্টারনেটেও পেজ দ্রুত লোড হয়।"
+      },
+      deliverables: {
+        en: ["14-page bilingual website (Bangla default + English)", "Dedicated pages for each treatment and doctor", "Appointment enquiry flow composing a ready message", "Health education blog with 12+ articles", "Treatment photo gallery", "Mobile-first responsive design", "SEO setup with Bangla + English metadata", "Performance-optimized pages for 3G/4G conditions"],
+        bn: ["১৪ পেজের দ্বিভাষিক ওয়েবসাইট (বাংলা ডিফল্ট + ইংরেজি)", "প্রতিটি চিকিৎসা ও ডাক্তারের জন্য আলাদা পেজ", "রেডি মেসেজ তৈরি করে দেওয়া অ্যাপয়েন্টমেন্ট এনকোয়ারি ফ্লো", "১২+ আর্টিকেলের স্বাস্থ্য শিক্ষামূলক ব্লগ", "চিকিৎসার ছবির গ্যালারি", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন", "বাংলা + ইংরেজি মেটাডেটাসহ SEO সেটআপ", "৩G/৪G অবস্থার জন্য অপটিমাইজড পেজ"]
+      },
+      images: {
+        cover: "pc-cover.webp",
+        desktop: ["pc-hero.webp", "pc-gallery.webp", "pc-doctors.webp"],
+        mobile: ["pc-mobile.webp"]
+      },
+      liveUrl: "",
+      note: {
+        en: "Client demo project — a full walkthrough is available on request.",
+        bn: "ক্লায়েন্ট ডেমো প্রজেক্ট — অনুরোধে সম্পূর্ণ ওয়াকথ্রু দেখানো হয়।"
+      }
     }
 
   ],
 
   /* Homepage featured order (project slugs; first = strongest). 6 shown: 2 large + 4 small. */
-  featuredOrder: ["design-decor", "dhaka-piles-care", "perbelo", "glassy-international", "equipments-parts", "skylark-education"],
+  featuredOrder: ["design-decor", "perbelo", "glassy-international", "equipments-parts", "skylark-education", "dhaka-piles-care"],
 
   /* ── i18n dictionaries (UI + marketing copy) ─────────────────
      These are THE editable strings for every page. HTML carries the
