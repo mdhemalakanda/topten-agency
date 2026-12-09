@@ -11,8 +11,8 @@ Everything that must be completed before this site goes live. Split by who does 
 
 ## 2. Contact & presence — all placeholders, all `⚠ REPLACE` in `assets/js/site-content.js`
 
-- [ ] **[YOU]** WhatsApp number — currently `8801000000000` (display: `+880 1XX-XXXXXXX`). Digits-only international format for `contact.whatsapp`; human-readable form for `contact.whatsappDisplay` (both languages).
-- [ ] **[YOU]** Email — currently `hello@topten.example` (`.example` is a reserved placeholder domain, deliberately undeliverable).
+- [x] WhatsApp number — `8801352078090` (display: `+880 1352-078090` / `+৮৮০ ১৩৫২-০৭৮০৯০`). Digits-only international format for `contact.whatsapp`; human-readable form for `contact.whatsappDisplay` (both languages).
+- [x] Email — `hemal.akanda.39@gmail.com`.
 - [ ] **[YOU]** Public address — `contact.address` is empty; the footer row auto-hides while empty. Add it only when you want it public.
 - [ ] **[YOU]** Social links — all four (`facebook/instagram/linkedin/youtube`) empty; icons auto-hide while empty. Only fill the ones you actually maintain.
 - [ ] **[YOU]** Confirm the reply-time promise ("সাধারণত এক কর্মদিবসের মধ্যে উত্তর দিই" / "usually reply within one working day") matches your real practice — it is a service commitment, editable in `i18n` key `ct.reply`.

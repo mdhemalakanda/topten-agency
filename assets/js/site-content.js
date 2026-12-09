@@ -26,16 +26,16 @@ window.TOPTEN = {
     }
   },
 
-  /* ── Contact  ⚠ REPLACE ALL before launch ──────────────────── */
+  /* ── Contact ─────────────────────────────────────────────────── */
   contact: {
     // WhatsApp number in international format, digits only (e.g. "8801712345678")
-    whatsapp: "8801000000000",                        // ⚠ REPLACE-CONTACT-WHATSAPP — placeholder number, digits-only intl format
-    whatsappDisplay: { en: "+880 1XX-XXXXXXX", bn: "+৮৮০ ১XX-XXXXXXX" }, // ⚠ REPLACE
-    email: "hello@topten.example",
+    whatsapp: "8801352078090",
+    whatsappDisplay: { en: "+880 1352-078090", bn: "+৮৮০ ১৩৫২-০৭৮০৯০" },
+    email: "hemal.akanda.39@gmail.com",
     strapiUrl: "http://localhost:1337",  // Strapi backend (docs/backend-strapi-plan.md) — set to your hosted HTTPS URL in production; empty = disabled
     leadEndpoint: "",  // ⚠ ACTIVATE LEADS: complete the one-time authorization (open the exec URL in your browser → Review Permissions → Advanced → Allow), then paste this URL:
                        // https://script.google.com/macros/s/AKfycbw08_YG_iRzEWJKbT-cma1MQ7vjplt6Fr0hvFjz0s84Uv0iPCbjAQOHyoakc7b7vJJ3/exec
-                       // Full instructions: google-apps-script/README.md. Empty = WhatsApp/email compose fallback.                    // ⚠ REPLACE-CONTACT-EMAIL — .example is a reserved placeholder domain
+                       // Full instructions: google-apps-script/README.md. Empty = WhatsApp/email compose fallback.                   
     address: { en: "", bn: "" },                      // add when you want it public
     social: { facebook: "", instagram: "", linkedin: "", youtube: "" } // "" = link hidden
   },
@@ -356,31 +356,31 @@ window.TOPTEN = {
       slug: "design-decor",
       client: "Design & Decor",
       title: {
-        en: "Online Product Catalogue for an Interior & Construction Firm",
-        bn: "ইন্টেরিয়র ও কনস্ট্রাকশন ফার্মের জন্য অনলাইন প্রোডাক্ট ক্যাটালগ"
+        en: "Website for a Design-Build Firm — Interiors, Exteriors & Product Catalogue",
+        bn: "ডিজাইন-বিল্ড ফার্মের ওয়েবসাইট — ইন্টেরিয়র, এক্সটেরিয়র ও প্রোডাক্ট ক্যাটালগ"
       },
-      industry: { en: "Interior Design & Manufacturing", bn: "ইন্টেরিয়র ডিজাইন ও ম্যানুফ্যাকচারিং" },
+      industry: { en: "Architecture, Interior & Landscape — Design-Build", bn: "আর্কিটেকচার, ইন্টেরিয়র ও ল্যান্ডস্কেপ — ডিজাইন-বিল্ড" },
       year: "2026",
       categories: ["business-website", "ecom"],
       services: {
-        en: ["E-commerce style catalogue", "Product pages with pricing tiers", "Shopping cart & enquiry flow", "Delivery project album", "Mobile shop experience", "SEO setup"],
-        bn: ["ই-কমার্স স্টাইল ক্যাটালগ", "প্রাইসিং টিয়ারসহ প্রোডাক্ট পেজ", "শপিং কার্ট ও এনকোয়ারি ফ্লো", "ডেলিভারি প্রজেক্ট অ্যালবাম", "মোবাইল শপ এক্সপেরিয়েন্স", "SEO সেটআপ"]
+        en: ["Design-build services: interior, architectural, landscape", "E-commerce style catalogue", "Product pages with pricing tiers", "Shopping cart & enquiry flow", "Delivery project album", "Mobile shop experience", "SEO setup"],
+        bn: ["ডিজাইন-বিল্ড সার্ভিস: ইন্টেরিয়র, আর্কিটেকচারাল, ল্যান্ডস্কেপ", "ই-কমার্স স্টাইল ক্যাটালগ", "প্রাইসিং টিয়ারসহ প্রোডাক্ট পেজ", "শপিং কার্ট ও এনকোয়ারি ফ্লো", "ডেলিভারি প্রজেক্ট অ্যালবাম", "মোবাইল শপ এক্সপেরিয়েন্স", "SEO সেটআপ"]
       },
       summary: {
-        en: "A 25-product online catalogue with Standard/Premium/Luxury pricing tiers, a working cart-to-enquiry flow, and a 360-item delivery album — turning a printed brochure into a living sales channel.",
-        bn: "২৫টি প্রোডাক্টের অনলাইন ক্যাটালগ, স্ট্যান্ডার্ড/প্রিমিয়াম/লাক্সারি প্রাইসিং টিয়ার, কার্ট-টু-এনকোয়ারি ফ্লো আর ৩৬০ আইটেমের ডেলিভারি অ্যালবাম — ছাপা ব্রোশিওরকে জীবন্ত সেলস চ্যানেলে রূপ দিয়ে।"
+        en: "A website for a Dhaka design-build firm with 10+ years of experience and 15+ professionals — interior, architectural and landscape design with in-house manufacturing — plus a 25-product online catalogue with Standard/Premium/Luxury pricing tiers and a 360-item delivery album.",
+        bn: "ঢাকার ডিজাইন-বিল্ড ফার্মের ওয়েবসাইট — ১০+ বছরের অভিজ্ঞতা, ১৫+ প্রফেশনাল; ইন-হাউস ম্যানুফ্যাকচারিংসহ ইন্টেরিয়র, আর্কিটেকচারাল ও ল্যান্ডস্কেপ ডিজাইন — সাথে স্ট্যান্ডার্ড/প্রিমিয়াম/লাক্সারি প্রাইসিং টিয়ারের ২৫ প্রোডাক্টের অনলাইন ক্যাটালগ আর ৩৬০ আইটেমের ডেলিভারি অ্যালবাম।"
       },
       challenge: {
-        en: "The company's entire product range lived in a printed catalogue and a busy Facebook page. Customers could not compare models or prices on their own, staff answered the same questions daily, and there was no way to send a customer a direct link to a specific product.",
-        bn: "কোম্পানির পুরো প্রোডাক্ট রেঞ্জ ছিল ছাপা ক্যাটালগ আর ব্যস্ত ফেসবুক পেজে। কাস্টমার নিজে মডেল বা দাম তুলনা করতে পারত না, স্টাফরা প্রতিদিন একই প্রশ্নের উত্তর দিত, আর নির্দিষ্ট প্রোডাক্টের সরাসরি লিংক পাঠানোর কোনো উপায় ছিল না।"
+        en: "The firm designs and builds whole spaces — homes, offices, showrooms, landscapes — but its entire product range lived in a printed catalogue and a busy Facebook page. Customers could not compare models or prices on their own, staff answered the same questions daily, and there was no way to send a customer a direct link to a specific product or a design package.",
+        bn: "ফার্মটি পুরো স্পেস ডিজাইন ও নির্মাণ করে — বাড়ি, অফিস, শোরুম, ল্যান্ডস্কেপ — কিন্তু পুরো প্রোডাক্ট রেঞ্জ ছিল ছাপা ক্যাটালগ আর ব্যস্ত ফেসবুক পেজে। কাস্টমার নিজে মডেল বা দাম তুলনা করতে পারত না, স্টাফরা প্রতিদিন একই প্রশ্নের উত্তর দিত, আর নির্দিষ্ট প্রোডাক্ট বা ডিজাইন প্যাকেজের সরাসরি লিংক পাঠানোর কোনো উপায় ছিল না।"
       },
       approach: {
-        en: "We transcribed the full 29-page catalogue into a structured online shop: every product with photos, dimensions and its three pricing tiers. Categories and search make browsing easy on a phone, the cart turns interest into a composed enquiry instead of a dead end, and a delivery album of 360 real project photos doubles as proof of work. Prices tell visitors to confirm final quotes with the company — honest e-commerce for a made-to-order business.",
-        bn: "আমরা পুরো ২৯ পেজের ক্যাটালগটি গোছানো অনলাইন শপে রূপ দিই: প্রতিটি প্রোডাক্টে ছবি, মাপ আর তিনটি প্রাইসিং টিয়ার। ক্যাটাগরি ও সার্চে ফোনেই সহজ ব্রাউজিং, কার্ট আগ্রহকে রেডি এনকোয়ারিতে বদলায়, আর ৩৬০টি সত্যিকারের প্রজেক্ট-ছবির ডেলিভারি অ্যালবাম কাজের প্রমাণ হয়ে দাঁড়ায়। দামের সাথে থাকে কথা — চূড়ান্ত দাম কোম্পানির সাথে নিশ্চিত করুন: অর্ডার-নির্ভর ব্যবসার জন্য সৎ ই-কমার্স।"
+        en: "We present the firm first — four disciplines (interior, architectural, exterior, landscape), 10+ years, a 15+ team of architects and engineers, and in-house manufacturing in Mirpur and Badda — then transcribed the full 29-page catalogue into a structured online shop: every product with photos, dimensions and its three pricing tiers. Categories and search make browsing easy on a phone, the cart turns interest into a composed enquiry, and a delivery album of 360 real project photos doubles as proof of work. Prices tell visitors to confirm final quotes with the company — honest e-commerce for a made-to-order business.",
+        bn: "আমরা প্রথমে ফার্মটিকে তুলে ধরি — চারটি ডিসিপ্লিন (ইন্টেরিয়র, আর্কিটেকচারাল, এক্সটেরিয়র, ল্যান্ডস্কেপ), ১০+ বছর, আর্কিটেক্ট ও ইঞ্জিনিয়ারদের ১৫+ সদস্যের টিম, আর মিরপুর ও বাড্ডায় ইন-হাউস ম্যানুফ্যাকচারিং — তারপর পুরো ২৯ পেজের ক্যাটালগটি গোছানো অনলাইন শপে রূপ দিই: প্রতিটি প্রোডাক্টে ছবি, মাপ আর তিনটি প্রাইসিং টিয়ার। ক্যাটাগরি ও সার্চে ফোনেই সহজ ব্রাউজিং, কার্ট আগ্রহকে রেডি এনকোয়ারিতে বদলায়, আর ৩৬০টি সত্যিকারের প্রজেক্ট-ছবির ডেলিভারি অ্যালবাম কাজের প্রমাণ হয়ে দাঁড়ায়। দামের সাথে থাকে কথা — চূড়ান্ত দাম কোম্পানির সাথে নিশ্চিত করুন: অর্ডার-নির্ভর ব্যবসার জন্য সৎ ই-কমার্স।"
       },
       deliverables: {
-        en: ["Online catalogue of 25 products with 3 pricing tiers", "Category browsing and product search", "Cart → composed WhatsApp/email enquiry", "360-photo delivery project album", "Blog for design inspiration", "Mobile-first shop experience", "SEO setup with product metadata"],
-        bn: ["২৫ প্রোডাক্টের অনলাইন ক্যাটালগ, ৩টি প্রাইসিং টিয়ার", "ক্যাটাগরি ব্রাউজিং ও প্রোডাক্ট সার্চ", "কার্ট → রেডি WhatsApp/ইমেইল এনকোয়ারি", "৩৬০ ছবির ডেলিভারি প্রজেক্ট অ্যালবাম", "ডিজাইন ইন্সপিরেশনের ব্লগ", "মোবাইল-ফার্স্ট শপ এক্সপেরিয়েন্স", "প্রোডাক্ট মেটাডেটাসহ SEO সেটআপ"]
+        en: ["Design-build service pages (interior, architectural, landscape)", "Company profile: 10+ years, 15+ professionals, Mirpur & Badda manufacturing", "Online catalogue of 25 products with 3 pricing tiers", "Category browsing and product search", "Cart → composed WhatsApp/email enquiry", "360-photo delivery project album", "Blog for design inspiration", "Mobile-first shop experience", "SEO setup with product metadata"],
+        bn: ["ডিজাইন-বিল্ড সার্ভিস পেজ (ইন্টেরিয়র, আর্কিটেকচারাল, ল্যান্ডস্কেপ)", "কোম্পানি প্রোফাইল: ১০+ বছর, ১৫+ প্রফেশনাল, মিরপুর ও বাড্ডায় ম্যানুফ্যাকচারিং", "২৫ প্রোডাক্টের অনলাইন ক্যাটালগ, ৩টি প্রাইসিং টিয়ার", "ক্যাটাগরি ব্রাউজিং ও প্রোডাক্ট সার্চ", "কার্ট → রেডি WhatsApp/ইমেইল এনকোয়ারি", "৩৬০ ছবির ডেলিভারি প্রজেক্ট অ্যালবাম", "ডিজাইন ইন্সপিরেশনের ব্লগ", "মোবাইল-ফার্স্ট শপ এক্সপেরিয়েন্স", "প্রোডাক্ট মেটাডেটাসহ SEO সেটআপ"]
       },
       images: {
         cover: "dd-home.webp",
@@ -679,7 +679,336 @@ window.TOPTEN = {
         en: "Live project — visit the site.",
         bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
       }
+    },
+    {
+      slug: "glassy-international",
+      client: "Glassy International Ltd",
+      title: {
+        en: "WordPress Catalogue & Enquiry Site for an Apparel Buying House",
+        bn: "পোশাক ক্রয় প্রতিষ্ঠানের জন্য ওয়ার্ডপ্রেস ক্যাটালগ ও এনকোয়ারি সাইট"
+      },
+      industry: { en: "Apparel Buying House — Garments Export", bn: "পোশাক ক্রয় প্রতিষ্ঠান — গার্মেন্টস রপ্তানি" },
+      year: "2026",
+      categories: ["business-website", "ecom", "wordpress", "corporate"],
+      services: {
+        en: ["WordPress catalogue website", "38-product catalogue with categories & search", "Product enquiry flow", "Company profile & certifications", "Elementor-editable content", "Live chat"],
+        bn: ["ওয়ার্ডপ্রেস ক্যাটালগ ওয়েবসাইট", "ক্যাটাগরি ও সার্চসহ ৩৮ প্রোডাক্টের ক্যাটালগ", "প্রোডাক্ট এনকোয়ারি ফ্লো", "কোম্পানি প্রোফাইল ও সার্টিফিকেশন", "Elementor দিয়ে এডিট করা যায় এমন কনটেন্ট", "লাইভ চ্যাট"]
+      },
+      summary: {
+        en: "A WordPress catalogue and enquiry site for a Dhaka apparel buying house established in 2008 — 38 products in 9 categories for buyers in the USA, Europe and Canada, with 10.25 million pieces exported and 95% on-time shipment.",
+        bn: "২০০৮ সালে প্রতিষ্ঠিত ঢাকার একটি পোশাক ক্রয় প্রতিষ্ঠানের জন্য ওয়ার্ডপ্রেস ক্যাটালগ ও এনকোয়ারি সাইট — যুক্তরাষ্ট্র, ইউরোপ ও কানাডার ক্রেতাদের জন্য ৯ ক্যাটাগরিতে ৩৮টি প্রোডাক্ট, ১০.২৫ মিলিয়ন পিস রপ্তানি আর ৯৫% সময়মতো শিপমেন্ট।"
+      },
+      challenge: {
+        en: "The buying house exports to buyers in the USA, Europe and Canada, but buyers needed one place to browse the full garment range by category, check specifications, and send an enquiry about a specific product — with the company's profile, certifications and track record alongside it.",
+        bn: "ক্রয় প্রতিষ্ঠানটি যুক্তরাষ্ট্র, ইউরোপ ও কানাডার ক্রেতাদের কাছে রপ্তানি করে, কিন্তু ক্রেতাদের দরকার ছিল এক জায়গায় পুরো গার্মেন্টস রেঞ্জ ক্যাটাগরি ধরে ব্রাউজ করা, স্পেসিফিকেশন যাচাই করা, আর নির্দিষ্ট প্রোডাক্ট নিয়ে এনকোয়ারি পাঠানো — সাথে কোম্পানির প্রোফাইল, সার্টিফিকেশন ও ট্র্যাক রেকর্ড।"
+      },
+      approach: {
+        en: "We rebuilt the site in WordPress with Elementor so the Glassy team can update products and pages themselves, organised 38 products into 9 categories with search and filters, added a product enquiry flow with live chat, and published the full company profile — export figures, certifications and the managing director's message.",
+        bn: "আমরা সাইটটি ওয়ার্ডপ্রেস + Elementor-এ নতুন করে বানিয়েছি, যাতে গ্লাসি টিম নিজেই প্রোডাক্ট ও পেজ আপডেট করতে পারে। ৩৮টি প্রোডাক্ট ৯টি ক্যাটাগরিতে সাজানো হয়েছে, সার্চ ও ফিল্টারসহ; প্রোডাক্ট এনকোয়ারি ফ্লো আর লাইভ চ্যাট যোগ করা হয়েছে; আর প্রকাশ করা হয়েছে পুরো কোম্পানি প্রোফাইল — রপ্তানির পরিসংখ্যান, সার্টিফিকেশন ও ব্যবস্থাপনা পরিচালকের বার্তা।"
+      },
+      deliverables: {
+        en: ["WordPress catalogue website (Elementor)", "38 products in 9 categories, with search & filters", "Product enquiry flow + live chat", "Company profile with export figures & certifications", "BGBA Membership No. B-00283 (valid to 30 Jun 2027) and BGMEA Reg. No. AM 1586 (valid to 31 Dec 2026)", "Managing director's message & team", "Mobile-first responsive design", "SEO setup"],
+        bn: ["ওয়ার্ডপ্রেস ক্যাটালগ ওয়েবসাইট (Elementor)", "সার্চ ও ফিল্টারসহ ৯ ক্যাটাগরিতে ৩৮টি প্রোডাক্ট", "প্রোডাক্ট এনকোয়ারি ফ্লো + লাইভ চ্যাট", "রপ্তানির পরিসংখ্যান ও সার্টিফিকেশনসহ কোম্পানি প্রোফাইল", "BGBA মেম্বারশিপ নং B-00283 (৩০ জুন ২০২৭ পর্যন্ত বৈধ) ও BGMEA রেজি. নং AM 1586 (৩১ ডিসেম্বর ২০২৬ পর্যন্ত বৈধ)", "ব্যবস্থাপনা পরিচালকের বার্তা ও টিম", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন", "SEO সেটআপ"]
+      },
+      images: {
+        cover: "gi-cover.webp",
+        desktop: ["gi-cover.webp", "gi-full.webp"],
+        mobile: ["gi-mobile.webp"]
+      },
+      liveUrl: "https://glassyinternational.com/",
+      note: {
+        en: "Live project — visit the site.",
+        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
+      }
+    },
+    {
+      slug: "signora-shop",
+      client: "Signora Shop (সিগনোরা)",
+      title: {
+        en: "Premium Bengali Cosmetics E-commerce Frontend",
+        bn: "প্রিমিয়াম বাংলা প্রসাধনী ই-কমার্স ফ্রন্টএন্ড"
+      },
+      industry: { en: "Beauty & Cosmetics — E-commerce", bn: "বিউটি ও কসমেটিকস — ই-কমার্স" },
+      year: "2026",
+      categories: ["ecom", "bilingual"],
+      services: {
+        en: ["Bengali e-commerce storefront", "36-product catalogue with categories & search", "Cart, wishlist & coupons", "Cash-on-delivery checkout", "Order tracking", "Beauty blog"],
+        bn: ["বাংলা ই-কমার্স স্টোরফ্রন্ট", "ক্যাটাগরি ও সার্চসহ ৩৬ প্রোডাক্টের ক্যাটালগ", "কার্ট, উইশলিস্ট ও কুপন", "ক্যাশ অন ডেলিভারি চেকআউট", "অর্ডার ট্র্যাকিং", "বিউটি ব্লগ"]
+      },
+      summary: {
+        en: "A premium Bengali cosmetics shop — 36+ skincare, makeup, hair-care and perfume products with cart, wishlist, coupons and cash on delivery across all 64 districts.",
+        bn: "প্রিমিয়াম বাংলা প্রসাধনী শপ — স্কিনকেয়ার, মেকআপ, চুলের যত্ন ও পারফিউমের ৩৬+ প্রোডাক্ট; কার্ট, উইশলিস্ট, কুপন আর সারা দেশের ৬৪ জেলায় ক্যাশ অন ডেলিভারি।"
+      },
+      challenge: {
+        en: "Bangladeshi beauty shoppers buy on trust and convenience: they want to browse by skin concern, see honest prices with discounts, and pay cash on delivery — all in Bangla, on a phone.",
+        bn: "বাংলাদেশি বিউটি ক্রেতা কেনেন আস্থা ও সুবিধায়: স্কিন কনসার্ন ধরে ব্রাউজ করতে চান, ছাড়সহ সৎ দাম দেখতে চান, আর ক্যাশ অন ডেলিভারিতে পরিশোধ করতে চান — সবই বাংলায়, ফোনে।"
+      },
+      approach: {
+        en: "We built a Bangla-first storefront around the catalogue — categories by skin concern and product type, search in the header, bestsellers and offers up front — with a full cart, wishlist, coupons (SIGNORA10, WELCOME50, RUPMAYA20) and a cash-on-delivery checkout, plus order tracking and a beauty-tips blog.",
+        bn: "বাংলা-ফার্স্ট স্টোরফ্রন্ট সাজিয়েছি ক্যাটালগকে কেন্দ্র করে — স্কিন কনসার্ন ও প্রোডাক্ট টাইপ ধরে ক্যাটাগরি, হেডারে সার্চ, সামনে বেস্টসেলার ও অফার — সাথে পূর্ণ কার্ট, উইশলিস্ট, কুপন (SIGNORA10, WELCOME50, RUPMAYA20), ক্যাশ অন ডেলিভারি চেকআউট, অর্ডার ট্র্যাকিং আর বিউটি-টিপস ব্লগ।"
+      },
+      deliverables: {
+        en: ["Bengali e-commerce frontend (36+ products)", "Category catalogue with search", "Cart, wishlist & coupon codes", "Cash-on-delivery checkout", "Order tracking flow", "Delivery: Dhaka ৳60, outside Dhaka ৳120, free over ৳2000", "Beauty tips blog", "Mobile-first responsive design"],
+        bn: ["বাংলা ই-কমার্স ফ্রন্টএন্ড (৩৬+ প্রোডাক্ট)", "সার্চসহ ক্যাটাগরি ক্যাটালগ", "কার্ট, উইশলিস্ট ও কুপন কোড", "ক্যাশ অন ডেলিভারি চেকআউট", "অর্ডার ট্র্যাকিং ফ্লো", "ডেলিভারি: ঢাকা ৳৬০, ঢাকার বাইরে ৳১২০, ৳২০০০+ ফ্রি", "বিউটি টিপস ব্লগ", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
+      },
+      images: {
+        cover: "sg-cover.webp",
+        desktop: ["sg-cover.webp"],
+        mobile: ["sg-mobile.webp"]
+      },
+      liveUrl: "https://mdhemalakanda.github.io/signora-shop/",
+      note: {
+        en: "Live preview — frontend demo; no real orders or payments are processed.",
+        bn: "লাইভ প্রিভিউ — ফ্রন্টএন্ড ডেমো; আসল অর্ডার বা পেমেন্ট হয় না।"
+      }
+    },
+    {
+      slug: "khanafa-restaurant",
+      client: "Khanafa",
+      title: {
+        en: "Fast-Food Restaurant Website — Mirpur-1, Dhaka",
+        bn: "ফাস্ট-ফুড রেস্টুরেন্ট ওয়েবসাইট — মিরপুর-১, ঢাকা"
+      },
+      industry: { en: "Restaurant — Fast Food", bn: "রেস্টুরেন্ট — ফাস্ট ফুড" },
+      year: "2026",
+      categories: ["business-website"],
+      services: {
+        en: ["Restaurant website", "55-dish menu in 14 categories", "Foodpanda ordering", "Google reviews showcase", "Gallery", "Contact & directions"],
+        bn: ["রেস্টুরেন্ট ওয়েবসাইট", "১৪ ক্যাটাগরিতে ৫৫টি খাবারের মেনু", "Foodpanda অর্ডার", "গুগল রিভিউ শোকেস", "গ্যালারি", "যোগাযোগ ও দিকনির্দেশনা"]
+      },
+      summary: {
+        en: "A fast-food restaurant site for Khanafa in Mirpur-1 — momos, smash burgers, shawarma, ramen and signature platters, with a 55-dish menu, Foodpanda ordering and a 5.0 Google rating from 23 reviews.",
+        bn: "মিরপুর-১-এর খানাফার ফাস্ট-ফুড রেস্টুরেন্ট সাইট — মোমো, স্ম্যাশ বার্গার, শর্মা, রামেন ও সিগনেচার প্ল্যাটার; ৫৫টি খাবারের মেনু, Foodpanda অর্ডার আর ২৩টি রিভিউতে গুগলে ৫.০ রেটিং।"
+      },
+      challenge: {
+        en: "A small, popular kitchen on Mazar Road needed a site that works like its best regulars talk: what's on the menu, what it costs, when it's open, and how to order — in minutes, on a phone, between classes or before Friday dinner.",
+        bn: "মাজার রোডের ছোট, জনপ্রিয় কিচেনটির দরকার ছিল এমন সাইট যা তার সেরা নিয়মিত কাস্টমারদের কথার মতো কাজ করে: মেনুতে কী আছে, দাম কত, কখন খোলা, কীভাবে অর্ডার করবেন — মিনিটেই, ফোনে, ক্লাসের ফাঁকে বা শুক্রবারের ডিনারের আগে।"
+      },
+      approach: {
+        en: "We put the food first — the signature line, the full 55-dish menu across 14 categories, prices per person (৳200–400) and opening hours up front — with Foodpanda ordering, the 15% Foodpanda offer, real Google reviews and directions to 2nd Colony, Mazar Road.",
+        bn: "খাবারকে রাখা হয়েছে সবার আগে — সিগনেচার লাইন, ১৪ ক্যাটাগরিতে ৫৫টি খাবারের পূর্ণ মেনু, জনপ্রতি দাম (৳২০০–৪০০) ও খোলার সময় সামনেই — সাথে Foodpanda অর্ডার, Foodpanda-এ ১৫% ছাড়, আসল গুগল রিভিউ আর ২য় কলোনি, মাজার রোডের দিকনির্দেশনা।"
+      },
+      deliverables: {
+        en: ["Restaurant website (static build)", "55-dish menu in 14 categories", "Signature dishes & platters section", "Foodpanda ordering + 15% offer", "Google reviews showcase (5.0, 23 reviews)", "Photo gallery", "Opening hours & directions", "Mobile-first responsive design"],
+        bn: ["রেস্টুরেন্ট ওয়েবসাইট (স্ট্যাটিক বিল্ড)", "১৪ ক্যাটাগরিতে ৫৫টি খাবারের মেনু", "সিগনেচার ডিশ ও প্ল্যাটার সেকশন", "Foodpanda অর্ডার + ১৫% অফার", "গুগল রিভিউ শোকেস (৫.০, ২৩টি রিভিউ)", "ছবির গ্যালারি", "খোলার সময় ও দিকনির্দেশনা", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
+      },
+      images: {
+        cover: "kh-cover.webp",
+        desktop: ["kh-cover.webp"],
+        mobile: ["kh-mobile.webp"]
+      },
+      liveUrl: "https://mdhemalakanda.github.io/khanafa-restaurant/",
+      note: {
+        en: "Live preview — demo only; orders are not processed on this site.",
+        bn: "লাইভ প্রিভিউ — শুধু ডেমো; এই সাইটে অর্ডার নেওয়া হয় না।"
+      }
+    },
+    {
+      slug: "whitemind-education",
+      client: "Whitemind Education — Md. A. Latif",
+      title: {
+        en: "A Level Mathematics Site — CAIE 9709 Pure Mathematics 3",
+        bn: "এ লেভেল ম্যাথমেটিকস সাইট — CAIE 9709 পিওর ম্যাথমেটিকস ৩"
+      },
+      industry: { en: "Education — A Level Mathematics", bn: "শিক্ষা — এ লেভেল ম্যাথমেটিকস" },
+      year: "2026",
+      categories: ["education", "business-website"],
+      services: {
+        en: ["Education website", "13-lecture P3 video library in 4 playlists", "Syllabus walkthrough", "IGCSE & A Level coaching pages", "Facebook reels & YouTube links"],
+        bn: ["এডুকেশন ওয়েবসাইট", "৪টি প্লেলিস্টে ১৩টি P3 লেকচারের ভিডিও লাইব্রেরি", "সিলেবাস ওয়াকথ্রু", "IGCSE ও এ লেভেল কোচিং পেজ", "Facebook রিলস ও YouTube লিংক"]
+      },
+      summary: {
+        en: "A personal teaching site for Md. Abdul Latif, A Level Mathematics teacher (CAIE 9709) — a recorded Pure Mathematics 3 lecture library, syllabus walkthrough and Cambridge-path coaching, with classes at Study Hub, Uttara.",
+        bn: "এ লেভেল ম্যাথমেটিকস শিক্ষক (CAIE 9709) মো. আব্দুল লতিফের ব্যক্তিগত টিচিং সাইট — রেকর্ড করা পিওর ম্যাথমেটিকস ৩ লেকচার লাইব্রেরি, সিলেবাস ওয়াকথ্রু ও কেমব্রিজ-পথ কোচিং; ক্লাস উত্তরা স্টাডি হাবে।"
+      },
+      challenge: {
+        en: "A Level students searching for Pure Mathematics 3 help need one calm place: the syllabus explained, every topic in order, and a way to join the coaching — not scattered videos and flyers.",
+        bn: "পিওর ম্যাথমেটিকস ৩-এ সাহায্য খুঁজতে থাকা এ লেভেল শিক্ষার্থীদের দরকার এক শান্ত ঠিকানা: সিলেবাস বোঝানো, প্রতিটি টপিক ধারাবাহিকভাবে, আর কোচিংয়ে যোগ দেওয়ার উপায় — ছড়িয়ে থাকা ভিডিও আর ফ্লায়ার নয়।"
+      },
+      approach: {
+        en: "We built the site around the P3 lecture library — 13 lectures in 4 playlists covering algebra, logarithms and exponentials, trigonometry and differentiation — starting from the 3-minute syllabus overview, with the wider 9709 components and IGCSE (0580 & 0606) coaching, Study Hub schedules and links to the official YouTube channel and Facebook page.",
+        bn: "সাইট সাজিয়েছি P3 লেকচার লাইব্রেরিকে কেন্দ্র করে — বীজগণিত, লগারিদম ও এক্সপোনেনশিয়াল, ত্রিকোণমিতি ও ডিফারেন্সিয়েশন নিয়ে ৪টি প্লেলিস্টে ১৩টি লেকচার — শুরু ৩ মিনিটের সিলেবাস ওয়াকথ্রু থেকে; সাথে 9709-এর বাকি কম্পোনেন্ট ও IGCSE (0580 ও 0606) কোচিং, স্টাডি হাবের সময়সূচি, আর অফিসিয়াল YouTube চ্যানেল ও Facebook পেজের লিংক।"
+      },
+      deliverables: {
+        en: ["Education website (static build)", "13 P3 lectures in 4 playlists", "Syllabus overview walkthrough", "IGCSE & A Level coaching pages", "Study Hub, Uttara class schedule", "YouTube & Facebook links", "Mobile-first responsive design"],
+        bn: ["এডুকেশন ওয়েবসাইট (স্ট্যাটিক বিল্ড)", "৪টি প্লেলিস্টে ১৩টি P3 লেকচার", "সিলেবাস ওভারভিউ ওয়াকথ্রু", "IGCSE ও এ লেভেল কোচিং পেজ", "উত্তরা স্টাডি হাবের ক্লাস সময়সূচি", "YouTube ও Facebook লিংক", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
+      },
+      images: {
+        cover: "wm-cover.webp",
+        desktop: ["wm-cover.webp"],
+        mobile: ["wm-mobile.webp"]
+      },
+      liveUrl: "https://mdhemalakanda.github.io/whitemind-education/",
+      note: {
+        en: "Live project — visit the site.",
+        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
+      }
+    },
+    {
+      slug: "hddl-website",
+      client: "Hyperion Design & Development Ltd. (HDDL)",
+      title: {
+        en: "Premium Apartments Website for a Dhaka Developer",
+        bn: "ঢাকার ডেভেলপারের প্রিমিয়াম অ্যাপার্টমেন্ট ওয়েবসাইট"
+      },
+      industry: { en: "Real Estate — Residential Development", bn: "রিয়েল এস্টেট — আবাসিক উন্নয়ন" },
+      year: "2026",
+      categories: ["business-website", "corporate"],
+      services: {
+        en: ["Real-estate website", "Apartment search (location, bedrooms, size, status)", "Project pages with photos", "Gallery & floor plans", "Enquiry via call & WhatsApp"],
+        bn: ["রিয়েল এস্টেট ওয়েবসাইট", "অ্যাপার্টমেন্ট সার্চ (লোকেশন, বেডরুম, সাইজ, স্ট্যাটাস)", "ছবিসহ প্রজেক্ট পেজ", "গ্যালারি ও ফ্লোর প্ল্যান", "কল ও WhatsApp-এ এনকোয়ারি"]
+      },
+      summary: {
+        en: "A website for Hyperion Design & Development Ltd., a REHAB-member developer established in 2000 — 102 buildings completed and 21 projects ongoing, with searchable apartments in Pallabi and Banasree, Dhaka.",
+        bn: "২০০০ সালে প্রতিষ্ঠিত REHAB সদস্য ডেভেলপার হাইপেরিয়ন ডিজাইন অ্যান্ড ডেভেলপমেন্ট লি.-এর ওয়েবসাইট — ১০২টি ভবন সম্পন্ন, ২১টি প্রজেক্ট চলমান; ঢাকার পল্লবী ও বনশ্রীতে খোঁজা যায় এমন অ্যাপার্টমেন্টসহ।"
+      },
+      challenge: {
+        en: "Apartment buyers in Dhaka compare location, size and completion status before they ever call. Hyperion needed its track record — 102 buildings handed over — and its current listings searchable in one place, with each project shown on its own page.",
+        bn: "ঢাকার অ্যাপার্টমেন্ট ক্রেতা ফোন করার আগেই লোকেশন, সাইজ ও সমাপ্তির অবস্থা তুলনা করেন। হাইপেরিয়নের দরকার ছিল ট্র্যাক রেকর্ড — হস্তান্তর করা ১০২টি ভবন — আর চলমান লিস্টিং এক জায়গায় খোঁজা যায় এমন, প্রতিটি প্রজেক্ট নিজস্ব পেজে।"
+      },
+      approach: {
+        en: "We built the site around search — keyword, location, bedrooms, status and size — with featured apartments, individual project pages (including Hyperion Chayapallab, Hyperion Pride, Park View Building-3 and Mozibur Tower), a gallery with floor plans, and direct call/WhatsApp enquiry on every listing.",
+        bn: "সাইট সাজিয়েছি সার্চকে কেন্দ্র করে — কীওয়ার্ড, লোকেশন, বেডরুম, স্ট্যাটাস ও সাইজ — সাথে ফিচার্ড অ্যাপার্টমেন্ট, প্রতিটি প্রজেক্টের আলাদা পেজ (হাইপেরিয়ন ছায়াপল্লব, হাইপেরিয়ন প্রাইড, পার্ক ভিউ বিল্ডিং-৩ ও মজিবর টাওয়ারসহ), ফ্লোর প্ল্যানসহ গ্যালারি, আর প্রতিটি লিস্টিংয়ে সরাসরি কল/WhatsApp এনকোয়ারি।"
+      },
+      deliverables: {
+        en: ["Real-estate website (static build)", "Apartment search with filters", "Featured apartments section", "Project pages with photos", "Gallery & floor plans", "Call & WhatsApp enquiry", "Mobile-first responsive design"],
+        bn: ["রিয়েল এস্টেট ওয়েবসাইট (স্ট্যাটিক বিল্ড)", "ফিল্টারসহ অ্যাপার্টমেন্ট সার্চ", "ফিচার্ড অ্যাপার্টমেন্ট সেকশন", "ছবিসহ প্রজেক্ট পেজ", "গ্যালারি ও ফ্লোর প্ল্যান", "কল ও WhatsApp এনকোয়ারি", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
+      },
+      images: {
+        cover: "hd-cover.webp",
+        desktop: ["hd-cover.webp"],
+        mobile: ["hd-mobile.webp"]
+      },
+      liveUrl: "https://mdhemalakanda.github.io/hddl-website/",
+      note: {
+        en: "Live project — visit the site.",
+        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
+      }
+    },
+    {
+      slug: "boi-bazar-uttara",
+      client: "Boi Bazar Uttara (উত্তরা বিডি বই বাজার)",
+      title: {
+        en: "New & Used Books Marketplace — Uttara",
+        bn: "নতুন ও পুরাতন বইয়ের মার্কেটপ্লেস — উত্তরা"
+      },
+      industry: { en: "Books — Online Bookshop", bn: "বই — অনলাইন বইয়ের দোকান" },
+      year: "2026",
+      categories: ["ecom", "bilingual"],
+      services: {
+        en: ["Bengali book marketplace", "Category catalogue with book counts", "Multi-seller storefronts", "Search, cart & wishlist", "Discount campaigns", "Order, delivery & returns FAQ"],
+        bn: ["বাংলা বইয়ের মার্কেটপ্লেস", "বইয়ের সংখ্যাসহ ক্যাটাগরি ক্যাটালগ", "মাল্টি-সেলার স্টোরফ্রন্ট", "সার্চ, কার্ট ও উইশলিস্ট", "ছাড়ের ক্যাম্পেইন", "অর্ডার, ডেলিভারি ও রিটার্ন FAQ"]
+      },
+      summary: {
+        en: "A Bengali online bookshop for new and used books in Uttara — fiction, non-fiction, academic, children's, self-help and comics from multiple sellers, with a Big Sale at 50% off.",
+        bn: "উত্তরায় নতুন ও পুরাতন বইয়ের বাংলা অনলাইন বইয়ের দোকান — কথাসাহিত্য, নন-ফিকশন, অ্যাকাডেমিক, শিশুতোষ, আত্ম-উন্নয়ন ও কমিকস, একাধিক বিক্রেতার কাছ থেকে; বিগ সেলে ৫০% ছাড়।"
+      },
+      challenge: {
+        en: "Book lovers in Uttara want new releases and rare old books in one place, at affordable prices — and a way to tell a trusted seller from a random listing.",
+        bn: "উত্তরার বইপ্রেমীরা চান নতুন বই আর দুর্লভ পুরাতন বই এক জায়গায়, সাশ্রয়ী দামে — আর বিশ্বস্ত বিক্রেতা চেনার উপায়।"
+      },
+      approach: {
+        en: "We organised the shop by reader: fiction (21 books), non-fiction (24), academic (20), children's (32), self-help (12) and comics (28), with named sellers — Novel Nest, Book Boulevard and Chapter Corner — plus search, cart, wishlist, 50% Big Sale and 25% clearance offers, and clear order, delivery and returns answers.",
+        bn: "দোকান সাজিয়েছি পাঠক ধরে: কথাসাহিত্য (২১টি বই), নন-ফিকশন (২৪), অ্যাকাডেমিক (২০), শিশুতোষ (৩২), আত্ম-উন্নয়ন (১২) ও কমিকস (২৮); সাথে নামকরা বিক্রেতা — নভেল নেস্ট, বুক বুলেভার্ড ও চ্যাপ্টার কর্নার — আর সার্চ, কার্ট, উইশলিস্ট, ৫০% বিগ সেল ও ২৫% ক্লিয়ারেন্স অফার, সাথে অর্ডার, ডেলিভারি ও রিটার্নের স্পষ্ট উত্তর।"
+      },
+      deliverables: {
+        en: ["Bengali book marketplace (static build)", "6 categories with book counts", "Multi-seller storefronts", "Search, cart & wishlist", "Big Sale (50% off) & clearance (25% off)", "Order, delivery & returns FAQ", "Mobile-first responsive design"],
+        bn: ["বাংলা বইয়ের মার্কেটপ্লেস (স্ট্যাটিক বিল্ড)", "বইয়ের সংখ্যাসহ ৬টি ক্যাটাগরি", "মাল্টি-সেলার স্টোরফ্রন্ট", "সার্চ, কার্ট ও উইশলিস্ট", "বিগ সেল (৫০% ছাড়) ও ক্লিয়ারেন্স (২৫% ছাড়)", "অর্ডার, ডেলিভারি ও রিটার্ন FAQ", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
+      },
+      images: {
+        cover: "bb-cover.webp",
+        desktop: ["bb-cover.webp"],
+        mobile: ["bb-mobile.webp"]
+      },
+      liveUrl: "https://mdhemalakanda.github.io/boi-bazar-uttara/",
+      note: {
+        en: "Live project — visit the site.",
+        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
+      }
+    },
+    {
+      slug: "ehat-bazar-bd",
+      client: "eHat Bazar BD",
+      title: {
+        en: "Online E-commerce Platform — Baby Care, Home & Fashion",
+        bn: "অনলাইন ই-কমার্স প্ল্যাটফর্ম — বেবি কেয়ার, হোম ও ফ্যাশন"
+      },
+      industry: { en: "E-commerce — General Store", bn: "ই-কমার্স — জেনারেল স্টোর" },
+      year: "2026",
+      categories: ["ecom"],
+      services: {
+        en: ["E-commerce storefront", "Category catalogue", "New arrivals with discounts", "Product pages with pricing", "Order via call & WhatsApp"],
+        bn: ["ই-কমার্স স্টোরফ্রন্ট", "ক্যাটাগরি ক্যাটালগ", "ছাড়সহ নতুন আগমন", "দামসহ প্রোডাক্ট পেজ", "কল ও WhatsApp-এ অর্ডার"]
+      },
+      summary: {
+        en: "An online e-commerce platform from Chawk Bazar, Dhaka — baby dolna and bouncers, home appliances, fashion and health & beauty, with discounted new arrivals and direct ordering.",
+        bn: "ঢাকার চকবাজারের অনলাইন ই-কমার্স প্ল্যাটফর্ম — বেবি দোলনা ও বাউন্সার, হোম অ্যাপ্লায়েন্স, ফ্যাশন ও হেলথ-বিউটি; ছাড়সহ নতুন আগমন আর সরাসরি অর্ডার।"
+      },
+      challenge: {
+        en: "A general store with a wide, fast-changing range — from baby dolna to grinders — needed one shop window where every product shows its real price, its discount and how to order, without a complicated checkout.",
+        bn: "বেবি দোলনা থেকে গ্রাইন্ডার পর্যন্ত বিস্তৃত, দ্রুত বদলানো রেঞ্জের জেনারেল স্টোরটির দরকার ছিল একটাই শপ উইন্ডো — যেখানে প্রতিটি প্রোডাক্টের আসল দাম, ছাড় আর অর্ডারের উপায় দেখা যায়, জটিল চেকআউট ছাড়াই।"
+      },
+      approach: {
+        en: "We kept the shop simple and visual: categories up front (Women's Fashion, Home Appliance, Health and Beauty, baby care), new arrivals with strikethrough pricing — baby bouncer ৳1100 (was ৳1500), smart dolna from ৳1950, Silver Crest grinder ৳1080 (was ৳2700) — and ordering by phone or WhatsApp.",
+        bn: "শপটি রাখা হয়েছে সহজ ও ভিজ্যুয়াল: সামনে ক্যাটাগরি (উইমেন্স ফ্যাশন, হোম অ্যাপ্লায়েন্স, হেলথ অ্যান্ড বিউটি, বেবি কেয়ার), ছাড়ের দামসহ নতুন আগমন — বেবি বাউন্সার ৳১১০০ (ছিল ৳১৫০০), স্মার্ট দোলনা ৳১৯৫০ থেকে, সিলভার ক্রেস্ট গ্রাইন্ডার ৳১০৮০ (ছিল ৳২৭০০) — আর ফোন বা WhatsApp-এ অর্ডার।"
+      },
+      deliverables: {
+        en: ["E-commerce storefront", "Category catalogue (fashion, home, beauty, baby)", "New arrivals with discount pricing", "Product pages", "Phone & WhatsApp ordering", "Mobile-first responsive design"],
+        bn: ["ই-কমার্স স্টোরফ্রন্ট", "ক্যাটাগরি ক্যাটালগ (ফ্যাশন, হোম, বিউটি, বেবি)", "ছাড়ের দামসহ নতুন আগমন", "প্রোডাক্ট পেজ", "ফোন ও WhatsApp অর্ডার", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
+      },
+      images: {
+        cover: "eb-cover.webp",
+        desktop: ["eb-cover.webp"],
+        mobile: ["eb-mobile.webp"]
+      },
+      liveUrl: "https://mdhemalakanda.github.io/ehatbazarbd/",
+      note: {
+        en: "Live project — visit the site.",
+        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
+      }
+    },
+    {
+      slug: "akta-live-insights",
+      client: "Akta Live Insights",
+      title: {
+        en: "Shopify App Site — Live Product Activity Insights",
+        bn: "Shopify অ্যাপ সাইট — লাইভ প্রোডাক্ট অ্যাক্টিভিটি ইনসাইট"
+      },
+      industry: { en: "SaaS — Shopify App", bn: "SaaS — Shopify অ্যাপ" },
+      year: "2026",
+      categories: ["business-website"],
+      services: {
+        en: ["SaaS marketing site", "Features & how-it-works", "Installation guide", "Privacy & FAQ", "Documentation"],
+        bn: ["SaaS মার্কেটিং সাইট", "ফিচার ও কীভাবে-কাজ-করে", "ইনস্টলেশন গাইড", "প্রাইভেসি ও FAQ", "ডকুমেন্টেশন"]
+      },
+      summary: {
+        en: "The marketing site for Akta Live Insights, a Shopify app that turns live product views, cart additions and orders into honest, decision-ready numbers — real counts only, anonymous by design, live on store BRo2017.",
+        bn: "Akta Live Insights-এর মার্কেটিং সাইট — Shopify অ্যাপ যা লাইভ প্রোডাক্ট ভিউ, কার্ট সংযোজন ও অর্ডারকে সৎ, সিদ্ধান্ত-নেওয়ার মতো সংখ্যায় বদলায় — শুধু আসল গণনা, ডিজাইনেই অ্যানোনিমাস; BRo2017 স্টোরে লাইভ।"
+      },
+      challenge: {
+        en: "Shopify merchants want to know what shoppers are doing right now — but most live counters invent numbers. Akta needed a site that explains honest counting: real sessions with a live heartbeat, every metric time-stamped, nothing recorded without consent.",
+        bn: "Shopify মার্চেন্টরা জানতে চান ক্রেতারা এখনই কী করছেন — কিন্তু বেশিরভাগ লাইভ কাউন্টার সংখ্যা বানায়। Akta-র দরকার ছিল এমন সাইট যা সৎ গণনা বোঝায়: লাইভ হার্টবিটসহ আসল সেশন, প্রতিটি মেট্রিকে সময়ের ছাপ, সম্মতি ছাড়া কিছুই রেকর্ড নয়।"
+      },
+      approach: {
+        en: "We built a focused SaaS site — live counter, features, how it works, privacy, FAQ and docs — that leads with the honesty promise: real counts, never inflated; no shopper names, emails, addresses or IPs, ever; tracking gated by Shopify's Customer Privacy API; set up in about five minutes.",
+        bn: "আমরা বানিয়েছি ফোকাসড SaaS সাইট — লাইভ কাউন্টার, ফিচার, কীভাবে কাজ করে, প্রাইভেসি, FAQ ও ডকস — যা সততার প্রতিশ্রুতি দিয়ে শুরু করে: আসল গণনা, কখনো বাড়িয়ে নয়; ক্রেতার নাম, ইমেইল, ঠিকানা বা IP কখনোই নয়; ট্র্যাকিং Shopify-এর Customer Privacy API দিয়ে নিয়ন্ত্রিত; সেটআপ প্রায় পাঁচ মিনিটে।"
+      },
+      deliverables: {
+        en: ["SaaS marketing site", "Live counter & features sections", "How-it-works & installation guide", "Privacy-first messaging (anonymous, consent-gated)", "FAQ & documentation", "Mobile-first responsive design"],
+        bn: ["SaaS মার্কেটিং সাইট", "লাইভ কাউন্টার ও ফিচার সেকশন", "কীভাবে-কাজ-করে ও ইনস্টলেশন গাইড", "প্রাইভেসি-ফার্স্ট বার্তা (অ্যানোনিমাস, সম্মতি-নিয়ন্ত্রিত)", "FAQ ও ডকুমেন্টেশন", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
+      },
+      images: {
+        cover: "ak-cover.webp",
+        desktop: ["ak-cover.webp"],
+        mobile: ["ak-mobile.webp"]
+      },
+      liveUrl: "https://product-customer-view-live.fly.dev",
+      note: {
+        en: "Live app — Published/Live on Shopify (store BRo2017); visit the site.",
+        bn: "লাইভ অ্যাপ — Shopify-এ Published/Live (স্টোর BRo2017); সাইটটি ভিজিট করুন।"
+      }
     }
+
   ],
 
   /* Homepage featured order (project slugs; first = strongest). Up to 4 shown. */

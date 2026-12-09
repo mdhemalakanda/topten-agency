@@ -127,10 +127,13 @@ function checkSite() {
   // lightbox script must actually be loaded on the case-study page
   const cs = htmls.includes('case-study.html') ? fs.readFileSync(path.join(root, 'case-study.html'), 'utf8') : '';
   if (cs && !cs.includes('jquery.magnific-popup.min.js')) fail('case-study.html: magnific-popup JS not loaded (lightbox dead)');
-  // placeholder marker contract: contact placeholders must be findable via REPLACE-
+  // contact contract: real contact details must be present — no placeholders.
+  // (Before launch the placeholders were required to carry REPLACE-CONTACT markers;
+  // now that real details are live, the check below enforces the real values instead.)
   const sc = fs.readFileSync(path.join(root, 'assets/js/site-content.js'), 'utf8');
-  if (!/REPLACE-CONTACT/.test(sc)) fail('site-content.js: contact placeholders missing REPLACE-CONTACT markers');
-  if (/8801000000000/.test(sc) && !/REPLACE-CONTACT-WHATSAPP/.test(sc)) fail('site-content.js: whatsapp placeholder not marked REPLACE-CONTACT-WHATSAPP');
+  if (/8801000000000|hello@topten\.example|1XX-XXXXXXX/.test(sc)) fail('site-content.js: contact placeholder still present');
+  if (!/whatsapp: "880\d{10}"/.test(sc)) fail('site-content.js: whatsapp is not a real digits-only international number');
+  if (!/email: "[^"]+@[^"]+\.[^"]+"/.test(sc) || /email: "[^"]*\.example"/.test(sc)) fail('site-content.js: email is not a real address');
   // sitemap must not list ?p= query URLs (canonical is the bare template URL)
   const sm = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
   if (sm.includes('?p=')) fail('sitemap.xml: lists ?p= URLs that the canonical collapses');
