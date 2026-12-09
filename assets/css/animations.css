@@ -56,6 +56,8 @@ html:not(.no-js) .hero h1.display-1 {
     animation: none !important;
     transition: none !important;
   }
+  /* Standout CTA shine sweep stops under reduced motion (gradient stays). */
+  .text-link--shine::after { animation: none !important; }
   .marquee-track { animation: none !important; }
   .scroll-cue::after { animation: none; }
   .hero-video { display: none; } /* poster (CSS background) shows instead */

@@ -192,6 +192,53 @@ p { max-width: 62ch; }
 .text-link .btn-icon { width: 1em; height: 1em; transition: transform var(--dur-1) var(--ease-out); }
 .text-link:hover .btn-icon { transform: translateX(4px); }
 
+/* ── Pill link-buttons: the card + section CTA language ───────────
+   .text-link stays the quiet inline link. .text-link--pill is the
+   filled flame pill for actions that must read as buttons — case-study
+   links on cards, section CTAs, case-study nav. One line, never wraps,
+   44px touch target, visible focus ring. No letter-spacing: Bangla safe. */
+.text-link--pill {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.55em;
+  min-height: 44px; padding: 0.68em 1.35em;
+  background: var(--clr-primary); color: #fff;
+  border-radius: 999px; box-shadow: var(--shadow-1);
+  font-family: var(--font-display); font-weight: 700; font-size: var(--fs-small);
+  white-space: nowrap; text-decoration: none; line-height: 1.2;
+  transition: background var(--dur-1) var(--ease-out), transform var(--dur-1) var(--ease-out),
+    box-shadow var(--dur-1) var(--ease-out);
+}
+.text-link--pill .btn-icon { width: 1.05em; height: 1.05em; flex: none; transition: transform var(--dur-1) var(--ease-out); }
+.text-link--pill:hover { background: var(--clr-primary-deep); color: #fff; transform: translateY(-2px); box-shadow: var(--shadow-2); }
+.text-link--pill:hover .btn-icon { transform: translateX(4px); }
+.text-link--pill:active { transform: scale(0.98); }
+.text-link--pill:focus-visible { outline: 3px solid var(--clr-ink); outline-offset: 2px; }
+
+/* ── Standout CTA: flame gradient + slow shine sweep ─────────────
+   For the Featured Work "সব কাজ দেখুন" — the primary action of its
+   section. The shine band sweeps across, then rests; hover lifts the
+   pill and slides the arrow. Reduced-motion disables the sweep
+   (see animations.css). */
+.text-link--shine {
+  background: linear-gradient(115deg, var(--clr-primary-deep) 0%, var(--clr-primary) 45%, #FF6A1F 70%, var(--clr-primary-deep) 100%);
+  background-size: 200% 100%; background-position: 0% 0;
+  position: relative; overflow: hidden; isolation: isolate;
+  transition: background-position var(--dur-2) var(--ease-out), transform var(--dur-1) var(--ease-out),
+    box-shadow var(--dur-1) var(--ease-out);
+}
+.text-link--shine > * { position: relative; z-index: 1; }
+.text-link--shine::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 42%; z-index: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.38), transparent);
+  transform: translateX(-180%) skewX(-18deg);
+  animation: shine-sweep 3.8s ease-in-out infinite;
+  pointer-events: none;
+}
+.text-link--shine:hover { background-position: 100% 0; }
+@keyframes shine-sweep {
+  0% { transform: translateX(-180%) skewX(-18deg); }
+  55%, 100% { transform: translateX(280%) skewX(-18deg); }
+}
+
 /* ── 5. Chrome: progress bar ───────────────────────────────────── */
 .progress-bar {
   position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 120;

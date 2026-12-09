@@ -90,7 +90,7 @@
           return '<li><span class="tick">' + ICONS.tick + "</span>" + esc(x) + "</li>";
         }).join("") + "</ul>" +
         '<p class="svc-row-outcome">' + esc(L(s.outcome)) + "</p>" +
-        '<p><a class="text-link" href="services.html#svc-' + s.id + '">' + esc(tr("svc.viewDetail")) + " " + ICONS.arrow + "</a></p>" +
+        '<p><a class="text-link text-link--pill" href="services.html#svc-' + s.id + '">' + esc(tr("svc.viewDetail")) + " " + ICONS.arrow + "</a></p>" +
         "</div></div></div>";
     }).join("") + "</div>";
     refreshReveals(el);
@@ -111,7 +111,7 @@
           return '<li><span class="tick">' + ICONS.tick + "</span>" + esc(x) + "</li>";
         }).join("") + "</ul>" +
         '<div class="service-outcome"><strong>' + esc(tr("sp.outcome")) + ":</strong> " + esc(L(s.outcome)) + "</div>" +
-        '<p style="margin-top:1.5rem"><a class="text-link" href="contact.html">' + esc(tr("sp.detailCta")) + " " + ICONS.arrow + "</a></p>" +
+        '<p style="margin-top:1.5rem"><a class="text-link text-link--pill" href="contact.html">' + esc(tr("sp.detailCta")) + " " + ICONS.arrow + "</a></p>" +
         "</div></article>";
     }).join("");
     refreshReveals(el);
@@ -181,18 +181,23 @@
     return '<div class="chips">' + p.categories.map(function (c) { return '<span class="chip">' + esc(catLabel(c)) + "</span>"; }).join("") + "</div>";
   }
 
-  /* Compact card used on the work page (3-col grid). */
+  /* Compact card used on the work page (3-col grid).
+   * Card media + title go to the LIVE project site (new tab); only the
+   * "কেস স্টাডি দেখুন" pill opens the case study. No liveUrl → the
+   * card falls back to the case-study page, never a dead link. */
   function workCard(p) {
     var url = "case-study.html?p=" + p.slug;
+    var cardUrl = p.liveUrl || url;
+    var cardAttrs = p.liveUrl ? ' target="_blank" rel="noopener"' : "";
     var hay = [p.client, L(p.title), L(p.industry)].concat(p.categories.map(catLabel)).join(" ").toLowerCase();
     return '<article class="work-card" data-categories="' + p.categories.join(" ") + '" data-search="' + esc(hay) + '" data-reveal>' +
-      '<a class="work-media" href="' + url + '" aria-label="' + esc(L(p.title)) + '">' +
+      '<a class="work-media" href="' + esc(cardUrl) + '"' + cardAttrs + ' aria-label="' + esc(L(p.title)) + '">' +
       coverMedia(p, L(p.title) + " — " + p.client) +
       '<span class="work-arrow" aria-hidden="true">' + ICONS.arrow + "</span></a>" +
       '<div class="work-body"><p class="work-client">' + esc(p.client) + ' · <span class="year">' + esc(p.year) + "</span></p>" +
-      '<h3><a href="' + url + '">' + esc(L(p.title)) + "</a></h3>" +
+      '<h3><a href="' + esc(cardUrl) + '"' + cardAttrs + '>' + esc(L(p.title)) + "</a></h3>" +
       chipsHtml(p) +
-      '<p class="work-link"><a class="text-link" href="' + url + '">' + esc(tr("wf.viewCaseShort")) + " " + ICONS.arrow + "</a></p>" +
+      '<p class="work-link"><a class="text-link text-link--pill" href="' + url + '">' + esc(tr("wf.viewCaseShort")) + " " + ICONS.arrow + "</a></p>" +
       "</div></article>";
   }
 
@@ -208,15 +213,17 @@
     list = list.slice(0, 6);
     el.innerHTML = '<div class="feat-grid">' + list.map(function (p, i) {
       var url = "case-study.html?p=" + p.slug;
+      var cardUrl = p.liveUrl || url;
+      var cardAttrs = p.liveUrl ? ' target="_blank" rel="noopener"' : "";
       var big = i < 2;
       return '<article class="feat-card' + (big ? " feat--large" : " feat--small") + '" data-reveal data-reveal-delay="' + (i % 2) * 90 + '">' +
-        '<a class="feat-media" href="' + url + '" aria-label="' + esc(L(p.title)) + '">' +
+        '<a class="feat-media" href="' + esc(cardUrl) + '"' + cardAttrs + ' aria-label="' + esc(L(p.title)) + '">' +
         coverMedia(p, L(p.title) + " — " + p.client) +
         '<span class="feat-arrow" aria-hidden="true">' + ICONS.arrow + "</span></a>" +
         '<div class="feat-body"><p class="feat-client">' + esc(p.client) + ' · <span class="year">' + esc(p.year) + "</span></p>" +
-        '<h3><a href="' + url + '">' + esc(L(p.title)) + "</a></h3>" +
+        '<h3><a href="' + esc(cardUrl) + '"' + cardAttrs + '>' + esc(L(p.title)) + "</a></h3>" +
         chipsHtml(p) +
-        '<p class="feat-link"><a class="text-link" href="' + url + '">' + esc(tr("wf.viewCaseShort")) + " " + ICONS.arrow + "</a></p>" +
+        '<p class="feat-link"><a class="text-link text-link--pill" href="' + url + '">' + esc(tr("wf.viewCaseShort")) + " " + ICONS.arrow + "</a></p>" +
         "</div></article>";
     }).join("") + "</div>";
     window.TOPTENReveal && refreshReveals(el);
@@ -356,7 +363,7 @@
     if (prev) {
       nav += '<a class="case-nav-link case-nav--prev" href="case-study.html?p=' + prev.slug + '"><span class="case-nav-dir">' + esc(tr("cp.prev")) + '</span><span class="case-nav-name">' + esc(prev.client) + "</span></a>";
     } else { nav += '<span></span>'; }
-    nav += '<a class="text-link case-nav-all" href="work.html">' + esc(tr("cp.back")) + " " + ICONS.arrow + "</a>";
+    nav += '<a class="text-link text-link--pill case-nav-all" href="work.html">' + esc(tr("cp.back")) + " " + ICONS.arrow + "</a>";
     if (next) {
       nav += '<a class="case-nav-link case-nav--next" href="case-study.html?p=' + next.slug + '"><span class="case-nav-dir">' + esc(tr("cp.next")) + '</span><span class="case-nav-name">' + esc(next.client) + "</span></a>";
     } else { nav += '<span></span>'; }
@@ -424,7 +431,9 @@
   function renderAll() {
     Object.keys(RENDERERS).forEach(function (name) {
       document.querySelectorAll('[data-render="' + name + '"]').forEach(function (el) {
-        RENDERERS[name](el);
+        /* One failing renderer must never blank the rest of the page. */
+        try { RENDERERS[name](el); }
+        catch (e) { if (window.console && console.error) console.error("[TOPTEN] render failed: " + name, e); }
       });
     });
   }
