@@ -401,7 +401,7 @@ html[lang="bn"] .hero .lead { max-width: 46ch; }
 .page-hero .display-1 { color: var(--clr-heading-dark); max-width: 22ch; }
 .page-hero .lead { color: var(--clr-body-dark); max-width: 54ch; margin-top: 1.2rem; }
 
- (editorial list + detail rows) ────────────────── */
+/* ── 7b. Services (editorial list + detail rows) ────────────────── */
 .service-detail { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.8rem, 4vw, 4rem); padding-block: clamp(2.6rem, 5vw, 4rem); border-top: 1px solid var(--clr-border); }
 .service-detail:first-of-type { border-top: 0; padding-top: 0; }
 .service-detail .sticky { position: sticky; top: calc(var(--header-h) + 1.5rem); align-self: start; }
