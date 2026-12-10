@@ -33,11 +33,11 @@ function checkContent() {
   if (!Array.isArray(T.projects) || T.projects.length < 2) fail('projects must contain the 2 real builds');
   for (const p of T.projects || []) {
     if (!p.slug) fail('project missing slug');
-    for (const k of ['title', 'industry', 'summary', 'challenge', 'approach', 'deliverables', 'images', 'categories'])
+    for (const k of ['title', 'industry', 'images', 'categories'])
       if (!(k in p)) fail('project ' + (p.slug || '?') + ' missing ' + k);
-    for (const k of ['cover', 'desktop', 'mobile'])
+    for (const k of ['cover'])
       if (!p.images?.[k]?.length) fail('project ' + (p.slug || '?') + ' images.' + k + ' missing');
-    const imgs = [p.images?.cover, ...(p.images?.desktop || []), ...(p.images?.mobile || [])].filter(Boolean);
+    const imgs = [p.images?.cover].filter(Boolean);
     for (const img of imgs) {
       const f = path.join(root, 'assets/images/portfolio', img);
       if (!fs.existsSync(f)) fail('missing portfolio image ' + img);
@@ -124,9 +124,6 @@ function checkSite() {
       if (!/alt="[^"]+"/.test(m[0])) fail(f + ': <img> without alt: ' + m[0].slice(0, 80));
   }
   if (new Set(headers.values()).size > 1) fail('header markup drift across pages');
-  // lightbox script must actually be loaded on the case-study page
-  const cs = htmls.includes('case-study.html') ? fs.readFileSync(path.join(root, 'case-study.html'), 'utf8') : '';
-  if (cs && !cs.includes('jquery.magnific-popup.min.js')) fail('case-study.html: magnific-popup JS not loaded (lightbox dead)');
   // contact contract: real contact details must be present — no placeholders.
   // (Before launch the placeholders were required to carry REPLACE-CONTACT markers;
   // now that real details are live, the check below enforces the real values instead.)

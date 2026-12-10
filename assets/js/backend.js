@@ -107,7 +107,7 @@
       }
     } catch (e) { /* keep built-ins */ }
 
-    /* 5. Projects — full case-study nodes */
+    /* 5. Projects — full project nodes (cards link to liveUrl) */
     try {
       var q = new URLSearchParams({ sort: "order:asc", "pagination[pageSize]": "50" });
       var r = await fetch(base + "/api/projects?" + q.toString(), { cache: "no-store" });

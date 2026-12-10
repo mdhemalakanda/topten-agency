@@ -44,7 +44,6 @@ window.TOPTEN = {
   categories: [
     { id: "business-website", label: { en: "Business Website", bn: "বিজনেস ওয়েবসাইট" } },
     { id: "ecom",             label: { en: "E-commerce Catalogue", bn: "ই-কমার্স ক্যাটালগ" } },
-    { id: "healthcare",       label: { en: "Healthcare", bn: "হেলথকেয়ার" } },
     { id: "bilingual",        label: { en: "Bilingual (BN/EN)", bn: "দ্বিভাষিক (বাংলা/ইংরেজি)" } },
     { id: "wordpress",        label: { en: "WordPress", bn: "ওয়ার্ডপ্রেস" } },
     { id: "education",        label: { en: "Education", bn: "শিক্ষা" } },
@@ -335,32 +334,10 @@ window.TOPTEN = {
         en: ["Design-build services: interior, architectural, landscape", "E-commerce style catalogue", "Product pages with pricing tiers", "Shopping cart & enquiry flow", "Delivery project album", "Mobile shop experience", "SEO setup"],
         bn: ["ডিজাইন-বিল্ড সার্ভিস: ইন্টেরিয়র, আর্কিটেকচারাল, ল্যান্ডস্কেপ", "ই-কমার্স স্টাইল ক্যাটালগ", "প্রাইসিং টিয়ারসহ প্রোডাক্ট পেজ", "শপিং কার্ট ও এনকোয়ারি ফ্লো", "ডেলিভারি প্রজেক্ট অ্যালবাম", "মোবাইল শপ এক্সপেরিয়েন্স", "SEO সেটআপ"]
       },
-      summary: {
-        en: "A website for a Dhaka design-build firm with 10+ years of experience and 15+ professionals — interior, architectural and landscape design with in-house manufacturing — plus a 25-product online catalogue with Standard/Premium/Luxury pricing tiers and a 360-item delivery album.",
-        bn: "ঢাকার ডিজাইন-বিল্ড ফার্মের ওয়েবসাইট — ১০+ বছরের অভিজ্ঞতা, ১৫+ প্রফেশনাল; ইন-হাউস ম্যানুফ্যাকচারিংসহ ইন্টেরিয়র, আর্কিটেকচারাল ও ল্যান্ডস্কেপ ডিজাইন — সাথে স্ট্যান্ডার্ড/প্রিমিয়াম/লাক্সারি প্রাইসিং টিয়ারের ২৫ প্রোডাক্টের অনলাইন ক্যাটালগ আর ৩৬০ আইটেমের ডেলিভারি অ্যালবাম।"
-      },
-      challenge: {
-        en: "The firm designs and builds whole spaces — homes, offices, showrooms, landscapes — but its entire product range lived in a printed catalogue and a busy Facebook page. Customers could not compare models or prices on their own, staff answered the same questions daily, and there was no way to send a customer a direct link to a specific product or a design package.",
-        bn: "ফার্মটি পুরো স্পেস ডিজাইন ও নির্মাণ করে — বাড়ি, অফিস, শোরুম, ল্যান্ডস্কেপ — কিন্তু পুরো প্রোডাক্ট রেঞ্জ ছিল ছাপা ক্যাটালগ আর ব্যস্ত ফেসবুক পেজে। কাস্টমার নিজে মডেল বা দাম তুলনা করতে পারত না, স্টাফরা প্রতিদিন একই প্রশ্নের উত্তর দিত, আর নির্দিষ্ট প্রোডাক্ট বা ডিজাইন প্যাকেজের সরাসরি লিংক পাঠানোর কোনো উপায় ছিল না।"
-      },
-      approach: {
-        en: "We present the firm first — four disciplines (interior, architectural, exterior, landscape), 10+ years, a 15+ team of architects and engineers, and in-house manufacturing in Mirpur and Badda — then transcribed the full 29-page catalogue into a structured online shop: every product with photos, dimensions and its three pricing tiers. Categories and search make browsing easy on a phone, the cart turns interest into a composed enquiry, and a delivery album of 360 real project photos doubles as proof of work. Prices tell visitors to confirm final quotes with the company — honest e-commerce for a made-to-order business.",
-        bn: "আমরা প্রথমে ফার্মটিকে তুলে ধরি — চারটি ডিসিপ্লিন (ইন্টেরিয়র, আর্কিটেকচারাল, এক্সটেরিয়র, ল্যান্ডস্কেপ), ১০+ বছর, আর্কিটেক্ট ও ইঞ্জিনিয়ারদের ১৫+ সদস্যের টিম, আর মিরপুর ও বাড্ডায় ইন-হাউস ম্যানুফ্যাকচারিং — তারপর পুরো ২৯ পেজের ক্যাটালগটি গোছানো অনলাইন শপে রূপ দিই: প্রতিটি প্রোডাক্টে ছবি, মাপ আর তিনটি প্রাইসিং টিয়ার। ক্যাটাগরি ও সার্চে ফোনেই সহজ ব্রাউজিং, কার্ট আগ্রহকে রেডি এনকোয়ারিতে বদলায়, আর ৩৬০টি সত্যিকারের প্রজেক্ট-ছবির ডেলিভারি অ্যালবাম কাজের প্রমাণ হয়ে দাঁড়ায়। দামের সাথে থাকে কথা — চূড়ান্ত দাম কোম্পানির সাথে নিশ্চিত করুন: অর্ডার-নির্ভর ব্যবসার জন্য সৎ ই-কমার্স।"
-      },
-      deliverables: {
-        en: ["Design-build service pages (interior, architectural, landscape)", "Company profile: 10+ years, 15+ professionals, Mirpur & Badda manufacturing", "Online catalogue of 25 products with 3 pricing tiers", "Category browsing and product search", "Cart → composed WhatsApp/email enquiry", "360-photo delivery project album", "Blog for design inspiration", "Mobile-first shop experience", "SEO setup with product metadata"],
-        bn: ["ডিজাইন-বিল্ড সার্ভিস পেজ (ইন্টেরিয়র, আর্কিটেকচারাল, ল্যান্ডস্কেপ)", "কোম্পানি প্রোফাইল: ১০+ বছর, ১৫+ প্রফেশনাল, মিরপুর ও বাড্ডায় ম্যানুফ্যাকচারিং", "২৫ প্রোডাক্টের অনলাইন ক্যাটালগ, ৩টি প্রাইসিং টিয়ার", "ক্যাটাগরি ব্রাউজিং ও প্রোডাক্ট সার্চ", "কার্ট → রেডি WhatsApp/ইমেইল এনকোয়ারি", "৩৬০ ছবির ডেলিভারি প্রজেক্ট অ্যালবাম", "ডিজাইন ইন্সপিরেশনের ব্লগ", "মোবাইল-ফার্স্ট শপ এক্সপেরিয়েন্স", "প্রোডাক্ট মেটাডেটাসহ SEO সেটআপ"]
-      },
       images: {
         cover: "dd-home.webp",
-        desktop: ["dd-home.webp", "dd-shop.webp", "dd-product.webp"],
-        mobile: ["dd-shop-m.webp", "dd-product-m.webp"]
       },
       liveUrl: "https://designdecor.com.bd/",
-      note: {
-        en: "Live project — visit the site.",
-        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
-      }
     },
     {
       slug: "equipments-parts",
@@ -377,32 +354,10 @@ window.TOPTEN = {
         en: ["Bilingual catalogue (EN + Bangla)", "Brand catalogues: CTP, HANDOK, ITR, JIC", "Category-based product browsing", "Request-a-quote flow", "Company & contact pages"],
         bn: ["দ্বিভাষিক ক্যাটালগ (ইংরেজি + বাংলা)", "ব্র্যান্ড ক্যাটালগ: CTP, HANDOK, ITR, JIC", "ক্যাটাগরি-ভিত্তিক প্রোডাক্ট ব্রাউজিং", "রিকোয়েস্ট-আ-কোট ফ্লো", "কোম্পানি ও কন্টাক্ট পেজ"]
       },
-      summary: {
-        en: "A bilingual catalogue site for a Dhaka-based distributor of heavy earth-moving equipment, mining and gas-generator spare parts — organised by the brands buyers already know, with a request-a-quote flow for trade customers.",
-        bn: "ঢাকাভিত্তিক হেভি ইকুইপমেন্ট, মাইনিং ও গ্যাস জেনারেটর স্পেয়ার পার্টস ডিস্ট্রিবিউটরের জন্য দ্বিভাষিক ক্যাটালগ সাইট — ক্রেতাদের পরিচিত ব্র্যান্ড অনুযায়ী সাজানো, ট্রেড ক্রেতাদের জন্য কোট রিকোয়েস্ট ফ্লোসহ।"
-      },
-      challenge: {
-        en: "Spare-parts buyers search by machine model and part brand. The distributor needed a catalogue that trade customers could browse quickly in English or Bangla, and a simple way to turn browsing into a quote request instead of endless phone tag.",
-        bn: "স্পেয়ার পার্টসের ক্রেতা খোঁজেন মেশিন মডেল ও পার্ট ব্র্যান্ড ধরে। ডিস্ট্রিবিউটরের দরকার ছিল এমন ক্যাটালগ — যা ট্রেড ক্রেতা ইংরেজি বা বাংলায় দ্রুত ব্রাউজ করতে পারেন, আর ব্রাউজিংকে সহজে কোট রিকোয়েস্টে রূপ দেয়।"
-      },
-      approach: {
-        en: "We organised the catalogue around the brands the industry already knows — CTP, HANDOK, ITR and JIC — kept navigation category-first, presented both languages for local and international buyers, and made Request a Quote reachable from every screen.",
-        bn: "ক্যাটালগ সাজিয়েছি ইন্ডাস্ট্রির পরিচিত ব্র্যান্ডগুলোকে কেন্দ্র করে — CTP, HANDOK, ITR ও JIC — নেভিগেশন ক্যাটাগরি-ফার্স্ট রেখেছি, দেশি ও বিদেশি ক্রেতাদের জন্য দুই ভাষা রেখেছি, আর Request a Quote প্রতিটি স্ক্রিন থেকে পৌঁছানো যায় এমন করেছি।"
-      },
-      deliverables: {
-        en: ["Bilingual catalogue website (EN + Bangla)", "Brand-wise catalogues: CTP, HANDOK, ITR, JIC, ZW, WYS, KPMC", "Category-based product browsing", "Request-a-quote enquiry flow", "Company and contact pages", "Mobile-first responsive design"],
-        bn: ["দ্বিভাষিক ক্যাটালগ ওয়েবসাইট (ইংরেজি + বাংলা)", "ব্র্যান্ড-ভিত্তিক ক্যাটালগ: CTP, HANDOK, ITR, JIC, ZW, WYS, KPMC", "ক্যাটাগরি-ভিত্তিক প্রোডাক্ট ব্রাউজিং", "রিকোয়েস্ট-আ-কোট এনকোয়ারি ফ্লো", "কোম্পানি ও কন্টাক্ট পেজ", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
-      },
       images: {
         cover: "ep-cover.webp",
-        desktop: ["ep-cover.webp", "ep-full.webp"],
-        mobile: ["ep-mobile.webp"]
       },
       liveUrl: "https://equipmentspartscollection.com/",
-      note: {
-        en: "Live project — visit the site.",
-        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
-      }
     },
     {
       slug: "skincare-stylist",
@@ -419,32 +374,10 @@ window.TOPTEN = {
         en: ["WordPress design & development", "Custom Elementor layouts", "Editorial serif identity", "Blog & About structure", "On-site search", "Managed hosting setup"],
         bn: ["ওয়ার্ডপ্রেস ডিজাইন ও ডেভেলপমেন্ট", "কাস্টম Elementor লেআউট", "এডিটরিয়াল সেরিফ আইডেন্টিটি", "ব্লগ ও অ্যাবাউট স্ট্রাকচার", "সাইট-সার্চ", "ম্যানেজড হোস্টিং সেটআপ"]
       },
-      summary: {
-        en: "An editorial skincare publication with a fashion-magazine feel — a giant serif wordmark, calm typography and a deliberately small page set, built in WordPress with Elementor so the owner can keep publishing without touching code.",
-        bn: "ফ্যাশন-ম্যাগাজিন ফিলের এডিটরিয়াল স্কিনকেয়ার পাবলিকেশন — বিশাল সেরিফ ওয়ার্ডমার্ক, শান্ত টাইপোগ্রাফি আর ইচ্ছাকৃতভাবে ছোট পেজ সেট; ওয়ার্ডপ্রেস + Elementor-এ তৈরি, যাতে মালিক কোড ছুঁয়েই না লিখতে পারেন।"
-      },
-      challenge: {
-        en: "The client wanted a skincare publication that reads like a fashion magazine rather than a typical blog — big type, calm whitespace, and a structure a non-technical owner can keep writing in.",
-        bn: "ক্লায়েন্ট চেয়েছিলেন এমন স্কিনকেয়ার পাবলিকেশন যা সাধারণ ব্লগের বদলে ফ্যাশন ম্যাগাজিনের মতো পড়া যায় — বড় টাইপ, শান্ত হোয়াইটস্পেস, আর নন-টেকনিক্যাল মালিকও যেখানে লিখে যেতে পারেন এমন স্ট্রাকচার।"
-      },
-      approach: {
-        en: "We built the site in WordPress with Elementor so publishing needs no code, chose an editorial serif identity, and kept the page set deliberately small: blog, about, search — everything else is the writing.",
-        bn: "ওয়ার্ডপ্রেস + Elementor-এ বানিয়েছি যাতে পাবলিশিংয়ে কোড লাগে না, বেছে নিয়েছি এডিটরিয়াল সেরিফ আইডেন্টিটি, আর পেজ সেট ইচ্ছা করেই ছোট রেখেছি: ব্লগ, অ্যাবাউট, সার্চ — বাকিটা সবই লেখা।"
-      },
-      deliverables: {
-        en: ["WordPress website (GoDaddy managed hosting)", "Custom Elementor layouts", "Editorial typography identity", "Blog and About structure", "On-site search"],
-        bn: ["ওয়ার্ডপ্রেস ওয়েবসাইট (GoDaddy ম্যানেজড হোস্টিং)", "কাস্টম Elementor লেআউট", "এডিটরিয়াল টাইপোগ্রাফি আইডেন্টিটি", "ব্লগ ও অ্যাবাউট স্ট্রাকচার", "সাইট-সার্চ"]
-      },
       images: {
         cover: "sc-cover.webp",
-        desktop: ["sc-cover.webp", "sc-full.webp"],
-        mobile: ["sc-mobile.webp"]
       },
       liveUrl: "https://skincarestylist.com/",
-      note: {
-        en: "Live project — currently in coming-soon mode; captured from the logged-in view.",
-        bn: "লাইভ প্রজেক্ট — সর্বজনীন লঞ্চের আগে কামিং-সুন মোডে আছে; লগইন করা ভিউ থেকে ক্যাপচার করা।"
-      }
     },
     {
       slug: "vaygains",
@@ -461,32 +394,10 @@ window.TOPTEN = {
         en: ["WordPress corporate website", "Industries & approach pages", "Consultation request flow", "Dark cinematic art direction"],
         bn: ["ওয়ার্ডপ্রেস কর্পোরেট ওয়েবসাইট", "ইন্ডাস্ট্রিজ ও অ্যাপ্রোচ পেজ", "কনসালটেশন রিকোয়েস্ট ফ্লো", "ডার্ক সিনেমাটিক আর্ট ডিরেকশন"]
       },
-      summary: {
-        en: "A corporate presence for a commercial insurance brokerage and risk-management consultancy — dark, cinematic art direction with a clear consultation path for business clients.",
-        bn: "কমার্শিয়াল ইনস্যুরেন্স ব্রোকারেজ ও রিস্ক-ম্যানেজমেন্ট কনসালটিংয়ের জন্য কর্পোরেট উপস্থিতি — ডার্ক, সিনেমাটিক আর্ট ডিরেকশন আর ব্যবসায়িক ক্লায়েন্টের জন্য স্পষ্ট কনসালটেশন পথ।"
-      },
-      challenge: {
-        en: "Insurance brokerage sells trust and expertise. The site had to read senior and calm from the first scroll, explain the industries served, and route serious enquiries into a consultation request.",
-        bn: "ইনস্যুরেন্স ব্রোকারেজ বিক্রি করে আস্থা ও দক্ষতা। সাইটকে প্রথম স্ক্রলেই সিনিয়র ও শান্ত মনে হতে হবে, যে সেক্টরগুলোতে সার্ভিস দেয় তা ব্যাখ্যা করতে হবে, আর সিরিয়াস এনকোয়ারিকে কনসালটেশন রিকোয়েস্টে পৌঁছে দিতে হবে।"
-      },
-      approach: {
-        en: "We kept the design deliberately restrained — a dark, photographic hero, short confident copy, and a page structure that moves a visitor from industries to the firm's approach to a consultation request.",
-        bn: "ডিজাইন ইচ্ছা করেই সংযত রাখা হয়েছে — ডার্ক, ফটোগ্রাফিক হিরো, ছোট আত্মবিশ্বাসী কপি, আর এমন পেজ স্ট্রাকচার যা ভিজিটরকে ইন্ডাস্ট্রিজ থেকে ফার্মের অ্যাপ্রোচ হয়ে কনসালটেশন রিকোয়েস্টে পৌঁছে দেয়।"
-      },
-      deliverables: {
-        en: ["WordPress corporate website", "Home, About, Industries, Approach pages", "Consultation request flow", "Responsive design"],
-        bn: ["ওয়ার্ডপ্রেস কর্পোরেট ওয়েবসাইট", "হোম, অ্যাবাউট, ইন্ডাস্ট্রিজ, অ্যাপ্রোচ পেজ", "কনসালটেশন রিকোয়েস্ট ফ্লো", "রেসপনসিভ ডিজাইন"]
-      },
       images: {
         cover: "vy-cover.webp",
-        desktop: ["vy-cover.webp", "vy-full.webp"],
-        mobile: ["vy-mobile.webp"]
       },
       liveUrl: "https://vaygains.com",
-      note: {
-        en: "Live project — visit the site.",
-        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
-      }
     },
     {
       slug: "perbelo",
@@ -503,32 +414,10 @@ window.TOPTEN = {
         en: ["Online shop (WordPress + WooCommerce)", "Category navigation: eyes, face, body, lips, skin type, baby care", "Product search", "Cart and sign-in flow", "Brand showcases (Missha, COSRX)", "Bangla-first storefront"],
         bn: ["অনলাইন শপ (ওয়ার্ডপ্রেস + WooCommerce)", "ক্যাটাগরি নেভিগেশন: চোখ, ফেস, বডি, লিপস, স্কিন টাইপ, বেবি কেয়ার", "প্রোডাক্ট সার্চ", "কার্ট ও সাইন-ইন ফ্লো", "ব্র্যান্ড শোকেস (Missha, COSRX)", "বাংলা-ফার্স্ট স্টোরফ্রন্ট"]
       },
-      summary: {
-        en: "A Bangla-language skincare shop stocking Korean brands like Missha and COSRX — search, categories by skin concern, a working cart and sign-in, so a first-time buyer can find and order in minutes.",
-        bn: "মিশা ও কোসরেক্সের মতো কোরিয়ান ব্র্যান্ডসহ বাংলা-ভাষার স্কিনকেয়ার শপ — সার্চ, স্কিন কনসার্ন ধরে ক্যাটাগরি, কার্ট ও সাইন-ইন, যাতে নতুন ক্রেতাও মিনিটেই খুঁজে অর্ডার করতে পারেন।"
-      },
-      challenge: {
-        en: "K-beauty shoppers search by skin concern and product type, in Bangla. The shop needed category-first navigation, fast search and a familiar cart flow — on a storefront that reads naturally in Bangla.",
-        bn: "কে-বিউটি ক্রেতা খোঁজেন স্কিন কনসার্ন ও প্রোডাক্ট টাইপ ধরে, বাংলায়। শপে দরকার ছিল ক্যাটাগরি-ফার্স্ট নেভিগেশন, দ্রুত সার্চ আর পরিচিত কার্ট ফ্লো — এমন স্টোরফ্রন্টে যা বাংলায় স্বাভাবিকভাবে পড়া যায়।"
-      },
-      approach: {
-        en: "We structured the catalogue the way skincare shoppers think — eyes, face, body, lips, skin type, baby care — put search in the header, and kept the purchase path (cart → sign-in → order) short.",
-        bn: "ক্যাটালগ সাজিয়েছি স্কিনকেয়ার ক্রেতার ভাবনার মতোই — চোখ, ফেস, বডি, লিপস, স্কিন টাইপ, বেবি কেয়ার — হেডারে সার্চ, আর কেনার পথ (কার্ট → সাইন-ইন → অর্ডার) ছোট রেখেছি।"
-      },
-      deliverables: {
-        en: ["Bangla storefront (WordPress + WooCommerce)", "Category & skin-type navigation", "Product search", "Cart and customer accounts", "Brand landing showcases"],
-        bn: ["বাংলা স্টোরফ্রন্ট (ওয়ার্ডপ্রেস + WooCommerce)", "ক্যাটাগরি ও স্কিন-টাইপ নেভিগেশন", "প্রোডাক্ট সার্চ", "কার্ট ও কাস্টমার অ্যাকাউন্ট", "ব্র্যান্ড ল্যান্ডিং শোকেস"]
-      },
       images: {
         cover: "pb-cover.webp",
-        desktop: ["pb-cover.webp", "pb-full.webp"],
-        mobile: ["pb-mobile.webp"]
       },
       liveUrl: "https://perbelo.com/",
-      note: {
-        en: "Live project — visit the site.",
-        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
-      }
     },
     {
       slug: "sheba-supplier",
@@ -545,32 +434,10 @@ window.TOPTEN = {
         en: ["Bangla-first business website", "Service pages: RAJUK/NHA support, electrical, sanitary-plumbing, CCTV", "Quote request + WhatsApp contact", "English version toggle", "Fast static build"],
         bn: ["বাংলা-ফার্স্ট বিজনেস ওয়েবসাইট", "সার্ভিস পেজ: RAJUK/NHA সহায়তা, ইলেকট্রিক্যাল, স্যানিটারি-প্লাম্বিং, CCTV", "কোট রিকোয়েস্ট + WhatsApp যোগাযোগ", "ইংরেজি ভার্সন টগল", "দ্রুত স্ট্যাটিক বিল্ড"]
       },
-      summary: {
-        en: "A Bangla-first site for a Dhaka construction-materials supplier and engineering service — steel and materials supply, RAJUK/NHA application support and installation services, with quote requests one WhatsApp tap away.",
-        bn: "ঢাকার নির্মাণ সামগ্রী সরবরাহকারী ও প্রকৌশল সেবা প্রতিষ্ঠানের বাংলা-ফার্স্ট সাইট — স্টিল ও সামগ্রী সরবরাহ, RAJUK/NHA আবেদন সহায়তা আর ইনস্টলেশন সেবা; কোট রিকোয়েস্ট এক WhatsApp ট্যাপ দূরে।"
-      },
-      challenge: {
-        en: "Construction clients in Dhaka call suppliers they trust. Sheba Supplier needed its full service range — supply, RAJUK/NHA support, installations — explained clearly in Bangla, with a quote path faster than a phone call.",
-        bn: "ঢাকার নির্মাণ ক্লায়েন্ট ফোন করেন যে সাপ্লায়ারকে বিশ্বাস করেন, তাকেই। সেবা সাপ্লায়ারের দরকার ছিল পুরো সার্ভিস রেঞ্জ — সরবরাহ, RAJUK/NHA সহায়তা, ইনস্টলেশন — বাংলায় স্পষ্টভাবে ব্যাখ্যা করা, আর ফোনকলের চেয়ে দ্রুত কোট-পথ।"
-      },
-      approach: {
-        en: "We wrote the whole site Bangla-first with an English toggle, structured services the way clients ask for them, and put quote requests on WhatsApp — the channel contractors actually use.",
-        bn: "পুরো সাইট লিখেছি বাংলা-ফার্স্ট, সাথে ইংরেজি টগল; সার্ভিসগুলো সাজিয়েছি ক্লায়েন্ট যেভাবে চান সেভাবেই, আর কোট রিকোয়েস্ট রেখেছি WhatsApp-এ — ঠিকাদাররা যে চ্যানেলটাই ব্যবহার করেন।"
-      },
-      deliverables: {
-        en: ["Bangla-first website with English toggle", "Service pages (supply, RAJUK/NHA, electrical, sanitary-plumbing, CCTV)", "Quote request via call or WhatsApp", "Static hosting — fast on mobile networks"],
-        bn: ["বাংলা-ফার্স্ট ওয়েবসাইট, ইংরেজি টগলসহ", "সার্ভিস পেজ (সরবরাহ, RAJUK/NHA, ইলেকট্রিক্যাল, স্যানিটারি-প্লাম্বিং, CCTV)", "কল বা WhatsApp-এ কোট রিকোয়েস্ট", "স্ট্যাটিক হোস্টিং — মোবাইল নেটওয়ার্কেও দ্রুত"]
-      },
       images: {
         cover: "sb-cover.webp",
-        desktop: ["sb-cover.webp", "sb-full.webp"],
-        mobile: ["sb-mobile.webp"]
       },
       liveUrl: "https://mdhemalakanda.github.io/sheba-supplier-bd/",
-      note: {
-        en: "Live project — visit the site.",
-        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
-      }
     },
     {
       slug: "skylark-education",
@@ -587,32 +454,10 @@ window.TOPTEN = {
         en: ["Education platform design", "Section library: grammar, literature, academic, writing", "Board questions & admission resources", "On-site search", "Login / registration flow"],
         bn: ["এডুকেশন প্ল্যাটফর্ম ডিজাইন", "সেকশন লাইব্রেরি: গ্রামার, লিটারেচার, অ্যাকাডেমিক, রাইটিং", "বোর্ড প্রশ্ন ও ভর্তি রিসোর্স", "সাইট-সার্চ", "লগইন / রেজিস্ট্রেশন ফ্লো"]
       },
-      summary: {
-        en: "A free, syllabus-aligned English-learning platform for SSC and HSC students — organised into grammar, literature, academic and writing sections with board questions and admission resources.",
-        bn: "এসএসসি ও এইচএসসি শিক্ষার্থীদের জন্য ফ্রি, সিলেবাস-সংযুক্ত ইংরেজি শেখার প্ল্যাটফর্ম — গ্রামার, লিটারেচার, অ্যাকাডেমিক ও রাইটিং সেকশনে সাজানো, সাথে বোর্ড প্রশ্ন ও ভর্তি রিসোর্স।"
-      },
-      challenge: {
-        en: "Students preparing for SSC and HSC need structured English resources they can actually find — by topic and by exam — not a pile of unorganised posts.",
-        bn: "এসএসসি-এইচএসসির প্রস্তুতি নেওয়া শিক্ষার্থীদের দরকার গোছানো ইংরেজি রিসোর্স — টপিক ও পরীক্ষা ধরে খুঁজে পাওয়া যায় এমন — এলোমেলো পোস্টের স্তূপ নয়।"
-      },
-      approach: {
-        en: "We organised the platform around the syllabus: grammar, literature, academic and writing as first-class sections, board questions and admission as their own paths, plus search and accounts for returning students.",
-        bn: "প্ল্যাটফর্ম সাজিয়েছি সিলেবাস ধরে: গ্রামার, লিটারেচার, অ্যাকাডেমিক ও রাইটিং আলাদা সেকশন, বোর্ড প্রশ্ন ও ভর্তির জন্য নিজস্ব পথ, সাথে সার্চ আর পুরনো শিক্ষার্থীদের জন্য অ্যাকাউন্ট।"
-      },
-      deliverables: {
-        en: ["Education platform (static build)", "Grammar, Literature, Academic, Writing sections", "Board questions & admission resources", "Search and login/registration", "Mobile-first responsive design"],
-        bn: ["এডুকেশন প্ল্যাটফর্ম (স্ট্যাটিক বিল্ড)", "গ্রামার, লিটারেচার, অ্যাকাডেমিক, রাইটিং সেকশন", "বোর্ড প্রশ্ন ও ভর্তি রিসোর্স", "সার্চ ও লগইন/রেজিস্ট্রেশন", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
-      },
       images: {
         cover: "sk-cover.webp",
-        desktop: ["sk-cover.webp", "sk-full.webp"],
-        mobile: ["sk-mobile.webp"]
       },
       liveUrl: "https://mdhemalakanda.github.io/skylark-education/",
-      note: {
-        en: "Live project — visit the site.",
-        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
-      }
     },
     {
       slug: "zikrabd",
@@ -629,32 +474,10 @@ window.TOPTEN = {
         en: ["Bangla online shop", "Category catalogue with product counts", "Product search", "Track-order flow", "Cart + customer sign-up", "Hot deals section", "WhatsApp contact"],
         bn: ["বাংলা অনলাইন শপ", "প্রোডাক্ট কাউন্টসহ ক্যাটাগরি ক্যাটালগ", "প্রোডাক্ট সার্চ", "ট্র্যাক-অর্ডার ফ্লো", "কার্ট + কাস্টমার সাইন-আপ", "হট ডিলস সেকশন", "WhatsApp যোগাযোগ"]
       },
-      summary: {
-        en: "A Bangla online shop for mother & baby, jewellery, personal care and more — cash on delivery nationwide, with order tracking, hot deals and WhatsApp contact built into the shopping flow.",
-        bn: "মাদার ও বেবি, জুয়েলারি, পার্সোনাল কেয়ারসহ বাংলা অনলাইন শপ — সারা দেশে ক্যাশ অন ডেলিভারি, শপিং ফ্লোতেই অর্ডার ট্র্যাকিং, হট ডিলস আর WhatsApp যোগাযোগ।"
-      },
-      challenge: {
-        en: "Bangladeshi shoppers buy on trust: they want to see the category range, pay cash on delivery, and reach a real person fast. ZikraBD needed a storefront that answers all three in Bangla.",
-        bn: "বাংলাদেশি ক্রেতা কেনেন আস্থায়: ক্যাটাগরি রেঞ্জ দেখতে চান, ক্যাশ অন ডেলিভারিতে পরিশোধ করতে চান, আর দ্রুত একজন মানুষের সাথে কথা বলতে চান। জিকরাবিডির দরকার ছিল বাংলায় এই তিনটিরই উত্তর দেওয়া স্টোরফ্রন্ট।"
-      },
-      approach: {
-        en: "We built the shop around the catalogue — categories with live product counts, search in the header, track-order and sign-up up top — and kept cash-on-delivery plus a WhatsApp number visible everywhere.",
-        bn: "শপ সাজিয়েছি ক্যাটালগকে কেন্দ্র করে — লাইভ প্রোডাক্ট কাউন্টসহ ক্যাটাগরি, হেডারে সার্চ, উপরে ট্র্যাক-অর্ডার ও সাইন-আপ — আর ক্যাশ অন ডেলিভারি ও WhatsApp নম্বর সর্বত্র দৃশ্যমান রেখেছি।"
-      },
-      deliverables: {
-        en: ["Bangla e-commerce storefront", "10 shop categories with product counts", "Product search", "Track-order flow", "Cart + customer sign-up", "Hot deals section", "WhatsApp-first contact"],
-        bn: ["বাংলা ই-কমার্স স্টোরফ্রন্ট", "১০টি শপ ক্যাটাগরি, প্রোডাক্ট কাউন্টসহ", "প্রোডাক্ট সার্চ", "ট্র্যাক-অর্ডার ফ্লো", "কার্ট + কাস্টমার সাইন-আপ", "হট ডিলস সেকশন", "WhatsApp-ফার্স্ট যোগাযোগ"]
-      },
       images: {
         cover: "zk-cover.webp",
-        desktop: ["zk-cover.webp", "zk-full.webp"],
-        mobile: ["zk-mobile.webp"]
       },
       liveUrl: "https://zikrabd.surge.sh/index.html",
-      note: {
-        en: "Live project — visit the site.",
-        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
-      }
     },
     {
       slug: "glassy-international",
@@ -671,32 +494,10 @@ window.TOPTEN = {
         en: ["WordPress catalogue website", "38-product catalogue with categories & search", "Product enquiry flow", "Company profile & certifications", "Elementor-editable content", "Live chat"],
         bn: ["ওয়ার্ডপ্রেস ক্যাটালগ ওয়েবসাইট", "ক্যাটাগরি ও সার্চসহ ৩৮ প্রোডাক্টের ক্যাটালগ", "প্রোডাক্ট এনকোয়ারি ফ্লো", "কোম্পানি প্রোফাইল ও সার্টিফিকেশন", "Elementor দিয়ে এডিট করা যায় এমন কনটেন্ট", "লাইভ চ্যাট"]
       },
-      summary: {
-        en: "A WordPress catalogue and enquiry site for a Dhaka apparel buying house established in 2008 — 38 products in 9 categories for buyers in the USA, Europe and Canada, with 10.25 million pieces exported and 95% on-time shipment.",
-        bn: "২০০৮ সালে প্রতিষ্ঠিত ঢাকার একটি পোশাক ক্রয় প্রতিষ্ঠানের জন্য ওয়ার্ডপ্রেস ক্যাটালগ ও এনকোয়ারি সাইট — যুক্তরাষ্ট্র, ইউরোপ ও কানাডার ক্রেতাদের জন্য ৯ ক্যাটাগরিতে ৩৮টি প্রোডাক্ট, ১০.২৫ মিলিয়ন পিস রপ্তানি আর ৯৫% সময়মতো শিপমেন্ট।"
-      },
-      challenge: {
-        en: "The buying house exports to buyers in the USA, Europe and Canada, but buyers needed one place to browse the full garment range by category, check specifications, and send an enquiry about a specific product — with the company's profile, certifications and track record alongside it.",
-        bn: "ক্রয় প্রতিষ্ঠানটি যুক্তরাষ্ট্র, ইউরোপ ও কানাডার ক্রেতাদের কাছে রপ্তানি করে, কিন্তু ক্রেতাদের দরকার ছিল এক জায়গায় পুরো গার্মেন্টস রেঞ্জ ক্যাটাগরি ধরে ব্রাউজ করা, স্পেসিফিকেশন যাচাই করা, আর নির্দিষ্ট প্রোডাক্ট নিয়ে এনকোয়ারি পাঠানো — সাথে কোম্পানির প্রোফাইল, সার্টিফিকেশন ও ট্র্যাক রেকর্ড।"
-      },
-      approach: {
-        en: "We rebuilt the site in WordPress with Elementor so the Glassy team can update products and pages themselves, organised 38 products into 9 categories with search and filters, added a product enquiry flow with live chat, and published the full company profile — export figures, certifications and the managing director's message.",
-        bn: "আমরা সাইটটি ওয়ার্ডপ্রেস + Elementor-এ নতুন করে বানিয়েছি, যাতে গ্লাসি টিম নিজেই প্রোডাক্ট ও পেজ আপডেট করতে পারে। ৩৮টি প্রোডাক্ট ৯টি ক্যাটাগরিতে সাজানো হয়েছে, সার্চ ও ফিল্টারসহ; প্রোডাক্ট এনকোয়ারি ফ্লো আর লাইভ চ্যাট যোগ করা হয়েছে; আর প্রকাশ করা হয়েছে পুরো কোম্পানি প্রোফাইল — রপ্তানির পরিসংখ্যান, সার্টিফিকেশন ও ব্যবস্থাপনা পরিচালকের বার্তা।"
-      },
-      deliverables: {
-        en: ["WordPress catalogue website (Elementor)", "38 products in 9 categories, with search & filters", "Product enquiry flow + live chat", "Company profile with export figures & certifications", "BGBA Membership No. B-00283 (valid to 30 Jun 2027) and BGMEA Reg. No. AM 1586 (valid to 31 Dec 2026)", "Managing director's message & team", "Mobile-first responsive design", "SEO setup"],
-        bn: ["ওয়ার্ডপ্রেস ক্যাটালগ ওয়েবসাইট (Elementor)", "সার্চ ও ফিল্টারসহ ৯ ক্যাটাগরিতে ৩৮টি প্রোডাক্ট", "প্রোডাক্ট এনকোয়ারি ফ্লো + লাইভ চ্যাট", "রপ্তানির পরিসংখ্যান ও সার্টিফিকেশনসহ কোম্পানি প্রোফাইল", "BGBA মেম্বারশিপ নং B-00283 (৩০ জুন ২০২৭ পর্যন্ত বৈধ) ও BGMEA রেজি. নং AM 1586 (৩১ ডিসেম্বর ২০২৬ পর্যন্ত বৈধ)", "ব্যবস্থাপনা পরিচালকের বার্তা ও টিম", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন", "SEO সেটআপ"]
-      },
       images: {
         cover: "gi-cover.webp",
-        desktop: ["gi-cover.webp", "gi-full.webp"],
-        mobile: ["gi-mobile.webp"]
       },
       liveUrl: "https://glassyinternational.com/",
-      note: {
-        en: "Live project — visit the site.",
-        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
-      }
     },
     {
       slug: "signora-shop",
@@ -713,32 +514,10 @@ window.TOPTEN = {
         en: ["Bengali e-commerce storefront", "36-product catalogue with categories & search", "Cart, wishlist & coupons", "Cash-on-delivery checkout", "Order tracking", "Beauty blog"],
         bn: ["বাংলা ই-কমার্স স্টোরফ্রন্ট", "ক্যাটাগরি ও সার্চসহ ৩৬ প্রোডাক্টের ক্যাটালগ", "কার্ট, উইশলিস্ট ও কুপন", "ক্যাশ অন ডেলিভারি চেকআউট", "অর্ডার ট্র্যাকিং", "বিউটি ব্লগ"]
       },
-      summary: {
-        en: "A premium Bengali cosmetics shop — 36+ skincare, makeup, hair-care and perfume products with cart, wishlist, coupons and cash on delivery across all 64 districts.",
-        bn: "প্রিমিয়াম বাংলা প্রসাধনী শপ — স্কিনকেয়ার, মেকআপ, চুলের যত্ন ও পারফিউমের ৩৬+ প্রোডাক্ট; কার্ট, উইশলিস্ট, কুপন আর সারা দেশের ৬৪ জেলায় ক্যাশ অন ডেলিভারি।"
-      },
-      challenge: {
-        en: "Bangladeshi beauty shoppers buy on trust and convenience: they want to browse by skin concern, see honest prices with discounts, and pay cash on delivery — all in Bangla, on a phone.",
-        bn: "বাংলাদেশি বিউটি ক্রেতা কেনেন আস্থা ও সুবিধায়: স্কিন কনসার্ন ধরে ব্রাউজ করতে চান, ছাড়সহ সৎ দাম দেখতে চান, আর ক্যাশ অন ডেলিভারিতে পরিশোধ করতে চান — সবই বাংলায়, ফোনে।"
-      },
-      approach: {
-        en: "We built a Bangla-first storefront around the catalogue — categories by skin concern and product type, search in the header, bestsellers and offers up front — with a full cart, wishlist, coupons (SIGNORA10, WELCOME50, RUPMAYA20) and a cash-on-delivery checkout, plus order tracking and a beauty-tips blog.",
-        bn: "বাংলা-ফার্স্ট স্টোরফ্রন্ট সাজিয়েছি ক্যাটালগকে কেন্দ্র করে — স্কিন কনসার্ন ও প্রোডাক্ট টাইপ ধরে ক্যাটাগরি, হেডারে সার্চ, সামনে বেস্টসেলার ও অফার — সাথে পূর্ণ কার্ট, উইশলিস্ট, কুপন (SIGNORA10, WELCOME50, RUPMAYA20), ক্যাশ অন ডেলিভারি চেকআউট, অর্ডার ট্র্যাকিং আর বিউটি-টিপস ব্লগ।"
-      },
-      deliverables: {
-        en: ["Bengali e-commerce frontend (36+ products)", "Category catalogue with search", "Cart, wishlist & coupon codes", "Cash-on-delivery checkout", "Order tracking flow", "Delivery: Dhaka ৳60, outside Dhaka ৳120, free over ৳2000", "Beauty tips blog", "Mobile-first responsive design"],
-        bn: ["বাংলা ই-কমার্স ফ্রন্টএন্ড (৩৬+ প্রোডাক্ট)", "সার্চসহ ক্যাটাগরি ক্যাটালগ", "কার্ট, উইশলিস্ট ও কুপন কোড", "ক্যাশ অন ডেলিভারি চেকআউট", "অর্ডার ট্র্যাকিং ফ্লো", "ডেলিভারি: ঢাকা ৳৬০, ঢাকার বাইরে ৳১২০, ৳২০০০+ ফ্রি", "বিউটি টিপস ব্লগ", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
-      },
       images: {
         cover: "sg-cover.webp",
-        desktop: ["sg-cover.webp"],
-        mobile: ["sg-mobile.webp"]
       },
       liveUrl: "https://mdhemalakanda.github.io/signora-shop/",
-      note: {
-        en: "Live preview — frontend demo; no real orders or payments are processed.",
-        bn: "লাইভ প্রিভিউ — ফ্রন্টএন্ড ডেমো; আসল অর্ডার বা পেমেন্ট হয় না।"
-      }
     },
     {
       slug: "khanafa-restaurant",
@@ -755,32 +534,10 @@ window.TOPTEN = {
         en: ["Restaurant website", "55-dish menu in 14 categories", "Foodpanda ordering", "Google reviews showcase", "Gallery", "Contact & directions"],
         bn: ["রেস্টুরেন্ট ওয়েবসাইট", "১৪ ক্যাটাগরিতে ৫৫টি খাবারের মেনু", "Foodpanda অর্ডার", "গুগল রিভিউ শোকেস", "গ্যালারি", "যোগাযোগ ও দিকনির্দেশনা"]
       },
-      summary: {
-        en: "A fast-food restaurant site for Khanafa in Mirpur-1 — momos, smash burgers, shawarma, ramen and signature platters, with a 55-dish menu, Foodpanda ordering and a 5.0 Google rating from 23 reviews.",
-        bn: "মিরপুর-১-এর খানাফার ফাস্ট-ফুড রেস্টুরেন্ট সাইট — মোমো, স্ম্যাশ বার্গার, শর্মা, রামেন ও সিগনেচার প্ল্যাটার; ৫৫টি খাবারের মেনু, Foodpanda অর্ডার আর ২৩টি রিভিউতে গুগলে ৫.০ রেটিং।"
-      },
-      challenge: {
-        en: "A small, popular kitchen on Mazar Road needed a site that works like its best regulars talk: what's on the menu, what it costs, when it's open, and how to order — in minutes, on a phone, between classes or before Friday dinner.",
-        bn: "মাজার রোডের ছোট, জনপ্রিয় কিচেনটির দরকার ছিল এমন সাইট যা তার সেরা নিয়মিত কাস্টমারদের কথার মতো কাজ করে: মেনুতে কী আছে, দাম কত, কখন খোলা, কীভাবে অর্ডার করবেন — মিনিটেই, ফোনে, ক্লাসের ফাঁকে বা শুক্রবারের ডিনারের আগে।"
-      },
-      approach: {
-        en: "We put the food first — the signature line, the full 55-dish menu across 14 categories, prices per person (৳200–400) and opening hours up front — with Foodpanda ordering, the 15% Foodpanda offer, real Google reviews and directions to 2nd Colony, Mazar Road.",
-        bn: "খাবারকে রাখা হয়েছে সবার আগে — সিগনেচার লাইন, ১৪ ক্যাটাগরিতে ৫৫টি খাবারের পূর্ণ মেনু, জনপ্রতি দাম (৳২০০–৪০০) ও খোলার সময় সামনেই — সাথে Foodpanda অর্ডার, Foodpanda-এ ১৫% ছাড়, আসল গুগল রিভিউ আর ২য় কলোনি, মাজার রোডের দিকনির্দেশনা।"
-      },
-      deliverables: {
-        en: ["Restaurant website (static build)", "55-dish menu in 14 categories", "Signature dishes & platters section", "Foodpanda ordering + 15% offer", "Google reviews showcase (5.0, 23 reviews)", "Photo gallery", "Opening hours & directions", "Mobile-first responsive design"],
-        bn: ["রেস্টুরেন্ট ওয়েবসাইট (স্ট্যাটিক বিল্ড)", "১৪ ক্যাটাগরিতে ৫৫টি খাবারের মেনু", "সিগনেচার ডিশ ও প্ল্যাটার সেকশন", "Foodpanda অর্ডার + ১৫% অফার", "গুগল রিভিউ শোকেস (৫.০, ২৩টি রিভিউ)", "ছবির গ্যালারি", "খোলার সময় ও দিকনির্দেশনা", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
-      },
       images: {
         cover: "kh-cover.webp",
-        desktop: ["kh-cover.webp"],
-        mobile: ["kh-mobile.webp"]
       },
       liveUrl: "https://mdhemalakanda.github.io/khanafa-restaurant/",
-      note: {
-        en: "Live preview — demo only; orders are not processed on this site.",
-        bn: "লাইভ প্রিভিউ — শুধু ডেমো; এই সাইটে অর্ডার নেওয়া হয় না।"
-      }
     },
     {
       slug: "whitemind-education",
@@ -797,32 +554,10 @@ window.TOPTEN = {
         en: ["Education website", "13-lecture P3 video library in 4 playlists", "Syllabus walkthrough", "IGCSE & A Level coaching pages", "Facebook reels & YouTube links"],
         bn: ["এডুকেশন ওয়েবসাইট", "৪টি প্লেলিস্টে ১৩টি P3 লেকচারের ভিডিও লাইব্রেরি", "সিলেবাস ওয়াকথ্রু", "IGCSE ও এ লেভেল কোচিং পেজ", "Facebook রিলস ও YouTube লিংক"]
       },
-      summary: {
-        en: "A personal teaching site for Md. Abdul Latif, A Level Mathematics teacher (CAIE 9709) — a recorded Pure Mathematics 3 lecture library, syllabus walkthrough and Cambridge-path coaching, with classes at Study Hub, Uttara.",
-        bn: "এ লেভেল ম্যাথমেটিকস শিক্ষক (CAIE 9709) মো. আব্দুল লতিফের ব্যক্তিগত টিচিং সাইট — রেকর্ড করা পিওর ম্যাথমেটিকস ৩ লেকচার লাইব্রেরি, সিলেবাস ওয়াকথ্রু ও কেমব্রিজ-পথ কোচিং; ক্লাস উত্তরা স্টাডি হাবে।"
-      },
-      challenge: {
-        en: "A Level students searching for Pure Mathematics 3 help need one calm place: the syllabus explained, every topic in order, and a way to join the coaching — not scattered videos and flyers.",
-        bn: "পিওর ম্যাথমেটিকস ৩-এ সাহায্য খুঁজতে থাকা এ লেভেল শিক্ষার্থীদের দরকার এক শান্ত ঠিকানা: সিলেবাস বোঝানো, প্রতিটি টপিক ধারাবাহিকভাবে, আর কোচিংয়ে যোগ দেওয়ার উপায় — ছড়িয়ে থাকা ভিডিও আর ফ্লায়ার নয়।"
-      },
-      approach: {
-        en: "We built the site around the P3 lecture library — 13 lectures in 4 playlists covering algebra, logarithms and exponentials, trigonometry and differentiation — starting from the 3-minute syllabus overview, with the wider 9709 components and IGCSE (0580 & 0606) coaching, Study Hub schedules and links to the official YouTube channel and Facebook page.",
-        bn: "সাইট সাজিয়েছি P3 লেকচার লাইব্রেরিকে কেন্দ্র করে — বীজগণিত, লগারিদম ও এক্সপোনেনশিয়াল, ত্রিকোণমিতি ও ডিফারেন্সিয়েশন নিয়ে ৪টি প্লেলিস্টে ১৩টি লেকচার — শুরু ৩ মিনিটের সিলেবাস ওয়াকথ্রু থেকে; সাথে 9709-এর বাকি কম্পোনেন্ট ও IGCSE (0580 ও 0606) কোচিং, স্টাডি হাবের সময়সূচি, আর অফিসিয়াল YouTube চ্যানেল ও Facebook পেজের লিংক।"
-      },
-      deliverables: {
-        en: ["Education website (static build)", "13 P3 lectures in 4 playlists", "Syllabus overview walkthrough", "IGCSE & A Level coaching pages", "Study Hub, Uttara class schedule", "YouTube & Facebook links", "Mobile-first responsive design"],
-        bn: ["এডুকেশন ওয়েবসাইট (স্ট্যাটিক বিল্ড)", "৪টি প্লেলিস্টে ১৩টি P3 লেকচার", "সিলেবাস ওভারভিউ ওয়াকথ্রু", "IGCSE ও এ লেভেল কোচিং পেজ", "উত্তরা স্টাডি হাবের ক্লাস সময়সূচি", "YouTube ও Facebook লিংক", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
-      },
       images: {
         cover: "wm-cover.webp",
-        desktop: ["wm-cover.webp"],
-        mobile: ["wm-mobile.webp"]
       },
       liveUrl: "https://mdhemalakanda.github.io/whitemind-education/",
-      note: {
-        en: "Live project — visit the site.",
-        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
-      }
     },
     {
       slug: "hddl-website",
@@ -839,32 +574,10 @@ window.TOPTEN = {
         en: ["Real-estate website", "Apartment search (location, bedrooms, size, status)", "Project pages with photos", "Gallery & floor plans", "Enquiry via call & WhatsApp"],
         bn: ["রিয়েল এস্টেট ওয়েবসাইট", "অ্যাপার্টমেন্ট সার্চ (লোকেশন, বেডরুম, সাইজ, স্ট্যাটাস)", "ছবিসহ প্রজেক্ট পেজ", "গ্যালারি ও ফ্লোর প্ল্যান", "কল ও WhatsApp-এ এনকোয়ারি"]
       },
-      summary: {
-        en: "A website for Hyperion Design & Development Ltd., a REHAB-member developer established in 2000 — 102 buildings completed and 21 projects ongoing, with searchable apartments in Pallabi and Banasree, Dhaka.",
-        bn: "২০০০ সালে প্রতিষ্ঠিত REHAB সদস্য ডেভেলপার হাইপেরিয়ন ডিজাইন অ্যান্ড ডেভেলপমেন্ট লি.-এর ওয়েবসাইট — ১০২টি ভবন সম্পন্ন, ২১টি প্রজেক্ট চলমান; ঢাকার পল্লবী ও বনশ্রীতে খোঁজা যায় এমন অ্যাপার্টমেন্টসহ।"
-      },
-      challenge: {
-        en: "Apartment buyers in Dhaka compare location, size and completion status before they ever call. Hyperion needed its track record — 102 buildings handed over — and its current listings searchable in one place, with each project shown on its own page.",
-        bn: "ঢাকার অ্যাপার্টমেন্ট ক্রেতা ফোন করার আগেই লোকেশন, সাইজ ও সমাপ্তির অবস্থা তুলনা করেন। হাইপেরিয়নের দরকার ছিল ট্র্যাক রেকর্ড — হস্তান্তর করা ১০২টি ভবন — আর চলমান লিস্টিং এক জায়গায় খোঁজা যায় এমন, প্রতিটি প্রজেক্ট নিজস্ব পেজে।"
-      },
-      approach: {
-        en: "We built the site around search — keyword, location, bedrooms, status and size — with featured apartments, individual project pages (including Hyperion Chayapallab, Hyperion Pride, Park View Building-3 and Mozibur Tower), a gallery with floor plans, and direct call/WhatsApp enquiry on every listing.",
-        bn: "সাইট সাজিয়েছি সার্চকে কেন্দ্র করে — কীওয়ার্ড, লোকেশন, বেডরুম, স্ট্যাটাস ও সাইজ — সাথে ফিচার্ড অ্যাপার্টমেন্ট, প্রতিটি প্রজেক্টের আলাদা পেজ (হাইপেরিয়ন ছায়াপল্লব, হাইপেরিয়ন প্রাইড, পার্ক ভিউ বিল্ডিং-৩ ও মজিবর টাওয়ারসহ), ফ্লোর প্ল্যানসহ গ্যালারি, আর প্রতিটি লিস্টিংয়ে সরাসরি কল/WhatsApp এনকোয়ারি।"
-      },
-      deliverables: {
-        en: ["Real-estate website (static build)", "Apartment search with filters", "Featured apartments section", "Project pages with photos", "Gallery & floor plans", "Call & WhatsApp enquiry", "Mobile-first responsive design"],
-        bn: ["রিয়েল এস্টেট ওয়েবসাইট (স্ট্যাটিক বিল্ড)", "ফিল্টারসহ অ্যাপার্টমেন্ট সার্চ", "ফিচার্ড অ্যাপার্টমেন্ট সেকশন", "ছবিসহ প্রজেক্ট পেজ", "গ্যালারি ও ফ্লোর প্ল্যান", "কল ও WhatsApp এনকোয়ারি", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
-      },
       images: {
         cover: "hd-cover.webp",
-        desktop: ["hd-cover.webp"],
-        mobile: ["hd-mobile.webp"]
       },
       liveUrl: "https://mdhemalakanda.github.io/hddl-website/",
-      note: {
-        en: "Live project — visit the site.",
-        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
-      }
     },
     {
       slug: "boi-bazar-uttara",
@@ -881,32 +594,10 @@ window.TOPTEN = {
         en: ["Bengali book marketplace", "Category catalogue with book counts", "Multi-seller storefronts", "Search, cart & wishlist", "Discount campaigns", "Order, delivery & returns FAQ"],
         bn: ["বাংলা বইয়ের মার্কেটপ্লেস", "বইয়ের সংখ্যাসহ ক্যাটাগরি ক্যাটালগ", "মাল্টি-সেলার স্টোরফ্রন্ট", "সার্চ, কার্ট ও উইশলিস্ট", "ছাড়ের ক্যাম্পেইন", "অর্ডার, ডেলিভারি ও রিটার্ন FAQ"]
       },
-      summary: {
-        en: "A Bengali online bookshop for new and used books in Uttara — fiction, non-fiction, academic, children's, self-help and comics from multiple sellers, with a Big Sale at 50% off.",
-        bn: "উত্তরায় নতুন ও পুরাতন বইয়ের বাংলা অনলাইন বইয়ের দোকান — কথাসাহিত্য, নন-ফিকশন, অ্যাকাডেমিক, শিশুতোষ, আত্ম-উন্নয়ন ও কমিকস, একাধিক বিক্রেতার কাছ থেকে; বিগ সেলে ৫০% ছাড়।"
-      },
-      challenge: {
-        en: "Book lovers in Uttara want new releases and rare old books in one place, at affordable prices — and a way to tell a trusted seller from a random listing.",
-        bn: "উত্তরার বইপ্রেমীরা চান নতুন বই আর দুর্লভ পুরাতন বই এক জায়গায়, সাশ্রয়ী দামে — আর বিশ্বস্ত বিক্রেতা চেনার উপায়।"
-      },
-      approach: {
-        en: "We organised the shop by reader: fiction (21 books), non-fiction (24), academic (20), children's (32), self-help (12) and comics (28), with named sellers — Novel Nest, Book Boulevard and Chapter Corner — plus search, cart, wishlist, 50% Big Sale and 25% clearance offers, and clear order, delivery and returns answers.",
-        bn: "দোকান সাজিয়েছি পাঠক ধরে: কথাসাহিত্য (২১টি বই), নন-ফিকশন (২৪), অ্যাকাডেমিক (২০), শিশুতোষ (৩২), আত্ম-উন্নয়ন (১২) ও কমিকস (২৮); সাথে নামকরা বিক্রেতা — নভেল নেস্ট, বুক বুলেভার্ড ও চ্যাপ্টার কর্নার — আর সার্চ, কার্ট, উইশলিস্ট, ৫০% বিগ সেল ও ২৫% ক্লিয়ারেন্স অফার, সাথে অর্ডার, ডেলিভারি ও রিটার্নের স্পষ্ট উত্তর।"
-      },
-      deliverables: {
-        en: ["Bengali book marketplace (static build)", "6 categories with book counts", "Multi-seller storefronts", "Search, cart & wishlist", "Big Sale (50% off) & clearance (25% off)", "Order, delivery & returns FAQ", "Mobile-first responsive design"],
-        bn: ["বাংলা বইয়ের মার্কেটপ্লেস (স্ট্যাটিক বিল্ড)", "বইয়ের সংখ্যাসহ ৬টি ক্যাটাগরি", "মাল্টি-সেলার স্টোরফ্রন্ট", "সার্চ, কার্ট ও উইশলিস্ট", "বিগ সেল (৫০% ছাড়) ও ক্লিয়ারেন্স (২৫% ছাড়)", "অর্ডার, ডেলিভারি ও রিটার্ন FAQ", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
-      },
       images: {
         cover: "bb-cover.webp",
-        desktop: ["bb-cover.webp"],
-        mobile: ["bb-mobile.webp"]
       },
       liveUrl: "https://mdhemalakanda.github.io/boi-bazar-uttara/",
-      note: {
-        en: "Live project — visit the site.",
-        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
-      }
     },
     {
       slug: "ehat-bazar-bd",
@@ -923,32 +614,10 @@ window.TOPTEN = {
         en: ["E-commerce storefront", "Category catalogue", "New arrivals with discounts", "Product pages with pricing", "Order via call & WhatsApp"],
         bn: ["ই-কমার্স স্টোরফ্রন্ট", "ক্যাটাগরি ক্যাটালগ", "ছাড়সহ নতুন আগমন", "দামসহ প্রোডাক্ট পেজ", "কল ও WhatsApp-এ অর্ডার"]
       },
-      summary: {
-        en: "An online e-commerce platform from Chawk Bazar, Dhaka — baby dolna and bouncers, home appliances, fashion and health & beauty, with discounted new arrivals and direct ordering.",
-        bn: "ঢাকার চকবাজারের অনলাইন ই-কমার্স প্ল্যাটফর্ম — বেবি দোলনা ও বাউন্সার, হোম অ্যাপ্লায়েন্স, ফ্যাশন ও হেলথ-বিউটি; ছাড়সহ নতুন আগমন আর সরাসরি অর্ডার।"
-      },
-      challenge: {
-        en: "A general store with a wide, fast-changing range — from baby dolna to grinders — needed one shop window where every product shows its real price, its discount and how to order, without a complicated checkout.",
-        bn: "বেবি দোলনা থেকে গ্রাইন্ডার পর্যন্ত বিস্তৃত, দ্রুত বদলানো রেঞ্জের জেনারেল স্টোরটির দরকার ছিল একটাই শপ উইন্ডো — যেখানে প্রতিটি প্রোডাক্টের আসল দাম, ছাড় আর অর্ডারের উপায় দেখা যায়, জটিল চেকআউট ছাড়াই।"
-      },
-      approach: {
-        en: "We kept the shop simple and visual: categories up front (Women's Fashion, Home Appliance, Health and Beauty, baby care), new arrivals with strikethrough pricing — baby bouncer ৳1100 (was ৳1500), smart dolna from ৳1950, Silver Crest grinder ৳1080 (was ৳2700) — and ordering by phone or WhatsApp.",
-        bn: "শপটি রাখা হয়েছে সহজ ও ভিজ্যুয়াল: সামনে ক্যাটাগরি (উইমেন্স ফ্যাশন, হোম অ্যাপ্লায়েন্স, হেলথ অ্যান্ড বিউটি, বেবি কেয়ার), ছাড়ের দামসহ নতুন আগমন — বেবি বাউন্সার ৳১১০০ (ছিল ৳১৫০০), স্মার্ট দোলনা ৳১৯৫০ থেকে, সিলভার ক্রেস্ট গ্রাইন্ডার ৳১০৮০ (ছিল ৳২৭০০) — আর ফোন বা WhatsApp-এ অর্ডার।"
-      },
-      deliverables: {
-        en: ["E-commerce storefront", "Category catalogue (fashion, home, beauty, baby)", "New arrivals with discount pricing", "Product pages", "Phone & WhatsApp ordering", "Mobile-first responsive design"],
-        bn: ["ই-কমার্স স্টোরফ্রন্ট", "ক্যাটাগরি ক্যাটালগ (ফ্যাশন, হোম, বিউটি, বেবি)", "ছাড়ের দামসহ নতুন আগমন", "প্রোডাক্ট পেজ", "ফোন ও WhatsApp অর্ডার", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
-      },
       images: {
         cover: "eb-cover.webp",
-        desktop: ["eb-cover.webp"],
-        mobile: ["eb-mobile.webp"]
       },
       liveUrl: "https://mdhemalakanda.github.io/ehatbazarbd/",
-      note: {
-        en: "Live project — visit the site.",
-        bn: "লাইভ প্রজেক্ট — সাইটটি ভিজিট করুন।"
-      }
     },
     {
       slug: "akta-live-insights",
@@ -965,80 +634,16 @@ window.TOPTEN = {
         en: ["SaaS marketing site", "Features & how-it-works", "Installation guide", "Privacy & FAQ", "Documentation"],
         bn: ["SaaS মার্কেটিং সাইট", "ফিচার ও কীভাবে-কাজ-করে", "ইনস্টলেশন গাইড", "প্রাইভেসি ও FAQ", "ডকুমেন্টেশন"]
       },
-      summary: {
-        en: "The marketing site for Akta Live Insights, a Shopify app that turns live product views, cart additions and orders into honest, decision-ready numbers — real counts only, anonymous by design, live on store BRo2017.",
-        bn: "Akta Live Insights-এর মার্কেটিং সাইট — Shopify অ্যাপ যা লাইভ প্রোডাক্ট ভিউ, কার্ট সংযোজন ও অর্ডারকে সৎ, সিদ্ধান্ত-নেওয়ার মতো সংখ্যায় বদলায় — শুধু আসল গণনা, ডিজাইনেই অ্যানোনিমাস; BRo2017 স্টোরে লাইভ।"
-      },
-      challenge: {
-        en: "Shopify merchants want to know what shoppers are doing right now — but most live counters invent numbers. Akta needed a site that explains honest counting: real sessions with a live heartbeat, every metric time-stamped, nothing recorded without consent.",
-        bn: "Shopify মার্চেন্টরা জানতে চান ক্রেতারা এখনই কী করছেন — কিন্তু বেশিরভাগ লাইভ কাউন্টার সংখ্যা বানায়। Akta-র দরকার ছিল এমন সাইট যা সৎ গণনা বোঝায়: লাইভ হার্টবিটসহ আসল সেশন, প্রতিটি মেট্রিকে সময়ের ছাপ, সম্মতি ছাড়া কিছুই রেকর্ড নয়।"
-      },
-      approach: {
-        en: "We built a focused SaaS site — live counter, features, how it works, privacy, FAQ and docs — that leads with the honesty promise: real counts, never inflated; no shopper names, emails, addresses or IPs, ever; tracking gated by Shopify's Customer Privacy API; set up in about five minutes.",
-        bn: "আমরা বানিয়েছি ফোকাসড SaaS সাইট — লাইভ কাউন্টার, ফিচার, কীভাবে কাজ করে, প্রাইভেসি, FAQ ও ডকস — যা সততার প্রতিশ্রুতি দিয়ে শুরু করে: আসল গণনা, কখনো বাড়িয়ে নয়; ক্রেতার নাম, ইমেইল, ঠিকানা বা IP কখনোই নয়; ট্র্যাকিং Shopify-এর Customer Privacy API দিয়ে নিয়ন্ত্রিত; সেটআপ প্রায় পাঁচ মিনিটে।"
-      },
-      deliverables: {
-        en: ["SaaS marketing site", "Live counter & features sections", "How-it-works & installation guide", "Privacy-first messaging (anonymous, consent-gated)", "FAQ & documentation", "Mobile-first responsive design"],
-        bn: ["SaaS মার্কেটিং সাইট", "লাইভ কাউন্টার ও ফিচার সেকশন", "কীভাবে-কাজ-করে ও ইনস্টলেশন গাইড", "প্রাইভেসি-ফার্স্ট বার্তা (অ্যানোনিমাস, সম্মতি-নিয়ন্ত্রিত)", "FAQ ও ডকুমেন্টেশন", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন"]
-      },
       images: {
         cover: "ak-cover.webp",
-        desktop: ["ak-cover.webp"],
-        mobile: ["ak-mobile.webp"]
       },
       liveUrl: "https://product-customer-view-live.fly.dev",
-      note: {
-        en: "Live app — Published/Live on Shopify (store BRo2017); visit the site.",
-        bn: "লাইভ অ্যাপ — Shopify-এ Published/Live (স্টোর BRo2017); সাইটটি ভিজিট করুন।"
-      }
     },
-    {
-      slug: "dhaka-piles-care",
-      coverType: "screenshot",
-      client: "Dhaka Piles Care Center",
-      title: {
-        en: "Bilingual Clinic Website for a Dhaka Healthcare Center",
-        bn: "ঢাকার একটি হেলথকেয়ার সেন্টারের জন্য দ্বিভাষিক ক্লিনিক ওয়েবসাইট"
-      },
-      industry: { en: "Healthcare — Specialized Clinic", bn: "হেলথকেয়ার — স্পেশালাইজড ক্লিনিক" },
-      year: "2026",
-      categories: ["business-website", "healthcare", "bilingual"],
-      services: {
-        en: ["Bilingual website (Bangla-first)", "Appointment enquiry flow", "Treatment & doctor pages", "Health education blog", "Gallery", "SEO setup"],
-        bn: ["দ্বিভাষিক ওয়েবসাইট (বাংলা-ফার্স্ট)", "অ্যাপয়েন্টমেন্ট এনকোয়ারি ফ্লো", "চিকিৎসা ও ডাক্তার পেজ", "স্বাস্থ্য শিক্ষামূলক ব্লগ", "গ্যালারি", "SEO সেটআপ"]
-      },
-      summary: {
-        en: "A Bangla-first clinic website with a full English version — patients find treatments and doctors in their own language and request appointments through a simple enquiry flow.",
-        bn: "বাংলা-ফার্স্ট ক্লিনিক ওয়েবসাইট, সাথে পূর্ণ ইংরেজি ভার্সন — রোগীরা নিজের ভাষায় চিকিৎসা ও ডাক্তার খুঁজে পান এবং সহজ এনকোয়ারি ফ্লোতে অ্যাপয়েন্টমেন্ট চাইতে পারেন।"
-      },
-      challenge: {
-        en: "The clinic's online presence gave patients almost nothing to work with: treatment information scattered and hard to read, no way to request an appointment online, and no trustworthy content for families researching a sensitive health topic. The clinic needed patients to arrive already informed and confident.",
-        bn: "ক্লিনিকের অনলাইন উপস্থিতি রোগীদের প্রায় কিছুই দিত না: চিকিৎসার তথ্য ছড়িয়ে ছিটিয়ে ও পড়তে কঠিন, অনলাইনে অ্যাপয়েন্টমেন্ট চাওয়ার কোনো রাস্তা নেই, আর সংবেদনশীল স্বাস্থ্যবিষয়ে পরিবারের যাচাইয়ের জন্য কোনো বিশ্বাসযোগ্য কনটেন্ট নেই। চাইছিলেন এমন রোগী, যারা তথ্য জেনে ও আত্মবিশ্বাস নিয়ে আসবেন।"
-      },
-      approach: {
-        en: "We built the site Bangla-first with a one-click English switch, organized treatments and doctors into clear pages, and placed a persistent appointment rail on every screen. Content follows a verified-facts-only policy — nothing published without the clinic's own information. A health education blog answers the questions patients actually search for, and performance was tuned so pages load fast on everyday Bangladeshi mobile connections.",
-        bn: "আমরা সাইটটি বানিয়েছি বাংলা-ফার্স্ট, এক ক্লিকে ইংরেজি সুইচসহ। চিকিৎসা ও ডাক্তারদের সাজিয়ে স্পষ্ট পেজে, প্রতিটি স্ক্রিনে অ্যাপয়েন্টমেন্ট রেল রেখেছি। কনটেন্টে শুধুই যাচাইকৃত তথ্য — ক্লিনিকের নিজস্ব তথ্য ছাড়া কিছুই প্রকাশ নয়। স্বাস্থ্য শিক্ষামূলক ব্লগ রোগীদের সত্যিকারের প্রশ্নগুলোর উত্তর দেয়, আর পারফরম্যান্স টিউন করা হয়েছে যেন দৈনন্দিন বাংলাদেশি মোবাইল ইন্টারনেটেও পেজ দ্রুত লোড হয়।"
-      },
-      deliverables: {
-        en: ["14-page bilingual website (Bangla default + English)", "Dedicated pages for each treatment and doctor", "Appointment enquiry flow composing a ready message", "Health education blog with 12+ articles", "Treatment photo gallery", "Mobile-first responsive design", "SEO setup with Bangla + English metadata", "Performance-optimized pages for 3G/4G conditions"],
-        bn: ["১৪ পেজের দ্বিভাষিক ওয়েবসাইট (বাংলা ডিফল্ট + ইংরেজি)", "প্রতিটি চিকিৎসা ও ডাক্তারের জন্য আলাদা পেজ", "রেডি মেসেজ তৈরি করে দেওয়া অ্যাপয়েন্টমেন্ট এনকোয়ারি ফ্লো", "১২+ আর্টিকেলের স্বাস্থ্য শিক্ষামূলক ব্লগ", "চিকিৎসার ছবির গ্যালারি", "মোবাইল-ফার্স্ট রেসপনসিভ ডিজাইন", "বাংলা + ইংরেজি মেটাডেটাসহ SEO সেটআপ", "৩G/৪G অবস্থার জন্য অপটিমাইজড পেজ"]
-      },
-      images: {
-        cover: "pc-cover.webp",
-        desktop: ["pc-hero.webp", "pc-gallery.webp", "pc-doctors.webp"],
-        mobile: ["pc-mobile.webp"]
-      },
-      liveUrl: "",
-      note: {
-        en: "Client demo project — a full walkthrough is available on request.",
-        bn: "ক্লায়েন্ট ডেমো প্রজেক্ট — অনুরোধে সম্পূর্ণ ওয়াকথ্রু দেখানো হয়।"
-      }
-    }
 
   ],
 
-  /* Homepage featured order (project slugs; first = strongest). 6 shown: 2 large + 4 small. */
-  featuredOrder: ["design-decor", "perbelo", "glassy-international", "equipments-parts", "skylark-education", "dhaka-piles-care"],
+  /* Homepage featured order (project slugs; first = strongest). 5 shown: 2 large + 3 small. */
+  featuredOrder: ["design-decor", "perbelo", "glassy-international", "equipments-parts", "skylark-education"],
 
   /* ── i18n dictionaries (UI + marketing copy) ─────────────────
      These are THE editable strings for every page. HTML carries the
@@ -1061,13 +666,11 @@ window.TOPTEN = {
     "sh.stack.eyebrow": "টেক স্ট্যাক", "sh.stack.title": "আমরা যা দিয়ে বানাই",
     "sh.stack.lead": "পরিচিত, পরীক্ষিত প্রযুক্তি — আপনার ব্যবসার জন্য যেটা ঠিক, সেটাই বেছে নিই।",
     "stack.web": "ওয়েবসাইট", "stack.ecom": "ই-কমার্স", "stack.apps": "অ্যাপস ও টুলস", "stack.design": "ডিজাইন",
-    "wf.viewCaseShort": "কেস স্টাডি দেখুন", "sh.work.cta": "সব কাজ দেখুন",
+    "sh.work.cta": "সব কাজ দেখুন",
     "svc.viewDetail": "বিস্তারিত দেখুন", "svc.collapse": "কম দেখান",
-    "wp.searchPh": "প্রজেক্ট খুঁজুন — যেমন: ক্লিনিক, ক্যাটালগ…",
+    "wp.searchPh": "প্রজেক্ট খুঁজুন — যেমন: ক্যাটালগ, রেস্টুরেন্ট…",
     "wp.searchLabel": "প্রজেক্ট খুঁজুন", "wp.showMore": "আরও দেখুন", "wp.showLess": "কম দেখান",
     "wp.noResults": "কোনো প্রজেক্ট পাওয়া যায়নি — অন্য শব্দে খুঁজে দেখুন।",
-    "cp.prev": "আগের প্রজেক্ট", "cp.next": "পরের প্রজেক্ট", "cp.stack": "যা দিয়ে বানানো",
-    "cp.coverTypo": "ডিজাইন করা কভার", "cp.coverPhoto": "প্রোডাক্ট ছবি", "cp.coverShot": "সাইটের স্ক্রিনশট",
     "nav.about": "আমাদের সম্পর্কে", "nav.contact": "যোগাযোগ",
     "nav.cta": "প্রজেক্ট নিয়ে কথা বলুন",
     "nav.menu": "মেনু", "nav.close": "বন্ধ করুন",
@@ -1092,7 +695,7 @@ window.TOPTEN = {
     "sh.svc.lead": "প্রযুক্তির তালিকা নয় — প্রতিটি সার্ভিস একটি ব্যবসায়িক সমস্যার সমাধান।",
     "sh.svc.cta": "সব সার্ভিস বিস্তারিত দেখুন",
     "sh.work.eyebrow": "আমাদের কাজ", "sh.work.title": "কাজ কথা বলে — নিজেই দেখুন",
-    "sh.work.lead": "সম্পন্ন প্রজেক্টের প্রেজেন্টেশন। প্রতিটি কেস স্টাডিতে আছে চ্যালেঞ্জ, পদ্ধতি আর ডেলিভারেবলের পূর্ণ বিবরণ।",
+    "sh.work.lead": "সম্পন্ন প্রজেক্টগুলো — প্রতিটি প্রজেক্টের লাইভ সাইট ঘুরে দেখুন।",
     "sh.why.eyebrow": "কেন আমরা", "sh.why.title": "ব্যবসায়ীরা আমাদের বেছে নেন যে কারণে",
     "sh.why.lead": "বড় কথা নয় — কাজ করার পদ্ধতিই আমাদের পরিচয়।",
     "sh.proc.eyebrow": "কর্মপ্রক্রিয়া", "sh.proc.title": "যোগাযোগের পর কী হয়?",
@@ -1102,9 +705,6 @@ window.TOPTEN = {
     "sh.faq.eyebrow": "সাধারণ প্রশ্ন", "sh.faq.title": "যা ব্যবসায়ীরা প্রায়ই জানতে চান",
 
     /* featured work labels */
-    "lbl.client": "ক্লায়েন্ট", "lbl.industry": "সেক্টর", "lbl.year": "সাল",
-    "lbl.services": "যা দিয়েছি", "wf.viewCase": "পূর্ণ কেস স্টাডি দেখুন",
-    "wf.viewLive": "লাইভ সাইট দেখুন",
 
     /* why us */
     "why1.t": "ব্যবসা বোঝে, শুধু কোড নয়",
@@ -1121,7 +721,6 @@ window.TOPTEN = {
     "why4.s": "সাপোর্টই আমাদের কর্মপদ্ধতির অংশ",
 
     /* showcase */
-    "show.t1": "হেলথকেয়ার", "show.t2": "ই-কমার্স ক্যাটালগ",
 
     /* CTA */
     "cta.title": "আসুন, আপনার ব্যবসার জন্য সেরা ডিজিটাল উপস্থিতি গড়ি",
@@ -1132,7 +731,7 @@ window.TOPTEN = {
     "ph.services.title": "সার্ভিসসমূহ",
     "ph.services.lead": "প্রতিটি সার্ভিস একটি ব্যবসায়িক সমস্যার সমাধান — কী পাবেন, কেন দরকার, কী ফল আসবে, সব স্পষ্টভাবে।",
     "ph.work.title": "আমাদের কাজ",
-    "ph.work.lead": "আমাদের তৈরি প্রজেক্টগুলো — কেস স্টাডিতে দেখুন চ্যালেঞ্জ, আমাদের পদ্ধতি আর ডেলিভারেবল।",
+    "ph.work.lead": "আমাদের তৈরি প্রজেক্টগুলো — প্রতিটি প্রজেক্টের লাইভ সাইট ঘুরে দেখুন।",
     "ph.about.title": "আমাদের সম্পর্কে",
     "ph.about.lead": "ছোট দল, বড় মান — ব্যবসা বোঝে এমন একটি ডিজিটাল পার্টনার।",
     "ph.contact.title": "যোগাযোগ করুন",
@@ -1149,16 +748,8 @@ window.TOPTEN = {
     /* work page */
     "wp.filterAll": "সব কাজ",
     "wp.slotT": "এই পোর্টফোলিও প্রতিটি প্রজেক্টের সাথে বাড়ছে",
-    "wp.slotD": "আমরা কেস স্টাডি প্রকাশ করি কাজ সম্পন্ন ও ক্লায়েন্টের অনুমতি পাওয়ার পর। আপনার প্রজেক্টটিই হতে পারে পরের।",
     "wp.slotCta": "আপনার প্রজেক্ট শুরু করুন",
 
-    /* case study */
-    "cp.overview": "প্রজেক্ট পরিচিতি", "cp.challenge": "ক্লায়েন্টের চ্যালেঞ্জ",
-    "cp.approach": "আমাদের পদ্ধতি", "cp.deliverables": "যা যা ডেলিভারি দিয়েছি",
-    "cp.shotsT": "প্রজেক্ট ওয়াকথ্রু", "cp.mobileT": "মোবাইল অভিজ্ঞতা",
-    "cp.note": "নোট", "cp.related": "এটাও দেখুন",
-    "cp.back": "সব কাজে ফিরুন", "cp.notFound": "এই প্রজেক্টটি পাওয়া যায়নি।",
-    "cp.viewFull": "ছবি বড় করে দেখুন",
 
     /* about page */
     "abt1.t": "আমরা কারা",
@@ -1229,13 +820,11 @@ window.TOPTEN = {
     "doc.title.services": "সার্ভিসসমূহ — টপটেন ডিজিটাল এজেন্সি",
     "doc.desc.services": "বিজনেস ওয়েবসাইট, ওয়ার্ডপ্রেস, ই-কমার্স ক্যাটালগ, রিডিজাইন, মেইনটেন্যান্স, ল্যান্ডিং পেজ ও দ্বিভাষিক ওয়েবসাইট — ব্যবসায়িক লাভসহ বিস্তারিত।",
     "doc.title.work": "আমাদের কাজ — টপটেন ডিজিটাল এজেন্সি",
-    "doc.desc.work": "টপটেনের সম্পন্ন প্রজেক্ট ও কেস স্টাডি — হেলথকেয়ার, ই-কমার্স ক্যাটালগ, দ্বিভাষিক ওয়েবসাইট। চ্যালেঞ্জ, পদ্ধতি ও ডেলিভারেবলসহ।",
+    "doc.desc.work": "টপটেনের সম্পন্ন প্রজেক্ট — ই-কমার্স ক্যাটালগ, দ্বিভাষিক ওয়েবসাইট, বিজনেস ওয়েবসাইট। প্রতিটি প্রজেক্টের লাইভ সাইট দেখুন।",
     "doc.title.about": "আমাদের সম্পর্কে — টপটেন ডিজিটাল এজেন্সি",
     "doc.desc.about": "টপটেনের দর্শন ও কর্মপদ্ধতি — ব্যবসা বোঝে এমন ডিজিটাল পার্টনার। সৎ পরামর্শ, স্পষ্ট প্রক্রিয়া, মোবাইল-ফার্স্ট ডিজাইন।",
     "doc.title.contact": "যোগাযোগ — টপটেন ডিজিটাল এজেন্সি",
     "doc.desc.contact": "আপনার প্রজেক্ট নিয়ে কথা বলুন — WhatsApp, ইমেইল বা এনকোয়ারি ফর্ম। সাধারণত এক কর্মদিবসে উত্তর।",
-    "doc.title.case": "কেস স্টাডি — টপটেন ডিজিটাল এজেন্সি",
-    "doc.desc.case": "টপটেনের প্রজেক্ট কেস স্টাডি — ক্লায়েন্টের চ্যালেঞ্জ, আমাদের পদ্ধতি ও ডেলিভারেবলের পূর্ণ বিবরণ।"
   };
 
   T.i18n.en = {
@@ -1247,13 +836,11 @@ window.TOPTEN = {
     "sh.stack.eyebrow": "Tech Stack", "sh.stack.title": "What we build with",
     "sh.stack.lead": "Familiar, proven technology — we pick what fits your business.",
     "stack.web": "Website", "stack.ecom": "E-commerce", "stack.apps": "Apps & Tools", "stack.design": "Design",
-    "wf.viewCaseShort": "Read the case study", "sh.work.cta": "See all work",
+    "sh.work.cta": "See all work",
     "svc.viewDetail": "See details", "svc.collapse": "Show less",
-    "wp.searchPh": "Search projects — e.g. clinic, catalogue…",
+    "wp.searchPh": "Search projects — e.g. catalogue, restaurant…",
     "wp.searchLabel": "Search projects", "wp.showMore": "Show more", "wp.showLess": "Show less",
     "wp.noResults": "No projects found — try a different search.",
-    "cp.prev": "Previous project", "cp.next": "Next project", "cp.stack": "Built with",
-    "cp.coverTypo": "Designed cover", "cp.coverPhoto": "Product photos", "cp.coverShot": "Site screenshot",
     "nav.about": "About Us", "nav.contact": "Contact",
     "nav.cta": "Discuss Your Project",
     "nav.menu": "Menu", "nav.close": "Close",
@@ -1275,7 +862,7 @@ window.TOPTEN = {
     "sh.svc.lead": "Not a list of technologies — every service solves a business problem.",
     "sh.svc.cta": "See all services in detail",
     "sh.work.eyebrow": "Our Work", "sh.work.title": "Work speaks — see it yourself",
-    "sh.work.lead": "Selected completed projects. Each case study covers the challenge, our approach and what was delivered.",
+    "sh.work.lead": "Selected completed projects — visit each live site.",
     "sh.why.eyebrow": "Why Us", "sh.why.title": "Why business owners choose us",
     "sh.why.lead": "No big claims — the way we work is our identity.",
     "sh.proc.eyebrow": "Process", "sh.proc.title": "What happens after you contact us?",
@@ -1284,9 +871,6 @@ window.TOPTEN = {
     "sh.show.caption": "Screenshots from completed projects — desktop and mobile views.",
     "sh.faq.eyebrow": "FAQ", "sh.faq.title": "Questions business owners often ask",
 
-    "lbl.client": "Client", "lbl.industry": "Industry", "lbl.year": "Year",
-    "lbl.services": "Delivered", "wf.viewCase": "Read the full case study",
-    "wf.viewLive": "View Live Site",
 
     "why1.t": "We understand business, not just code",
     "why1.d": "We start with your business, your customers and your goals — then build the site around that. You never need to learn technical terms.",
@@ -1301,7 +885,6 @@ window.TOPTEN = {
     "why4.d": "Going live is not the end. Updates, questions, small changes — one WhatsApp message away.",
     "why4.s": "Support is part of how we work",
 
-    "show.t1": "Healthcare", "show.t2": "E-commerce Catalogue",
 
     "cta.title": "Let's build your business its best digital presence",
     "cta.lead": "One short conversation is enough — we listen to your business, your customers and your goals, then advise. No obligation.",
@@ -1310,7 +893,7 @@ window.TOPTEN = {
     "ph.services.title": "Services",
     "ph.services.lead": "Every service solves a business problem — what you get, why it matters, and what it delivers.",
     "ph.work.title": "Our Work",
-    "ph.work.lead": "Projects we have built — case studies cover the challenge, our approach and the deliverables.",
+    "ph.work.lead": "Projects we have built — visit each live site.",
     "ph.about.title": "About Us",
     "ph.about.lead": "A small team with a high standard — a digital partner that understands business.",
     "ph.contact.title": "Contact",
@@ -1325,15 +908,8 @@ window.TOPTEN = {
 
     "wp.filterAll": "All Work",
     "wp.slotT": "This portfolio grows with every project",
-    "wp.slotD": "We publish case studies once work is complete and the client approves. Your project could be the next one here.",
     "wp.slotCta": "Start your project",
 
-    "cp.overview": "Overview", "cp.challenge": "The client's challenge",
-    "cp.approach": "Our approach", "cp.deliverables": "What we delivered",
-    "cp.shotsT": "Project walkthrough", "cp.mobileT": "The mobile experience",
-    "cp.note": "Note", "cp.related": "Also see",
-    "cp.back": "Back to all work", "cp.notFound": "That project could not be found.",
-    "cp.viewFull": "View full size",
 
     "abt1.t": "Who we are",
     "abt1.d": "TopTen is a digital agency building professional websites for Bangladeshi businesses. We believe a good website is not just beautiful — it earns customer trust, makes selling easier, and makes the owner proud.",
@@ -1400,12 +976,10 @@ window.TOPTEN = {
     "doc.title.services": "Services — TopTen Digital Agency",
     "doc.desc.services": "Business websites, WordPress, e-commerce catalogues, redesign, maintenance, landing pages and bilingual sites — explained by business benefit.",
     "doc.title.work": "Our Work — TopTen Digital Agency",
-    "doc.desc.work": "Completed projects and case studies by TopTen — healthcare, e-commerce catalogue, bilingual websites. Challenge, approach and deliverables.",
+    "doc.desc.work": "Completed projects by TopTen — e-commerce catalogues, bilingual websites, business websites. Visit each live site.",
     "doc.title.about": "About Us — TopTen Digital Agency",
     "doc.desc.about": "TopTen's philosophy and working method — a digital partner that understands business. Honest advice, clear process, mobile-first design.",
     "doc.title.contact": "Contact — TopTen Digital Agency",
     "doc.desc.contact": "Discuss your project — WhatsApp, email or the inquiry form. We usually reply within one working day.",
-    "doc.title.case": "Case Study — TopTen Digital Agency",
-    "doc.desc.case": "TopTen project case studies — the client's challenge, our approach, and what we delivered."
   };
 })(window.TOPTEN);

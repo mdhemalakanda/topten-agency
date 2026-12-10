@@ -65,19 +65,9 @@ const seed = {
     titleBn: p.title.bn,
     industryEn: p.industry.en,
     industryBn: p.industry.bn,
-    summaryEn: p.summary.en,
-    summaryBn: p.summary.bn,
-    challengeEn: p.challenge.en,
-    challengeBn: p.challenge.bn,
-    approachEn: p.approach.en,
-    approachBn: p.approach.bn,
-    noteEn: p.note.en,
-    noteBn: p.note.bn,
     categories: JSON.stringify(p.categories),
     servicesEn: JSON.stringify(p.services.en),
     servicesBn: JSON.stringify(p.services.bn),
-    deliverablesEn: JSON.stringify(p.deliverables.en),
-    deliverablesBn: JSON.stringify(p.deliverables.bn),
     images: JSON.stringify(p.images)
   }))
 };

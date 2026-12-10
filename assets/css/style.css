@@ -2,7 +2,7 @@
    TOPTEN AGENCY — design system
    Order: tokens → reset → base type → utilities → buttons → chrome
    (header/drawer/progress) → hero → sections → components → footer
-   → forms → case study → misc. Responsive rules live in responsive.css.
+   → forms → misc. Responsive rules live in responsive.css.
    ═══════════════════════════════════════════════════════════════════ */
 
 /* ── 1. Tokens ─────────────────────────────────────────────────── */
@@ -194,8 +194,8 @@ p { max-width: 62ch; }
 
 /* ── Pill link-buttons: the card + section CTA language ───────────
    .text-link stays the quiet inline link. .text-link--pill is the
-   filled flame pill for actions that must read as buttons — case-study
-   links on cards, section CTAs, case-study nav. One line, never wraps,
+   filled flame pill for actions that must read as buttons —
+   section CTAs and service detail links. One line, never wraps,
    44px touch target, visible focus ring. No letter-spacing: Bangla safe. */
 .text-link--pill {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.55em;
@@ -495,12 +495,6 @@ html[lang="bn"] .hero .lead { max-width: 46ch; }
 }
 .browser-mock .mock-body { overflow: hidden; }
 .browser-mock img { width: 100%; transition: transform 0.9s var(--ease-out); }
-.phone-mock {
-  width: min(240px, 58vw); border-radius: 30px; overflow: hidden;
-  border: 6px solid var(--clr-ink); background: var(--clr-ink);
-  box-shadow: var(--shadow-2);
-}
-.phone-mock img { border-radius: 24px; }
 .cover-plain { border-radius: var(--radius-m); overflow: hidden; box-shadow: var(--shadow-2); border: 1px solid var(--clr-border); }
 .cover-plain img { width: 100%; transition: transform 0.9s var(--ease-out); }
 .feat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(1.8rem, 4vw, 3rem); }
@@ -568,23 +562,6 @@ html[lang="bn"] .hero .lead { max-width: 46ch; }
 .work-card { display: grid; gap: 1.1rem; align-content: start; transition: transform var(--dur-1) var(--ease-out); }
 .work-empty { text-align: center; padding: 2.5rem 1rem; font-size: var(--fs-small); color: var(--clr-body); }
 .work-more-wrap { text-align: center; margin-top: clamp(2.4rem, 5vw, 3.6rem); }
-
-/* ── 20. Case study ────────────────────────────────────────────── */
-.case-cover { margin-bottom: clamp(2.4rem, 5vw, 3.6rem); }
-.case-cap { margin-top: 0.9rem; font-size: var(--fs-small); color: var(--clr-body); }
-.case-lead { font-size: var(--fs-lead); color: var(--clr-heading); max-width: 56ch; }
-.case-subhead { font-size: var(--fs-h3); margin-top: clamp(3rem, 7vw, 5rem); }
-.case-stack { margin-top: clamp(2.6rem, 6vw, 4rem); }
-.case-stack .chips { margin-top: 1.2rem; }
-.case-nav { display: grid; grid-template-columns: 1fr auto 1fr; gap: 1.2rem; align-items: center; border-top: 1px solid var(--clr-border); margin-top: clamp(3rem, 7vw, 5rem); padding-top: clamp(2rem, 4vw, 3rem); }
-.case-nav-link { display: grid; gap: 0.2rem; color: var(--clr-heading); }
-.case-nav-link:hover .case-nav-name { color: var(--clr-accent-text); }
-.case-nav--next { text-align: right; }
-.case-nav-dir { font-size: var(--fs-micro); font-weight: 600; color: var(--clr-accent-text); text-transform: uppercase; letter-spacing: 0.08em; }
-html[lang="bn"] .case-nav-dir { text-transform: none; letter-spacing: 0.02em; }
-.case-nav-name { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; }
-.case-nav-all { justify-self: center; white-space: nowrap; }
-.cover-plain--mobile { max-width: 240px; margin-inline: auto; }
 
 /* ── 11. Why us — editorial rows ───────────────────────────────── */
 .why-row { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(1.6rem, 4vw, 4rem); align-items: start; padding-block: clamp(1.9rem, 4vw, 3rem); border-top: 1px solid var(--clr-border); }
@@ -686,18 +663,6 @@ html[lang="bn"] .case-nav-dir { text-transform: none; letter-spacing: 0.02em; }
 .contact-panel h3 { font-size: 1.2rem; }
 .contact-panel .value { font-size: 1.05rem; font-weight: 600; color: var(--clr-heading); margin-top: 0.35rem; word-break: break-word; }
 .contact-panel .btn { margin-top: 1.2rem; }
-
-/* ── 20b. Case study — meta & gallery (shared rules) ───────────── */
-.case-meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1.2rem 2rem; margin-top: 2.6rem; border-top: 1px solid var(--clr-border-dark); padding-top: 1.8rem; }
-.case-meta dt { font-size: var(--fs-micro); text-transform: uppercase; letter-spacing: 0.1em; color: var(--clr-flame-light); font-weight: 600; }
-html[lang="bn"] .case-meta dt { text-transform: none; letter-spacing: 0.02em; }
-.case-meta dd { margin-top: 0.3rem; font-weight: 600; color: var(--clr-heading-dark); font-size: var(--fs-small); }
-.case-body { max-width: 46rem; }
-.case-body h2 { font-size: var(--fs-h3); margin-bottom: 0.9rem; }
-.case-body .case-section { margin-top: clamp(2.6rem, 6vw, 4rem); }
-.case-shots { display: grid; gap: clamp(2rem, 5vw, 3.4rem); margin-top: clamp(2.6rem, 6vw, 4rem); }
-.case-mobile-pair { display: flex; gap: clamp(1rem, 3vw, 2.4rem); justify-content: center; flex-wrap: wrap; }
-.case-note { margin-top: 2.6rem; padding: 1.2rem 1.5rem; background: var(--clr-primary-soft); border-left: 3px solid var(--clr-accent); border-radius: 0 var(--radius-s) var(--radius-s) 0; font-size: var(--fs-small); color: var(--clr-body); }
 
 /* ── 21. Misc chrome ───────────────────────────────────────────── */
 .back-to-top {
