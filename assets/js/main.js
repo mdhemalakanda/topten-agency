@@ -188,7 +188,7 @@
         (lang === "en" ? "Phone" : "ফোন") + ": " + f.phone.value.trim(),
         (lang === "en" ? "Service" : "সার্ভিস") + ": " + f.service.value,
         f.budget.value ? (lang === "en" ? "Budget" : "বাজেট") + ": " + f.budget.value : "",
-        f.customBudget && f.customBudget.value ? (lang === "en" ? "Custom budget" : "কাস্টম বাজেট") + ": ৳" + f.customBudget.value : "",
+        f.customBudget && f.customBudget.value ? (lang === "en" ? "Custom budget" : "নিজের বাজেট") + ": ৳" + f.customBudget.value : "",
         "",
         (lang === "en" ? "Details" : "বিস্তারিত") + ":",
         f.message.value.trim()
@@ -338,7 +338,7 @@
     function composeFallback(btn, btnHtml) {
       captureAttribution();
       var text = compose();
-      var subject = encodeURIComponent((window.TOPTENLang.get() === "en" ? "Project inquiry — " : "প্রজেক্ট এনকোয়ারি — ") + form.elements.name.value.trim());
+      var subject = encodeURIComponent((window.TOPTENLang.get() === "en" ? "Project inquiry — " : "প্রজেক্টের বিষয়ে — ") + form.elements.name.value.trim());
       $("#wa-send").attr("href", "https://wa.me/" + T().contact.whatsapp + "?text=" + encodeURIComponent(text));
       $("#mail-send").attr("href", "mailto:" + T().contact.email + "?subject=" + subject + "&body=" + encodeURIComponent(text));
       $form.add("#form-head").hide();
