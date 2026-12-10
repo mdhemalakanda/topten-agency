@@ -320,6 +320,26 @@ window.TOPTEN = {
   /* ── Projects (2 real builds — honesty policy: spec §2) ────── */
   projects: [
     {
+      slug: "fedex-shipping-rates",
+      coverType: "screenshot",
+      client: "TeamzLab",
+      title: {
+        en: "FedEx Shipping Rates",
+        bn: "FedEx শিপিং রেট"
+      },
+      industry: { en: "E-commerce — FedEx Shipping Setup", bn: "অনলাইন দোকান — FedEx শিপিং সেটআপ" },
+      year: "2026",
+      categories: ["ecom", "wordpress"],
+      services: {
+        en: ["Live FedEx rates at checkout", "Automatic labels after purchase", "Order tracking on your site", "Self-serve return portal", "WordPress + WooCommerce plugin, FedEx API"],
+        bn: ["চেকআউটে FedEx-এর আসল ভাড়া", "অর্ডারের পর নিজে থেকেই লেবেল তৈরি", "নিজের সাইটেই পার্সেল ট্র্যাক করা", "কাস্টমার নিজে ফেরতের লেবেল বানাতে পারে", "WordPress + WooCommerce প্লাগইন, FedEx API"]
+      },
+      images: {
+        cover: "fx-cover.webp",
+      },
+      liveUrl: "https://fedex.teamzlab.com/",
+    },
+    {
       slug: "design-decor",
       coverType: "screenshot",
       client: "Design & Decor",
