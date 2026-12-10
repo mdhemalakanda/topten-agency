@@ -481,7 +481,7 @@ window.TOPTEN = {
     },
     {
       slug: "glassy-international",
-      coverType: "photo",
+      coverType: "screenshot",
       client: "Glassy International Ltd",
       title: {
         en: "WordPress Catalogue & Enquiry Site for an Apparel Buying House",

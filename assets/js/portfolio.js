@@ -17,13 +17,12 @@
   var pad2 = function (n) { return num(String(n).padStart(2, "0")); };
 
   /* Cover type: screenshot (real site capture), typographic (designed cover),
-   * photo (product photos, e.g. Glassy). Static data carries coverType; the
+   * photo (product photos). Static data carries coverType; the
    * slug fallback keeps Strapi-overwritten projects honest too. */
   var TYPOGRAPHIC = ["signora-shop", "khanafa-restaurant", "whitemind-education",
     "hddl-website", "boi-bazar-uttara", "ehat-bazar-bd", "akta-live-insights"];
   var coverType = function (p) {
     if (p.coverType) return p.coverType;
-    if (p.slug === "glassy-international") return "photo";
     if (TYPOGRAPHIC.indexOf(p.slug) !== -1) return "typographic";
     return "screenshot";
   };
