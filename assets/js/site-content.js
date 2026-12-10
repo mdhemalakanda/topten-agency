@@ -501,7 +501,7 @@ window.TOPTEN = {
     },
     {
       slug: "signora-shop",
-      coverType: "typographic",
+      coverType: "screenshot",
       client: "Signora Shop (সিগনোরা)",
       title: {
         en: "Premium Bengali Cosmetics E-commerce Frontend",
@@ -521,7 +521,7 @@ window.TOPTEN = {
     },
     {
       slug: "khanafa-restaurant",
-      coverType: "typographic",
+      coverType: "screenshot",
       client: "Khanafa",
       title: {
         en: "Fast-Food Restaurant Website — Mirpur-1, Dhaka",
@@ -541,7 +541,7 @@ window.TOPTEN = {
     },
     {
       slug: "whitemind-education",
-      coverType: "typographic",
+      coverType: "screenshot",
       client: "Whitemind Education — Md. A. Latif",
       title: {
         en: "A Level Mathematics Site — CAIE 9709 Pure Mathematics 3",
@@ -561,7 +561,7 @@ window.TOPTEN = {
     },
     {
       slug: "hddl-website",
-      coverType: "typographic",
+      coverType: "screenshot",
       client: "Hyperion Design & Development Ltd. (HDDL)",
       title: {
         en: "Premium Apartments Website for a Dhaka Developer",
@@ -581,7 +581,7 @@ window.TOPTEN = {
     },
     {
       slug: "boi-bazar-uttara",
-      coverType: "typographic",
+      coverType: "screenshot",
       client: "Boi Bazar Uttara (উত্তরা বিডি বই বাজার)",
       title: {
         en: "New & Used Books Marketplace — Uttara",
@@ -601,7 +601,7 @@ window.TOPTEN = {
     },
     {
       slug: "ehat-bazar-bd",
-      coverType: "typographic",
+      coverType: "screenshot",
       client: "eHat Bazar BD",
       title: {
         en: "Online E-commerce Platform — Baby Care, Home & Fashion",
@@ -621,7 +621,7 @@ window.TOPTEN = {
     },
     {
       slug: "akta-live-insights",
-      coverType: "typographic",
+      coverType: "screenshot",
       client: "Akta Live Insights",
       title: {
         en: "Shopify App Site — Live Product Activity Insights",
