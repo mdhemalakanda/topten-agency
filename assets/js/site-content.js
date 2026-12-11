@@ -340,6 +340,26 @@ window.TOPTEN = {
       liveUrl: "https://fedex.teamzlab.com/",
     },
     {
+      slug: "ittehad-erp",
+      coverType: "screenshot",
+      client: "Al Ittehad Society",
+      title: {
+        en: "Society Management System — Members, Savings, Loans & Accounts",
+        bn: "সোসাইটি পরিচালনার সিস্টেম — সদস্য, সঞ্চয়, ঋণ ও হিসাব"
+      },
+      industry: { en: "Community Society — Savings & Welfare", bn: "সোসাইটি — সঞ্চয় ও কল্যাণ" },
+      year: "2026",
+      categories: ["business-website"],
+      services: {
+        en: ["Public Bangla website with member portal", "Monthly member savings (chanda) and contributions", "Loans, expenses and investments", "Double-entry accounting ledger", "11 roles and 4 approval workflows", "Admin panel with notifications"],
+        bn: ["বাংলায় সাইট আর সদস্যদের পোর্টাল", "সদস্যদের মাসিক সঞ্চয় (চাঁদা) ও অবদান", "ঋণ, খরচ ও বিনিয়োগ", "জমা-খরচের স্বচ্ছ হিসাবের খাতা", "১১টি ভূমিকা আর ৪ ধাপের অনুমোদন", "নোটিফিকেশনসহ অ্যাডমিন প্যানেল"]
+      },
+      images: {
+        cover: "it-cover.webp",
+      },
+      liveUrl: "https://ittehad.rf.gd/",
+    },
+    {
       slug: "design-decor",
       coverType: "screenshot",
       client: "Design & Decor",
