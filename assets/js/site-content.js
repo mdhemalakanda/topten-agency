@@ -659,6 +659,26 @@ window.TOPTEN = {
       },
       liveUrl: "https://product-customer-view-live.fly.dev",
     },
+    {
+      slug: "laam",
+      coverType: "screenshot",
+      client: "Laam",
+      title: {
+        en: "Single-Product Online Store — Honey-Mixed Black Seed",
+        bn: "এক পণ্যের অনলাইন দোকান — মধুময় কালোজিরা"
+      },
+      industry: { en: "Health Food — Single-Product E-commerce", bn: "স্বাস্থ্যকর খাবার — এক পণ্যের অনলাইন দোকান" },
+      year: "2026",
+      categories: ["ecom", "wordpress"],
+      services: {
+        en: ["Single-product landing page", "Quantity selector with discounts (500g / 1kg)", "Online order form with cash on delivery", "Free home delivery", "Trust badges: ISO, BSTI and BCSIR certification"],
+        bn: ["এক পণ্যের ল্যান্ডিং পেজ", "ছাড়সহ পরিমাণ বাছাই (৫০০ গ্রাম / ১ কেজি)", "ক্যাশ অন ডেলিভারিতে অনলাইন অর্ডার", "হোম ডেলিভারি একদম ফ্রি", "আস্থার চিহ্ন: ISO, BSTI ও BCSIR সার্টিফিকেশন"]
+      },
+      images: {
+        cover: "la-cover.webp",
+      },
+      liveUrl: "https://laam.bd/",
+    },
 
   ],
 
