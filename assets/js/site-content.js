@@ -702,9 +702,6 @@ window.TOPTEN = {
 
   ],
 
-  /* Homepage featured order (project slugs; first = strongest). 5 shown: 2 large + 3 small. */
-  featuredOrder: ["design-decor", "perbelo", "glassy-international", "equipments-parts", "skylark-education"],
-
   /* ── i18n dictionaries (UI + marketing copy) ─────────────────
      These are THE editable strings for every page. HTML carries the
      Bangla text inline with matching keys (no-JS fallback).      */

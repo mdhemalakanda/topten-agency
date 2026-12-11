@@ -190,16 +190,12 @@
       "</div></article>";
   }
 
-  /* Featured work: editorial grid, 2 large + 3 small. */
+  /* Featured work: editorial grid, 2 large + 3 small.
+   * Always the first 5 projects in array order — the same order as the
+   * work page — so the homepage can never drift out of sync again. */
   function renderFeatured(el) {
     var T = window.TOPTEN;
-    var order = T.featuredOrder || [];
-    var list = order.length
-      ? order.map(function (slug) {
-          return T.projects.filter(function (p) { return p.slug === slug; })[0];
-        }).filter(Boolean)
-      : T.projects;
-    list = list.slice(0, 6);
+    var list = T.projects.slice(0, 5);
     el.innerHTML = '<div class="feat-grid">' + list.map(function (p, i) {
       var cardUrl = p.liveUrl;
       var big = i < 2;

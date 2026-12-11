@@ -48,7 +48,7 @@ screenshots/             Browser evidence from the QA passes
 | Change the agency name | Edit `brand.name` (`{en, bn}`) — header, footer, and page titles follow. The favicon mark is `assets/icons/favicon.svg` (replace with the final logo, then update the header/footer inline SVGs to match). |
 | Update contact info | Edit `contact` (replace the `⚠ REPLACE` placeholders). WhatsApp must be digits-only international format (`8801712345678`). Empty `social` URLs hide their icons automatically. |
 | Add a service | Append an object to `services` (all fields bilingual). It appears on the home list, services page, and contact form automatically. |
-| Add a project | Append to `projects` with a unique `slug`, a real cover image in `assets/images/portfolio/`, a real `liveUrl`, and honest text. It appears on the work grid and in the home featured list (via `featuredOrder`). |
+| Add a project | Append to `projects` with a unique `slug`, a real cover image in `assets/images/portfolio/`, a real `liveUrl`, and honest text. It appears on the work grid; the first 5 projects in array order also appear in the home featured list. |
 | Replace screenshots | Drop WebP files into `assets/images/portfolio/` and point the project's `images` paths at them. Cover: ~1600×1000. Mobile: ~720 wide phone-aspect crop. |
 | Change the hero video | Replace `assets/video/hero-*.mp4` + `hero-poster.webp` (keep names, or update the `<video>` sources in `index.html`). License notes go in ASSET-SOURCES.md. |
 | Change colors/typography | Tokens at the top of `assets/css/style.css` (`:root`). No hexes are used elsewhere. Fonts live in `assets/fonts/`. |
