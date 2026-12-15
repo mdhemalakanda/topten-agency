@@ -1,4 +1,7 @@
 /* TOPTEN language engine — Bangla default, persisted, no-JS falls back to inline Bangla.
+ * URL parameter wins: ?lang=en loads English, ?lang=bn loads Bangla
+ * (e.g. work.html?lang=en from an email link). The choice is then persisted
+ * and carried onto internal links so navigation keeps the language.
  * Consumes: window.TOPTEN.i18n ; dispatches 'langchange'.
  * Public:   TOPTENLang.get/set/toggle/apply, TOPTENLang.t() → current lang string.
  */
@@ -49,14 +52,44 @@
 
     current = lang;
     try { localStorage.setItem(KEY, lang); } catch (e) { /* private mode */ }
+    syncUrl(lang);
 
     window.setTimeout(function () { document.body.classList.remove("lang-fading"); }, 240);
     document.dispatchEvent(new CustomEvent("langchange", { detail: { lang: lang } }));
   }
 
+  function urlLang() {
+    try {
+      var p = new URLSearchParams(window.location.search).get("lang");
+      return p === "en" || p === "bn" ? p : null;
+    } catch (e) { return null; }
+  }
+
+  /* Reflect the active language in the address bar (?lang=en|bn) and carry
+   * it onto internal page links, so a shared/copied link keeps the language. */
+  function syncUrl(lang) {
+    try {
+      var url = new URL(window.location.href);
+      if (url.searchParams.get("lang") !== lang) {
+        url.searchParams.set("lang", lang);
+        window.history.replaceState(null, "", url.toString());
+      }
+    } catch (e) { /* file:// or old browser */ }
+    document.querySelectorAll('a[href$=".html"], a[href*=".html?"], a[href*=".html#"]').forEach(function (a) {
+      try {
+        var u = new URL(a.getAttribute("href"), window.location.href);
+        if (u.origin !== window.location.origin) return;
+        u.searchParams.set("lang", lang);
+        a.setAttribute("href", u.pathname.split("/").pop() + u.search + u.hash);
+      } catch (e) { /* leave link as-is */ }
+    });
+  }
+
   var current = null;
   function get() {
     if (current) return current;
+    var fromUrl = urlLang();
+    if (fromUrl) return fromUrl;
     var saved = null;
     try { saved = localStorage.getItem(KEY); } catch (e) { /* private mode */ }
     return saved === "en" ? "en" : "bn";
