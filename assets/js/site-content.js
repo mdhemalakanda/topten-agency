@@ -699,6 +699,26 @@ window.TOPTEN = {
       },
       liveUrl: "https://laam.bd/",
     },
+    {
+      slug: "nirman-architect",
+      coverType: "screenshot",
+      client: "Nirman Architect's & Construction Ltd",
+      title: {
+        en: "Architecture Firm Website — Design to Construction",
+        bn: "আর্কিটেক্ট ফার্মের ওয়েবসাইট — নকশা থেকে নির্মাণ পর্যন্ত"
+      },
+      industry: { en: "Architecture & Construction — Uttara, Dhaka", bn: "নকশা ও নির্মাণ — উত্তরা, ঢাকা" },
+      year: "2026",
+      categories: ["business-website"],
+      services: {
+        en: ["Bilingual website — Bangla and English", "9 service pages: design, engineering, interior and more", "Work process in 8 clear steps", "Project gallery and blog", "Consultation request through WhatsApp"],
+        bn: ["দুই ভাষার ওয়েবসাইট — বাংলা ও ইংরেজি", "৯টি সার্ভিসের আলাদা পেজ: নকশা, ইঞ্জিনিয়ারিং, ইন্টেরিয়রসহ", "আট ধাপে কাজের পুরো প্রক্রিয়া", "প্রজেক্টের ছবি আর ব্লগ", "WhatsApp-এ পরামর্শের অনুরোধ"]
+      },
+      images: {
+        cover: "na-cover.webp",
+      },
+      liveUrl: "https://mdhemalakanda.github.io/nirman-architect-preview/process/",
+    },
 
   ],
 
